@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8028246df06dacad-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T170000Z
+DTEND:20261212T210000Z
+SUMMARY:Aurora Just in Time for the Holidays Blue Moon Estate Sale
+LOCATION:Aurora\, CO 80016 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and art.\nHours:
+  10 AM – 2 PM (Saturday\, December 12\, local to Denver).\nRun by Blue 
+ Moon Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/CO/Aurora/80016/5173215\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/8028246df06dacad/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8028246df06dacad/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:701c65db390e0785-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:~Stunning 10K SqFt Cedar Hill\, TX (Joe Pool Lake) Estate Sale - F
+ ull of Cantoni\, Designer\, Shoes....
+LOCATION:Cedar Hill\, TX 75104 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Clothing.\nHours: 9 AM – 4 PM (Saturday\, December 12\, loca
+ l to Dallas–Fort Worth).\nRun by DFW Estate Liquidators.\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/Cedar-Hill/75104/51
+ 17394\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /701c65db390e0785/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/701c65db390e0785/
+END:VEVENT
+END:VCALENDAR

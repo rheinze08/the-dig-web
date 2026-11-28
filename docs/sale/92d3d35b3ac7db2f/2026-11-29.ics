@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:92d3d35b3ac7db2f-2026-11-29@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261129T153000Z
+DTEND:20261129T230000Z
+SUMMARY:@9:30AM\, $5 FILL A BAG FOR OVER 7K+ NAME BRAND CLOTHING\, SHOES &
+  PURSES ONLY! PACKED!
+LOCATION:4002 Commonwealth Dr\, Garland\, TX 75043
+DESCRIPTION:Jewelry and clothing.\nHours: 9:30 AM – 5 PM (Sunday\, Novem
+ ber 29\, local to Dallas–Fort Worth).\nRun by Tiffany Nicole's Estate S
+ ales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Garland/75043/5174472\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/92d3d35b3ac7db2f/\nConfirm the address and hours on the
+  original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/92d3d35b3ac7db2f/
+END:VEVENT
+END:VCALENDAR

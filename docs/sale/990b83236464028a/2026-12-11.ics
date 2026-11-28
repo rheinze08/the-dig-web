@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:990b83236464028a-2026-12-11@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:Boerne
+LOCATION:Boerne\, TX 78015 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Friday\, December 11\, local to San Anto
+ nio).\nRun by Southern Charm Estate Sales.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/TX/Boerne/78015/5147292\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/990b83236464028a/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/990b83236464028a/
+END:VEVENT
+END:VCALENDAR

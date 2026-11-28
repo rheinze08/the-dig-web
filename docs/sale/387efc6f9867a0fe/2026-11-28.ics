@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:387efc6f9867a0fe-2026-11-28@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261128T160000Z
+DTEND:20261128T230000Z
+SUMMARY:Downsize Family Yard Sale
+LOCATION:3355 Cadbury Drive\, San Antonio\, TX 78247
+DESCRIPTION:Clothing.\nHours: 10 AM – 5 PM (Saturday\, November 28\, loc
+ al to San Antonio).\nRun by Grit and Grace Estate Sales.\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78247/517
+ 5009\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 387efc6f9867a0fe/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/387efc6f9867a0fe/
+END:VEVENT
+END:VCALENDAR

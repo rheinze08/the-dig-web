@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:949f76638e78aaf2-2026-12-13@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:Bulverde Estate Sale…pictures updated
+LOCATION:San Antonio\, TX 78261 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture.\nHours: 10 AM – 4 PM (Sunday\, December 13\, loca
+ l to San Antonio).\nRun by The Elite Group Estate Sales\, LLC.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/782
+ 61/5157930\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/949f76638e78aaf2/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/949f76638e78aaf2/
+END:VEVENT
+END:VCALENDAR

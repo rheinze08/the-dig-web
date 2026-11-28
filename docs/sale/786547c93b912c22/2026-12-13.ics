@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:786547c93b912c22-2026-12-13@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261213T140000Z
+DTEND:20261213T210000Z
+SUMMARY:A Single Man. Decorators Estate in Dunwoody
+LOCATION:Atlanta\, GA 30350 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, clothing\, art\, crystal and rugs.\nHours: 9 AM 
+ – 4 PM (Sunday\, December 13\, local to Atlanta).\nRun by Rhett's Estat
+ e Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /GA/Atlanta/30350/5171064\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/786547c93b912c22/\nConfirm the address and hours on 
+ the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/786547c93b912c22/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0391280e4ffc6da9-2026-12-13@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:Vintage appliances\, gadgets and tools - Home liquidation of Tinke
+ rer Extraordinaire
+LOCATION:Atlanta\, GA 30316 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen and electronics.\nHours: 10 AM –
+  4 PM (Sunday\, December 13\, local to Atlanta).\nOriginal listing (Estat
+ eSales.org): https://estatesales.org/estate-sales/ga/atlanta/30316/vintag
+ e-appliances-gadgets-and-tools-2470658\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/0391280e4ffc6da9/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0391280e4ffc6da9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee36a55c3e0f795c-2026-12-11@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261211T140000Z
+DTEND:20261211T210000Z
+SUMMARY:A Touch of New Orleans & Stained Glass Treasures
+LOCATION:Houston\, TX 77009 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and lamps.\nHours: 8 AM 
+ – 3 PM (Friday\, December 11\, local to Houston).\nRun by Tender Transi
+ tions.\nOriginal listing (EstateSales.net): https://www.estatesales.net/T
+ X/Houston/77009/5170299\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/ee36a55c3e0f795c/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ee36a55c3e0f795c/
+END:VEVENT
+END:VCALENDAR

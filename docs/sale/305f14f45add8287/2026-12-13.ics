@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:305f14f45add8287-2026-12-13@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:AMAZING SALE IN LAKE TRAVIS - WATCHES\, VINTAGE\, MCM\, MILITARY\,
+  GUNS\, CLOTHES\, RECORDS\, BOOKS & MORE!
+LOCATION:Austin\, TX 78750 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and cloth
+ ing.\nHours: 9 AM – 3 PM (Sunday\, December 13\, local to Austin).\nRun
+  by Nostalgia Americana Estate Sales.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/TX/Austin/78750/5172906\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/305f14f45add8287/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/305f14f45add8287/
+END:VEVENT
+END:VCALENDAR

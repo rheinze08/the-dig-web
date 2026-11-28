@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efb7ef716f2d19f0-2026-12-05@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261205T160000Z
+DTEND:20261205T210000Z
+SUMMARY:Holiday Treasures & Fabulous Finds – A Five-Consignor Estate Sal
+ e in One Location!
+LOCATION:Denver\, CO 80222 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and art.\nHours: 9 
+ AM – 2 PM (Saturday\, December 5\, local to Denver).\nRun by Clearpath 
+ Estate Sales\, LLC.\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/CO/Denver/80222/5174253\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/efb7ef716f2d19f0/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/efb7ef716f2d19f0/
+END:VEVENT
+END:VCALENDAR

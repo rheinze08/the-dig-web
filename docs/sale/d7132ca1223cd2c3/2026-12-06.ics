@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7132ca1223cd2c3-2026-12-06@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261206T170000Z
+DTEND:20261206T210000Z
+SUMMARY:The Ultimate Antique & Vintage Jackpot — Austin\, You Don’t Wa
+ nt to Miss This!
+LOCATION:Kyle\, TX 78640 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Collectibles\, vehicles and antiques.\nHours: 11 AM – 3 PM (
+ Sunday\, December 6\, local to Austin).\nRun by My Estate To Liquidate.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Kyle/7
+ 8640/5174739\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/d7132ca1223cd2c3/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d7132ca1223cd2c3/
+END:VEVENT
+END:VCALENDAR

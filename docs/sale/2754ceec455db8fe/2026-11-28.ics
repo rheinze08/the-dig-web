@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2754ceec455db8fe-2026-11-28@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Estate Sale
+LOCATION:901 Kipling Street near Roseland\, Houston\, TX
+DESCRIPTION:Furniture\, clothing and antiques.\nHours: Opens 8 AM (Saturda
+ y\, November 28\, local to Houston).\nOriginal listing (Craigslist Housto
+ n): https://www.craigslist.org/view/d/houston-estate-sale/n7vrFCArnCunLAG
+ HhXGfT9\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/2754ceec455db8fe/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2754ceec455db8fe/
+END:VEVENT
+END:VCALENDAR

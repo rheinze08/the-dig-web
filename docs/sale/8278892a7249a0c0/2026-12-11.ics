@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8278892a7249a0c0-2026-12-11@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:Highpointe Shopping in Drip - Ethan Allen furniture\, decor\, art 
+ and much more!
+LOCATION:Austin\, TX 78737 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles and art.\nHours: 9 AM – 3
+  PM (Friday\, December 11\, local to Austin).\nRun by Simply Felicia Esta
+ te Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/Austin/78737/5174907\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/8278892a7249a0c0/\nConfirm the address and hours on 
+ the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8278892a7249a0c0/
+END:VEVENT
+END:VCALENDAR

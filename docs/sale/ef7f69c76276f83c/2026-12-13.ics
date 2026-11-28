@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef7f69c76276f83c-2026-12-13@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:EVERYTHING FROM EVERYWHERE !!!!!!!
+LOCATION:San Antonio\, TX 78259 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Sunday\, December 13\, local to San Anto
+ nio).\nRun by From Trash To Treasure.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/TX/San-Antonio/78259/5137188\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/ef7f69c76276f83c/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ef7f69c76276f83c/
+END:VEVENT
+END:VCALENDAR

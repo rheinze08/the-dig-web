@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5e167a7a780d78b-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T150000Z
+DTEND:20261212T190000Z
+SUMMARY:Good Finds in Goodyear
+LOCATION:Goodyear\, AZ 85395 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 8 AM – 12 PM (Saturday\, December 12\, local to Phoen
+ ix).\nRun by Allegro Estate Sales & Services Az LLC.\nOriginal listing (E
+ stateSales.net): https://www.estatesales.net/AZ/Goodyear/85395/5164629\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e5e167a
+ 7a780d78b/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e5e167a7a780d78b/
+END:VEVENT
+END:VCALENDAR

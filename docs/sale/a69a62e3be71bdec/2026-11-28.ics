@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a69a62e3be71bdec-2026-11-28@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Estate Sale-Everything must go
+LOCATION:Arlington\, TX (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: Opens 7 AM (Saturday\, November 28\, local to Dallas–
+ Fort Worth).\nOriginal listing (Craigslist Dallas / Fort Worth): https://
+ www.craigslist.org/view/d/arlington-estate-sale-everything-must-go/txqQwt
+ 1AJXHJu4Ep5yw8iV\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/a69a62e3be71bdec/\nConfirm the address and hours on the origi
+ nal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a69a62e3be71bdec/
+END:VEVENT
+END:VCALENDAR

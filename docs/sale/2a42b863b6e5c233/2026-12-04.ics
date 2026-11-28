@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2a42b863b6e5c233-2026-12-04@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261204T143000Z
+DTEND:20261204T200000Z
+SUMMARY:Contemporary & Vintage Furniture & Everyday Household
+LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture and mirrors.\nHours: 7:30 AM – 1 PM (Friday\, Dece
+ mber 4\, local to Phoenix).\nRun by His & Hers Estate Sale Services.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun-City-
+ West/85375/5174562\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/2a42b863b6e5c233/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2a42b863b6e5c233/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86186f34d2f94748-2026-12-04@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261204T160000Z
+DTEND:20261204T210000Z
+SUMMARY:Denver Hybrid Estate Sale | Antique & Mid-Century Furniture\, Ston
+ eware & More
+LOCATION:Denver\, CO 80224 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 2 PM (Friday\, December 4\, local to Denver).\nRun by Graso
+ ns Of Southwest Denver\, CO.\nOriginal listing (EstateSales.org): https:/
+ /estatesales.org/estate-sales/co/denver/80224/denver-hybrid-estate-sale-a
+ ntique-2475688\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/86186f34d2f94748/\nConfirm the address and hours on the origina
+ l listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/86186f34d2f94748/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6bdf19a457f6cff3-2026-11-28@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261128T150000Z
+DTEND:20261128T204500Z
+SUMMARY:70% Off- Everything Must Go
+LOCATION:1808 Tyler Ave\, Euless\, TX 76040
+DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
+ ours: 9 AM – 2:45 PM (Saturday\, November 28\, local to Dallas–Fort W
+ orth).\nRun by Texoma Auctions & Estate Sales.\nOriginal listing (EstateS
+ ales.net): https://www.estatesales.net/TX/Euless/76040/5174481\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/6bdf19a457f6cff
+ 3/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/6bdf19a457f6cff3/
+END:VEVENT
+END:VCALENDAR

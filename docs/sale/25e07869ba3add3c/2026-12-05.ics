@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:25e07869ba3add3c-2026-12-05@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+SUMMARY:Newsom Station - Holliday's Estate Sale- Vintage 70s & 80s Toys\, 
+ Tools\, Home Decor & Mens Clothing
+LOCATION:Nashville\, TN 37221 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 9 AM – 4 PM (Saturday\, December 5\, local to Nashville).\nRun by Be
+ st Of The Mess.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/TN/Nashville/37221/5174367\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/25e07869ba3add3c/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/25e07869ba3add3c/
+END:VEVENT
+END:VCALENDAR

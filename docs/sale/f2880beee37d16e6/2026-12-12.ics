@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f2880beee37d16e6-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T150000Z
+DTEND:20261212T200000Z
+SUMMARY:Mid-Century Chandler Estate Sale
+LOCATION:Chandler\, AZ 85224 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, kitchen and mid-c
+ entury.\nHours: 8 AM – 1 PM (Saturday\, December 12\, local to Phoenix)
+ .\nRun by Blue Barn Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/AZ/Chandler/85224/5142696\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/\nConfirm
+  the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/
+END:VEVENT
+END:VCALENDAR

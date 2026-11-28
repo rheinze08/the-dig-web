@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c2c130c3e67b5ce-2026-12-11@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:***SUN CITY WEST SOUTHWEST ESTATE SALE***
+LOCATION:Sun City West\, AZ 85375 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture.\nHours: 8 AM – 2 PM (Friday\, December 11\, local
+  to Phoenix).\nRun by Anderson Family Estate Sales & Services\, LLC.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun-City-
+ West/85375/5168058\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/4c2c130c3e67b5ce/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4c2c130c3e67b5ce/
+END:VEVENT
+END:VCALENDAR

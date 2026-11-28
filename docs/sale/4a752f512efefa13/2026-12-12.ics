@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4a752f512efefa13-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:Estate Sale by Family Tree Estates
+LOCATION:South Houston\, TX 77587 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Vehicles.\nHours: 10 AM – 3 PM (Saturday\, December 12\, loc
+ al to Houston).\nRun by Family Tree Estate Sales.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/South-Houston/77587/5165838\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/4a752
+ f512efefa13/\nConfirm the address and hours on the original listing befor
+ e you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4a752f512efefa13/
+END:VEVENT
+END:VCALENDAR

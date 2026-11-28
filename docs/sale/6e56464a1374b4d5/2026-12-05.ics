@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e56464a1374b4d5-2026-12-05@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+SUMMARY:CHANTAL'S PROMOTES A WONDERFUL NORTH AUSTIN ESTATE SALE ( PRE SALE
+  AVAILABLE)
+LOCATION:Austin\, TX 78759 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
+ en.\nHours: 9 AM – 4 PM (Saturday\, December 5\, local to Austin).\nRun
+  by Chantal's.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Austin/78759/5174955\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/6e56464a1374b4d5/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6e56464a1374b4d5/
+END:VEVENT
+END:VCALENDAR

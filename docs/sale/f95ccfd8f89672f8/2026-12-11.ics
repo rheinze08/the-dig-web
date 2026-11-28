@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f95ccfd8f89672f8-2026-12-11@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:DOWNSIZING OFF BRAUN RD
+LOCATION:San Antonio\, TX 78254 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, books and art.\nHours: 9 AM – 
+ 4 PM (Friday\, December 11\, local to San Antonio).\nRun by Estate Sales 
+ By K&D\, LLC.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/TX/San-Antonio/78254/5113734\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/f95ccfd8f89672f8/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f95ccfd8f89672f8/
+END:VEVENT
+END:VCALENDAR

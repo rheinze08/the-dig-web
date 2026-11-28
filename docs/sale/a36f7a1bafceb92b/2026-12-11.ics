@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a36f7a1bafceb92b-2026-12-11@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:Franklin Full House | Franklin\, TN Estate Sale
+LOCATION:Franklin\, TN 37064 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, art\, lamps and mirrors.\nHours: 9 AM 
+ – 3 PM (Friday\, December 11\, local to Nashville).\nRun by Estate Grea
+ ts.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TN/F
+ ranklin/37064/5167074\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/a36f7a1bafceb92b/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a36f7a1bafceb92b/
+END:VEVENT
+END:VCALENDAR

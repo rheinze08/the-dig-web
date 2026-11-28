@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:83c7cb241d4df837-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:*MUST SEE* PACKED 1970s Time Capsule\, Art & Chinoiserie in Buckhe
+ ad
+LOCATION:Atlanta\, GA 30327 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, clothing and art.
+ \nHours: 10 AM – 4 PM (Saturday\, December 12\, local to Atlanta).\nRun
+  by Certified Estate Sales.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/GA/Atlanta/30327/5169924\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/83c7cb241d4df837/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/83c7cb241d4df837/
+END:VEVENT
+END:VCALENDAR

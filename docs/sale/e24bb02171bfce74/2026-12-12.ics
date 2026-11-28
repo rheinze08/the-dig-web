@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e24bb02171bfce74-2026-12-12@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART:20261212T170000Z
+DTEND:20261212T220000Z
+SUMMARY:Lots of Gifts and Goodies in Northglenn
+LOCATION:Northglenn\, CO 80233 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 10 AM – 3 PM (Saturday\, December 12\, local to Denver).\nRun
+  by Meadowlark Estate Services.\nOriginal listing (EstateSales.net): http
+ s://www.estatesales.net/CO/Denver/80233/5171919\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/e24bb02171bfce74/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e24bb02171bfce74/
+END:VEVENT
+END:VCALENDAR

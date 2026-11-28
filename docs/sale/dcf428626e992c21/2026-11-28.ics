@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dcf428626e992c21-2026-11-28@rheinze08.github.io
+DTSTAMP:20261128T190716Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Estate Sale today til 3
+LOCATION:Broomfield\, CO (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: Hours not listed (Saturday\, November 28\, local to Den
+ ver).\nOriginal listing (Craigslist Denver): https://www.craigslist.org/v
+ iew/d/broomfield-estate-sale-today-til/xtTqSxaGeJcztY1tpoeKf5\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/dcf428626e992c21
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/dcf428626e992c21/
+END:VEVENT
+END:VCALENDAR
