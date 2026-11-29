@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6935af29fbd391c6-2026-12-06@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:ESTATE SALE
+LOCATION:82 carribean\, Phoenix\, AZ
+DESCRIPTION:Hours: Hours not listed (Sunday\, December 6\, local to Phoeni
+ x).\nOriginal listing (Craigslist Phoenix): https://www.craigslist.org/vi
+ ew/d/phoenix-estate-sale/6qrWu9J2tZ7sJ43m27CWGJ\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/6935af29fbd391c6/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6935af29fbd391c6/
+END:VEVENT
+END:VCALENDAR

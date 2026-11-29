@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c17f1fc646642a0f-2026-12-05@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
+SUMMARY:World of Wonders at Georgia Tech
+LOCATION:Atlanta\, GA 30318 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and art.\nHours: 10 AM 
+ – 2 PM (Saturday\, December 5\, local to Atlanta).\nRun by Quantum Even
+ ts.\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/A
+ tlanta/30318/5175672\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/c17f1fc646642a0f/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c17f1fc646642a0f/
+END:VEVENT
+END:VCALENDAR

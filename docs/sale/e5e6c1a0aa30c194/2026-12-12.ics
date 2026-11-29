@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5e6c1a0aa30c194-2026-12-12@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261212T140000Z
+DTEND:20261212T230000Z
+SUMMARY:UNIQUE BELLE MEADE ESTATE SALE!!
+LOCATION:Nashville\, TN 37205 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, art\, china and crystal.\nHours: 8 AM – 
+ 5 PM (Saturday\, December 12\, local to Nashville).\nRun by Estate Sales 
+ By Sheila.\nOriginal listing (EstateSales.org): https://estatesales.org/e
+ state-sales/tn/nashville/37205/unique-belle-meade-estate-sale-2472918\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e5e6c1a0
+ aa30c194/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e5e6c1a0aa30c194/
+END:VEVENT
+END:VCALENDAR

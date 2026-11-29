@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:710bdbbf5db84ebc-2026-12-02@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261202T150000Z
+DTEND:20261202T230000Z
+SUMMARY:5 Sales Under One Roof! 50-90% off
+LOCATION:1301 Custer #706 (Directly behind the Tee Time Bar)\, Plano\, TX 
+ 75075
+DESCRIPTION:Hours: 9 AM – 5 PM (Wednesday\, December 2\, local to Dallas
+ –Fort Worth).\nRun by Crush Estate Sales.\nOriginal listing (EstateSale
+ s.net): https://www.estatesales.net/TX/Plano/75075/5175414\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/710bdbbf5db84ebc/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/710bdbbf5db84ebc/
+END:VEVENT
+END:VCALENDAR

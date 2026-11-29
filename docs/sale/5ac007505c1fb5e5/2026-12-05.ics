@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ac007505c1fb5e5-2026-12-05@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+SUMMARY:A Changing Season presents a Holiday Shopping Extravaganza in Flow
+ er Mound
+LOCATION:Flower Mound\, TX 75028 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 4 PM (Saturday\, December 5\, local to Dallas–Fort Worth).\
+ nRun by A Changing Season.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/Flower-Mound/75028/5175102\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/5ac007505c1fb5e5/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5ac007505c1fb5e5/
+END:VEVENT
+END:VCALENDAR

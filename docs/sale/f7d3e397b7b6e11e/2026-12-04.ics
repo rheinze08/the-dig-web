@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7d3e397b7b6e11e-2026-12-04@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261204T153000Z
+DTEND:20261204T220000Z
+SUMMARY:West University Eclectic Military Vintage Full Closets Jewelry Xma
+ s cameras
+LOCATION:Houston\, TX 77005 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9:30 AM – 4 PM (Friday\, December 4\, local to Houston).\nRun by By 
+ Ronnalynn.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/Houston/77005/5175168\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/f7d3e397b7b6e11e/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f7d3e397b7b6e11e/
+END:VEVENT
+END:VCALENDAR

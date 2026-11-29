@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:868cffb06f1db1c1-2026-11-27@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261127T150000Z
+DTEND:20261127T210000Z
+SUMMARY:50% OFF SUNDAY!! Berry Hill Black Friday Sale - Phase 2
+LOCATION:644 West Iris Dr\, Nashville\, TN 37204
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9 AM – 3 PM (Friday\, November 27\, local to Nashville).\nRun
+  by Estate Greats.\nOriginal listing (EstateSales.org): https://estatesal
+ es.org/estate-sales/tn/nashville/37204/50-off-sunday-berry-hill-2475373\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/868cff
+ b06f1db1c1/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/868cffb06f1db1c1/
+END:VEVENT
+END:VCALENDAR

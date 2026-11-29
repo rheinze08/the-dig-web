@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:655f6adfc63d47ae-2026-11-28@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261128T150000Z
+DTEND:20261128T220000Z
+SUMMARY:50% Off\, Sunday November 29 - Plano Remodeling Spectacular Black 
+ Friday Weekend
+LOCATION:3908 Cross Bend Road\, Plano\, TX 75023
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and antiques.\nHours: 9 A
+ M – 4 PM (Saturday\, November 28\, local to Dallas–Fort Worth).\nRun 
+ by Treasures Once More\, LLC.\nOriginal listing (EstateSales.org): https:
+ //estatesales.org/estate-sales/tx/plano/75023/25-off-saturday-november-28
+ -2474108\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/655f6adfc63d47ae/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/655f6adfc63d47ae/
+END:VEVENT
+END:VCALENDAR

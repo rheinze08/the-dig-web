@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8853dc8253f9a0a-2026-12-04@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:Exclusive Designer Collectors Archival Wardrobe Estate Sale - Gucc
+ i\, Versace\, D&G\, Burberry & More
+LOCATION:Frisco\, TX 75033 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Collectibles\, clothing and art.\nHours: 9 AM – 3 PM (Friday
+ \, December 4\, local to Dallas–Fort Worth).\nOriginal listing (EstateS
+ ales.net): https://www.estatesales.net/TX/Frisco/75033/5175324\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/a8853dc8253f9a0
+ a/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/a8853dc8253f9a0a/
+END:VEVENT
+END:VCALENDAR

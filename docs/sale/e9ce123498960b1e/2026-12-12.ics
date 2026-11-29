@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9ce123498960b1e-2026-12-12@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261212T160000Z
+DTEND:20261212T200000Z
+SUMMARY:Ft Hills 3 Million Dollar Home Estate Sale
+LOCATION:Fountain Hills\, AZ 85268 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 1 PM (Saturday\, December 12\, local to Phoeni
+ x).\nRun by Fresh Start Estate Sales.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/AZ/Fountain-Hills/85268/5167479\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/e9ce123498960b1e
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/e9ce123498960b1e/
+END:VEVENT
+END:VCALENDAR

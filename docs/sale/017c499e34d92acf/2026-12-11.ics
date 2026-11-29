@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:017c499e34d92acf-2026-12-11@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261211T150000Z
+DTEND:20261211T190000Z
+SUMMARY:Benson Estate Sales: RSVP NOW! Sugarloaf Country Club
+LOCATION:Duluth\, GA 30097 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, toys & games\, antiques and mirrors.\nH
+ ours: 10 AM – 2 PM (Friday\, December 11\, local to Atlanta).\nRun by B
+ enson Estate Sales & Liquidations.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/GA/Duluth/30097/5175078\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/017c499e34d92acf/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/017c499e34d92acf/
+END:VEVENT
+END:VCALENDAR

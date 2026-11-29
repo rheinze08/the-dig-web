@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1a7a36c0aec58429-2026-11-28@rheinze08.github.io
-DTSTAMP:20261128T190716Z
+DTSTAMP:20261129T193310Z
 DTSTART:20261128T150000Z
-DTEND:20261128T200000Z
+DTEND:20261128T193000Z
 SUMMARY:TIME CAPSULE IN MARIETTA!
 LOCATION:690 Etowah Drive\, Marietta\, GA 30064
-DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, November 28\, local to Atlan
- ta).\nRun by B & B Estate Sales & Appraisals.\nOriginal listing (EstateSa
- les.net): https://www.estatesales.net/GA/Marietta/30064/5168862\nSale pag
- e on The Dig: https://rheinze08.github.io/the-dig-web/sale/1a7a36c0aec584
- 29/\nConfirm the address and hours on the original listing before you tra
- vel.
+DESCRIPTION:Hours: 10 AM – 2:30 PM (Saturday\, November 28\, local to At
+ lanta).\nRun by B & B Estate Sales & Appraisals.\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/GA/Marietta/30064/5168862\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/1a7a36c0aec
+ 58429/\nConfirm the address and hours on the original listing before you 
+ travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1a7a36c0aec58429/
 END:VEVENT
 END:VCALENDAR

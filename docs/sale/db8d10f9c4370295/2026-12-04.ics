@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:db8d10f9c4370295-2026-12-04@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:A Step Back in Time – Vintage Treasures\, Timeless Furniture & A
+ ntique Collectibles Estate Sale
+LOCATION:Houston\, TX 77023 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 9 AM – 3 PM (Friday\, December 4\, local to Houston).\nRun by Wildfl
+ ower Lane Estate Sales.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TX/Houston/77023/5175399\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/db8d10f9c4370295/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/db8d10f9c4370295/
+END:VEVENT
+END:VCALENDAR

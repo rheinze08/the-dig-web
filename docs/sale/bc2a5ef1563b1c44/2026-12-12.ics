@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc2a5ef1563b1c44-2026-12-12@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:All I Want for Christmas Is BIG Savings!
+LOCATION:1304 Leander Dr. Ste 630\, Leander\, TX 78641
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and antiques.\nHours:
+  9 AM – 3 PM (Saturday\, December 12\, local to Austin).\nRun by Next C
+ hapter Co. Estate Sales.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/TX/Leander/78641/5162580\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/bc2a5ef1563b1c44/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/bc2a5ef1563b1c44/
+END:VEVENT
+END:VCALENDAR

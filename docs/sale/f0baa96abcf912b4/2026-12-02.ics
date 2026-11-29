@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0baa96abcf912b4-2026-12-02@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Estate sale in Sun City West
+LOCATION:Sun City West\, AZ (Address releases Monday 9:00 AM)
+DESCRIPTION:Electronics and cameras.\nHours: Hours not listed (Wednesday\,
+  December 2\, local to Phoenix).\nOriginal listing (Craigslist Phoenix): 
+ https://www.craigslist.org/view/d/sun-city-west-estate-sale-in-sun-city/m
+ u6ZvzJHPAqH13c8Fuozb5\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/f0baa96abcf912b4/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f0baa96abcf912b4/
+END:VEVENT
+END:VCALENDAR

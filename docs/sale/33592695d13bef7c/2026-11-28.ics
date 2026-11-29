@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:33592695d13bef7c-2026-11-28@rheinze08.github.io
-DTSTAMP:20261128T190716Z
+DTSTAMP:20261129T193310Z
 DTSTART:20261128T140000Z
 DTEND:20261128T200000Z
 SUMMARY:Garage/Estate Sale
 LOCATION:8932 W Sandra Terrace near 91st Ave South of Bell Rd\, Peoria\, A
  Z
-DESCRIPTION:Furniture\, kitchen\, clothing and christmas decor.\nHours: 7 
- AM – 1 PM (Saturday\, November 28\, local to Phoenix).\nOriginal listin
- g (Craigslist Phoenix): https://www.craigslist.org/view/d/peoria-garage-e
- state-sale/iJW9ZZsqdfShoc3BjVJu6C\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/33592695d13bef7c/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:Furniture\, kitchen\, clothing\, antiques and christmas decor.
+ \nHours: 7 AM – 1 PM (Saturday\, November 28\, local to Phoenix).\nOrig
+ inal listing (Craigslist Phoenix): https://www.craigslist.org/view/d/peor
+ ia-garage-estate-sale/iJW9ZZsqdfShoc3BjVJu6C\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/33592695d13bef7c/\nConfirm the ad
+ dress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/33592695d13bef7c/
 END:VEVENT
 END:VCALENDAR

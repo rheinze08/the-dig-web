@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1bf03be14414d697-2026-12-04@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261204T160000Z
+DTEND:20261204T220000Z
+SUMMARY:Bayou Vista Downsizing Estate Sale
+LOCATION:Bayou Vista\, TX 77563 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 10 AM – 4 PM (Friday\, December 4\, local to Houston).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/Hitchcock/77563/516
+ 8355\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 1bf03be14414d697/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1bf03be14414d697/
+END:VEVENT
+END:VCALENDAR

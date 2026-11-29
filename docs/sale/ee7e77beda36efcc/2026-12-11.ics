@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee7e77beda36efcc-2026-12-11@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:Donna Davis LLC - Estate of Author Margaret Bowles\, Orginal paint
+ ings\,furniture
+LOCATION:Atlanta\, GA 30350 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, clothing\, books\, art and toys & games.\nHours: 1
+ 0 AM – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by Donna Da
+ vis Estate Sales LLC\, Downsizing and Estate Appraisal Services.\nOrigina
+ l listing (EstateSales.org): https://estatesales.org/estate-sales/ga/atla
+ nta/30350/donna-davis-estate-sales-llc-2475846\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/ee7e77beda36efcc/\nConfirm the 
+ address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ee7e77beda36efcc/
+END:VEVENT
+END:VCALENDAR

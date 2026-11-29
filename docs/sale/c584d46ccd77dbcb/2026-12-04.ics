@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c584d46ccd77dbcb-2026-12-04@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261204T160000Z
+DTEND:20261204T230000Z
+SUMMARY:Rewords of life in the sky
+LOCATION:Littleton\, CO 80123 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, clothing and mid-century.\nHours: 9 AM – 4 PM (F
+ riday\, December 4\, local to Denver).\nRun by Estates By Dave.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/CO/Littleton/8012
+ 3/5175474\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/c584d46ccd77dbcb/\nConfirm the address and hours on the original lis
+ ting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c584d46ccd77dbcb/
+END:VEVENT
+END:VCALENDAR

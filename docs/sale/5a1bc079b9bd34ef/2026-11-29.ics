@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a1bc079b9bd34ef-2026-11-29@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261129T150000Z
+DTEND:20261129T210000Z
+SUMMARY:50% Off Sunday!! Hutto\, Tx - Lots of Greatness Still Left
+LOCATION:3333 Co Rd 119\, Hutto\, TX 78634
+DESCRIPTION:Silver.\nHours: 9 AM – 3 PM (Sunday\, November 29\, local to
+  Austin).\nRun by Driftwood Estate Sales.\nOriginal listing (EstateSales.
+ org): https://estatesales.org/estate-sales/tx/hutto/78634/25-off-hutto-tx
+ -lots-2471618\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/5a1bc079b9bd34ef/\nConfirm the address and hours on the original
+  listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5a1bc079b9bd34ef/
+END:VEVENT
+END:VCALENDAR

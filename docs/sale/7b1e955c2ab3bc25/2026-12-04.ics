@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b1e955c2ab3bc25-2026-12-04@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261204T170000Z
+DTEND:20261204T220000Z
+SUMMARY:Fishing Rods\, Reels\, Fly Tying and more in Lakewood!
+LOCATION:Denver\, CO 80214 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 10 AM – 3 PM (Friday\, December 4\, local to Denver).\nRun by Ck & D
+ one.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-
+ sales/co/denver/80214/fishing-rods-reels-fly-tying-2475097\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/7b1e955c2ab3bc25/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7b1e955c2ab3bc25/
+END:VEVENT
+END:VCALENDAR

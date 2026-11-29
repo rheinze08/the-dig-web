@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ec912e6079f4db5-2026-12-12@rheinze08.github.io
+DTSTAMP:20261129T193310Z
+DTSTART:20261212T150000Z
+DTEND:20261212T090000Z
+SUMMARY:30 YEARS OF TREASURES — ESTATE SALE!
+LOCATION:15711 Wood Sorrel\, San Antonio\, TX 78247
+DESCRIPTION:Furniture\, collectibles and kitchen.\nHours: 9 AM – 3 AM (S
+ aturday\, December 12\, local to San Antonio).\nOriginal listing (EstateS
+ ales.org): https://estatesales.org/estate-sales/tx/san-antonio/78247/30-y
+ ears-of-treasures-estate-2474896\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/8ec912e6079f4db5/\nConfirm the address and ho
+ urs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8ec912e6079f4db5/
+END:VEVENT
+END:VCALENDAR
