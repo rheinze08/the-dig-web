@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ba06ceee8145efe1-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T140000Z
+DTEND:20261204T191500Z
+SUMMARY:AtoZ Estate Sales - Sun City Estate Sale No1 (SCC)
+LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Figurines and a red-shaded lamp sit on a glass-front media cab
+ inet. A flat-screen TV sits on a separate stand.\nHours: 7 AM – 12:15 P
+ M (Friday\, December 4\, local to Phoenix).\nRun by A to Z Estate Sales.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun-C
+ ity/85351/5177907\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/ba06ceee8145efe1/\nConfirm the address and hours on the orig
+ inal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ba06ceee8145efe1/
+END:VEVENT
+END:VCALENDAR

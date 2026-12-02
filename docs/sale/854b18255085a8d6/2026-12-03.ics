@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:854b18255085a8d6-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T190000Z
+SUMMARY:Sale By Cyndi
+LOCATION:14440 N Sun Valley Dr\, Sun City\, AZ 85351
+DESCRIPTION:A tiered garden fountain stands near patio tables and chairs. 
+ Indoors\, a beaded chandelier hangs over a table.\nHours: 8 AM – 12 PM 
+ (Thursday\, December 3\, local to Phoenix).\nOriginal listing (EstateSale
+ s.org): https://estatesales.org/estate-sales/az/sun-city/85351/sale-by-cy
+ ndi-2476096\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/854b18255085a8d6/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/854b18255085a8d6/
+END:VEVENT
+END:VCALENDAR

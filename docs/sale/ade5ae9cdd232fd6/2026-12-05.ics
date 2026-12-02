@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ade5ae9cdd232fd6-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T150000Z
+DTEND:20261205T210000Z
+SUMMARY:Next chapter atl estate sales . Well taken care of and organized e
+ state\,
+LOCATION:Jonesboro\, GA 30236 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Photos show a robot vacuum with its dock\, a slat-back porch b
+ ench\, a stepladder and a framed barn scene.\nHours: 10 AM – 4 PM (Satu
+ rday\, December 5\, local to Atlanta).\nRun by Next Chapter Estates Sales
+  Atlanta.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/GA/Jonesboro/30236/5177133\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/ade5ae9cdd232fd6/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ade5ae9cdd232fd6/
+END:VEVENT
+END:VCALENDAR

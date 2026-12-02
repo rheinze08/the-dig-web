@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e97ac0a17360c9d3-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T140000Z
+DTEND:20261204T210000Z
+SUMMARY:Round two of Rich's of Lawrenceville
+LOCATION:Lawrenceville\, GA 30044 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and crystal.\nHours
+ : 9 AM – 4 PM (Friday\, December 4\, local to Atlanta).\nRun by Better 
+ Buy It Now Estate Sales.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/GA/Lawrenceville/30044/5178252\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/e97ac0a17360c9d3/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e97ac0a17360c9d3/
+END:VEVENT
+END:VCALENDAR

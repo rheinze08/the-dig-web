@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b52c21095c5b7e79-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261206T150000Z
+DTEND:20261206T200000Z
+SUMMARY:ARLINGTON’S ARTISTIC TREASURES
+LOCATION:Arlington\, TX 76006 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 9 AM – 2 PM (Sunday\, December 6\, local to Dallas–Fort Wor
+ th).\nRun by Lonestar Estate Sales &liquidation LLC.\nOriginal listing (E
+ stateSales.net): https://www.estatesales.net/TX/Arlington/76006/5175945\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/b52c21
+ 095c5b7e79/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b52c21095c5b7e79/
+END:VEVENT
+END:VCALENDAR

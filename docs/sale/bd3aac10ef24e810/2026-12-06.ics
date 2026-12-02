@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bd3aac10ef24e810-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261206T150000Z
+DTEND:20261206T190000Z
+SUMMARY:75% off Part 2 on Chandler Estate Sale
+LOCATION:Chandler\, AZ 85248 (Address releases Friday 9:00 AM)
+DESCRIPTION:Christmas decor.\nHours: 8 AM – 12 PM (Sunday\, December 6\,
+  local to Phoenix).\nRun by Sun State Estate Sales.\nOriginal listing (Es
+ tateSales.net): https://www.estatesales.net/AZ/Chandler/85248/5178111\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/bd3aac10
+ ef24e810/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/bd3aac10ef24e810/
+END:VEVENT
+END:VCALENDAR

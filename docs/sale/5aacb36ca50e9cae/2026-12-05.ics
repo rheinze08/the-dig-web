@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5aacb36ca50e9cae-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Estate sale
+LOCATION:8600 e broadway\, Mesa\, AZ
+DESCRIPTION:Tools\, furniture and art.\nHours: Opens 8 AM (Saturday\, Dece
+ mber 5\, local to Phoenix).\nOriginal listing (Craigslist Phoenix): https
+ ://www.craigslist.org/view/d/mesa-estate-sale/4pxdry9ZjEtKz4uKpSjHWq\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/5aacb36ca
+ 50e9cae/\nConfirm the address and hours on the original listing before yo
+ u travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5aacb36ca50e9cae/
+END:VEVENT
+END:VCALENDAR

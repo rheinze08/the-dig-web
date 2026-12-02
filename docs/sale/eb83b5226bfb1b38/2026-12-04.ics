@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb83b5226bfb1b38-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:Artfully Collected Sale| Antiques\, David Marsh Furniture\, Talave
+ ra\, Vinyl Records\, and so much more!
+LOCATION:San Antonio\, TX 78212 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, vehicles and art.
+ \nHours: 9 AM – 4 PM (Friday\, December 4\, local to San Antonio).\nRun
+  by Payton Kane Estates.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/TX/San-Antonio/78212/5178387\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/eb83b5226bfb1b38/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/eb83b5226bfb1b38/
+END:VEVENT
+END:VCALENDAR

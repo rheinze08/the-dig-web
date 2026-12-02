@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebae29a0af19cbc0-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T140000Z
+DTEND:20261204T200000Z
+SUMMARY:Mama / Nana's Estate Sale
+LOCATION:Dallas\, TX 75228 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 8 AM – 2 PM (Friday\, December 4\, local to Dallas–Fort Wor
+ th).\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Dallas/75228/5178135\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/ebae29a0af19cbc0/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ebae29a0af19cbc0/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:040b1cde2d3e1f4e-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261206T160000Z
+DTEND:20261206T200000Z
+SUMMARY:Baccarat\, Brighton\, Asian Furniture\, Fine Crystal\, Vintage Col
+ lectibles & Christmas
+LOCATION:Arlington\, TX 76012 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A white blossom tree stands beside a miniature folding screen.
+  A table holds rabbit figurines and a nativity scene.\nHours: 10 AM – 2
+  PM (Sunday\, December 6\, local to Dallas–Fort Worth).\nRun by Mansfie
+ ld Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tx/arlington/76012/baccarat-brighton-asian-furniture-fi
+ ne-2476138\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/040b1cde2d3e1f4e/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/040b1cde2d3e1f4e/
+END:VEVENT
+END:VCALENDAR

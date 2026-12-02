@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:786547c93b912c22-2026-12-11@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261211T140000Z
 DTEND:20261211T210000Z
 SUMMARY:A Single Man. Decorators Estate in Dunwoody
 LOCATION:Atlanta\, GA 30350 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, clothing\, art\, crystal and rugs.\nHours: 9 AM 
- – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by Rhett's Estat
- e Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net
- /GA/Atlanta/30350/5171064\nSale page on The Dig: https://rheinze08.github
- .io/the-dig-web/sale/786547c93b912c22/\nConfirm the address and hours on 
- the original listing before you travel.
+DESCRIPTION:Rows of wine glasses fill glass shelves. A dining table and ch
+ airs sit on a red patterned rug beside a sideboard.\nHours: 9 AM – 4 PM
+  (Friday\, December 11\, local to Atlanta).\nRun by Rhett's Estate Sales.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Atla
+ nta/30350/5171064\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/786547c93b912c22/\nConfirm the address and hours on the orig
+ inal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/786547c93b912c22/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1bf03be14414d697-2026-12-05@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Bayou Vista Downsizing Estate Sale
-LOCATION:Bayou Vista\, TX 77563 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 10 AM – 4 PM (Saturday\, December 5\, local to Houston).\nOriginal li
- sting (EstateSales.net): https://www.estatesales.net/TX/Hitchcock/77563/5
- 168355\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
- e/1bf03be14414d697/\nConfirm the address and hours on the original listin
- g before you travel.
+LOCATION:Bayou Vista\, TX 77563 (Address releases Friday 9:00 AM)
+DESCRIPTION:Boxed Star Wars figures\, Monopoly games and a framed movie po
+ ster appear alongside Halloween decorations.\nHours: 10 AM – 4 PM (Satu
+ rday\, December 5\, local to Houston).\nOriginal listing (EstateSales.net
+ ): https://www.estatesales.net/TX/Hitchcock/77563/5168355\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/1bf03be14414d697/\nC
+ onfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1bf03be14414d697/
 END:VEVENT
 END:VCALENDAR

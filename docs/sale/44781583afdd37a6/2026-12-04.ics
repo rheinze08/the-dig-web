@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44781583afdd37a6-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T150000Z
+DTEND:20261204T200000Z
+SUMMARY:Largest Vintage Sale of the Year! 63 Years of Collecting
+LOCATION:107 Kay Lane\, Fort Worth\, TX 76114
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9 AM – 2 PM (Friday\, December 4\, local to Dallas–Fort Wor
+ th).\nRun by Kitty Wade Estate Sales.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/TX/Fort-Worth/76114/5105760\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/44781583afdd37a6/\nC
+ onfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/44781583afdd37a6/
+END:VEVENT
+END:VCALENDAR

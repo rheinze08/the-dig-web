@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2717a06f5d014db-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T160000Z
+DTEND:20261204T200000Z
+SUMMARY:Griffin Estate Sales| Exceptional Paradise Valley Country Club Est
+ ate Sale
+LOCATION:Paradise Valley\, AZ 85253 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, clothing and books.\nHour
+ s: 9 AM – 1 PM (Friday\, December 4\, local to Phoenix).\nRun by Griffi
+ n Estate Sales\, LLC.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/AZ/Paradise-Valley/85253/5178570\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/c2717a06f5d014db/\nConfirm the 
+ address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c2717a06f5d014db/
+END:VEVENT
+END:VCALENDAR

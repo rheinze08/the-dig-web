@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8ce747b2a79891f2-2026-12-13@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261213T150000Z
 DTEND:20261213T200000Z
 SUMMARY:Talbots\, Ralph Lauren and more!
 LOCATION:Atlanta\, GA 30319 (Address releases Friday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 3 PM (Sunday\, December 13\, local to Atlanta
- ).\nRun by Ruth's Reselling.\nOriginal listing (EstateSales.net): https:/
- /www.estatesales.net/GA/Atlanta/30319/5163852\nSale page on The Dig: http
- s://rheinze08.github.io/the-dig-web/sale/8ce747b2a79891f2/\nConfirm the a
- ddress and hours on the original listing before you travel.
+DESCRIPTION:Two curved-front nightstands flank an upholstered bed. A Bose 
+ Acoustimass module sits on a dresser.\nHours: 10 AM – 3 PM (Sunday\, De
+ cember 13\, local to Atlanta).\nRun by Ruth's Reselling.\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30319/5163852
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8ce7
+ 47b2a79891f2/\nConfirm the address and hours on the original listing befo
+ re you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8ce747b2a79891f2/
 END:VEVENT
 END:VCALENDAR

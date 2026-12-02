@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05062fbf84084883-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:GREAT Variety of Everything! Jewelry\, Furniture & MORE!
+LOCATION:Garland\, TX 75044 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A red barrel chair\, a bow-front dresser with oval pulls\, a w
+ hite flower picture and a bookcase with lower doors.\nHours: 9 AM – 3 P
+ M (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by Vintag
+ e Dreamz.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/Garland/75044/5177106\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/05062fbf84084883/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/05062fbf84084883/
+END:VEVENT
+END:VCALENDAR

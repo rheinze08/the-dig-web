@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:594e22ad28179bbc-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261206T150000Z
+DTEND:20261206T190000Z
+SUMMARY:Scottsdale Eclectic Elegance - Fine Art\, Vintage Furniture\, and 
+ Collectibles
+LOCATION:Scottsdale\, AZ 85250 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 8 AM – 12 PM (Sunday\, December 6\, local to Phoenix).\nRun by In To
+ uch Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/AZ/Scottsdale/85250/5176428\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/594e22ad28179bbc/\nConfirm the address a
+ nd hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/594e22ad28179bbc/
+END:VEVENT
+END:VCALENDAR

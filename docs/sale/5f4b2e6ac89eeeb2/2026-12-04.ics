@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f4b2e6ac89eeeb2-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T140000Z
+DTEND:20261204T210000Z
+SUMMARY:Whimsy\, Wonder & Wonderful Finds in Brooke Farm!
+LOCATION:Dunwoody\, GA 30338 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A painted secretary desk opens to rows of cubbies. A curved gl
+ ass cabinet holds bowls and stemware.\nHours: 9 AM – 4 PM (Friday\, Dec
+ ember 4\, local to Atlanta).\nRun by Rhett's Estate Sales.\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30338/51767
+ 82\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/5f
+ 4b2e6ac89eeeb2/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5f4b2e6ac89eeeb2/
+END:VEVENT
+END:VCALENDAR

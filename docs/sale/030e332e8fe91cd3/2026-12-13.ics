@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:030e332e8fe91cd3-2026-12-13@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:HUGE AURORA Estate Sale! FURNITURE\, TOOLS\,HOME FURNISHINGS\,HOUS
+ EHOLD ITEMS\,ART\,JEWELRY MORE
+LOCATION:Aurora\, CO 80018 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 3 PM (Sunday\, December 13\, local to Denver).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/CO/Aurora/80018/504199
+ 8\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/030
+ e332e8fe91cd3/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/030e332e8fe91cd3/
+END:VEVENT
+END:VCALENDAR

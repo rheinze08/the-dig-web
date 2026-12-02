@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d650812b5988e1b7-2026-12-06@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261206T160000Z
 DTEND:20261206T230000Z
 SUMMARY:Grapevine 2day Estate sale
 LOCATION:Grapevine\, TX 76051 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and books.\nHours: 
- 10 AM – 5 PM (Sunday\, December 6\, local to Dallas–Fort Worth).\nOri
- ginal listing (EstateSales.net): https://www.estatesales.net/TX/Grapevine
- /76051/5175189\nSale page on The Dig: https://rheinze08.github.io/the-dig
- -web/sale/d650812b5988e1b7/\nConfirm the address and hours on the origina
- l listing before you travel.
+DESCRIPTION:A dark sectional\, reclining sofa and armchair are pictured wi
+ th a fireplace console\, patterned dining chairs and stools.\nHours: 10 A
+ M – 5 PM (Sunday\, December 6\, local to Dallas–Fort Worth).\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/TX/Grapevine/760
+ 51/5175189\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/d650812b5988e1b7/\nConfirm the address and hours on the original li
+ sting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d650812b5988e1b7/
 END:VEVENT
 END:VCALENDAR

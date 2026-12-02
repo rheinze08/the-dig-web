@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f0baa96abcf912b4-2026-12-01@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Estate sale in Sun City West
 LOCATION:Sun City West\, AZ (Address releases Monday 9:00 AM)
-DESCRIPTION:Electronics and cameras.\nHours: Hours not listed (Tuesday\, D
- ecember 1\, local to Phoenix).\nOriginal listing (Craigslist Phoenix): ht
- tps://www.craigslist.org/view/d/sun-city-west-estate-sale-in-sun-city/mu6
- ZvzJHPAqH13c8Fuozb5\nSale page on The Dig: https://rheinze08.github.io/th
- e-dig-web/sale/f0baa96abcf912b4/\nConfirm the address and hours on the or
- iginal listing before you travel.
+DESCRIPTION:Spindle-back chairs surround an oval table. A tile-top coffee 
+ table stands in front of a brown three-seat sofa.\nHours: Hours not liste
+ d (Tuesday\, December 1\, local to Phoenix).\nOriginal listing (Craigslis
+ t Phoenix): https://www.craigslist.org/view/d/sun-city-west-estate-sale-i
+ n-sun-city/mu6ZvzJHPAqH13c8Fuozb5\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/f0baa96abcf912b4/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f0baa96abcf912b4/
 END:VEVENT
 END:VCALENDAR

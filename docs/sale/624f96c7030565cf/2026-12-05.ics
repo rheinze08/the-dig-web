@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:624f96c7030565cf-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T160000Z
+DTEND:20261205T220000Z
+SUMMARY:Gorgeous LOADED decorator home
+LOCATION:San Antonio\, TX 78261 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 10 AM – 4 PM (Saturday\, December 5\, local to San Antonio).\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/TX/San-Antoni
+ o/78261/5176449\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/624f96c7030565cf/\nConfirm the address and hours on the origin
+ al listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/624f96c7030565cf/
+END:VEVENT
+END:VCALENDAR

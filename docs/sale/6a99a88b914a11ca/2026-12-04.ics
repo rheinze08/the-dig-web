@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a99a88b914a11ca-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:Shavano Park Collectors and Crafting Paradise Estate Sale!
+LOCATION:San Antonio\, TX 78230 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and art.\nHours: 
+ 9 AM – 4 PM (Friday\, December 4\, local to San Antonio).\nRun by Aes E
+ state Sales.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/TX/San-Antonio/78230/5176317\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/6a99a88b914a11ca/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6a99a88b914a11ca/
+END:VEVENT
+END:VCALENDAR

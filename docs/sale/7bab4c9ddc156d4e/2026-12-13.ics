@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7bab4c9ddc156d4e-2026-12-13@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261213T150000Z
 DTEND:20261213T200000Z
-SUMMARY:PREMIER EAST COBB ESTATE SALE
+SUMMARY:PREMIER EAST COBB ESTATE SALE - TRUCK\, FURN\, PIANO\, ART\, CLOTH
+ ES\, WASHER/DRYER\, FRIDGE & LOTS MORE!
 LOCATION:196 Lakeshore Court\, Marietta\, GA 30067
-DESCRIPTION:Hours: 10 AM – 3 PM (Sunday\, December 13\, local to Atlanta
- ).\nRun by Estate Sales Over Georgia LLC.\nOriginal listing (EstateSales.
- net): https://www.estatesales.net/GA/Marietta/30067/5167764\nSale page on
-  The Dig: https://rheinze08.github.io/the-dig-web/sale/7bab4c9ddc156d4e/\
- nConfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Vehicles\, clothing\, art and pianos.\nHours: 10 AM – 3 PM (
+ Sunday\, December 13\, local to Atlanta).\nRun by Estate Sales Over Georg
+ ia LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/
+ GA/Marietta/30067/5167764\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/7bab4c9ddc156d4e/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7bab4c9ddc156d4e/
 END:VEVENT
 END:VCALENDAR

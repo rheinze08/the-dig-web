@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e25fada59ab5bb50-2026-12-11@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261211T140000Z
+DTEND:20261211T210000Z
+SUMMARY:56 YEARS OF TREASURES – THE CASTLE WAY ESTATE SALE!
+LOCATION:Atlanta\, GA 30345 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and toys & games.\n
+ Hours: 9 AM – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by R
+ eset Services.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/GA/Atlanta/30345/5178093\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/e25fada59ab5bb50/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e25fada59ab5bb50/
+END:VEVENT
+END:VCALENDAR

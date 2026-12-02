@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18374224368e993d-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:HUGE ESTATE SALE! Fri-Sun • 8-4pm
+LOCATION:3316 Vintage Dr\, Round Rock\, TX 78664
+DESCRIPTION:Two green club chairs flank a floral sectional. Tables hold sh
+ aded lamps\, vases and a large black clock.\nHours: Opens 8 AM (Saturday\
+ , December 5\, local to Austin).\nOriginal listing (EstateSales.org): htt
+ ps://estatesales.org/estate-sales/tx/round-rock/78664/huge-estate-sale-fr
+ isun-84pm-2476086\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/18374224368e993d/\nConfirm the address and hours on the orig
+ inal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/18374224368e993d/
+END:VEVENT
+END:VCALENDAR

@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6935af29fbd391c6-2026-12-04@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ESTATE SALE
-LOCATION:82 carribean\, Phoenix\, AZ
-DESCRIPTION:Hours: Hours not listed (Friday\, December 4\, local to Phoeni
- x).\nOriginal listing (Craigslist Phoenix): https://www.craigslist.org/vi
- ew/d/phoenix-estate-sale/6qrWu9J2tZ7sJ43m27CWGJ\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/6935af29fbd391c6/\nConfirm the
-  address and hours on the original listing before you travel.
+LOCATION:Phoenix\, AZ (Address releases Thursday 9:00 AM)
+DESCRIPTION:Four blue canisters sit on a baker's rack. Outdoors are a roun
+ d patio table\, swivel chairs\, a gas grill and plant pots.\nHours: Hours
+  not listed (Friday\, December 4\, local to Phoenix).\nOriginal listing (
+ Craigslist Phoenix): https://www.craigslist.org/view/d/phoenix-estate-sal
+ e/6qrWu9J2tZ7sJ43m27CWGJ\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/6935af29fbd391c6/\nConfirm the address and hours on t
+ he original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6935af29fbd391c6/
 END:VEVENT
 END:VCALENDAR

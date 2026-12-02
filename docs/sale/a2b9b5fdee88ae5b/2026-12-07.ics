@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2b9b5fdee88ae5b-2026-12-07@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261207T150000Z
+DTEND:20261207T180000Z
+SUMMARY:HIGH END CHRISTMAS DECOR & HOME FURNISHINGS IN BARTONVILLE!!
+LOCATION:Bartonville\, TX 76226 (Address releases Friday 9:00 AM)
+DESCRIPTION:A TV-shaped display holds a snowy Christmas village. Purple or
+ chids fill a white multi-spout vase.\nHours: 9 AM – 12 PM (Monday\, Dec
+ ember 7\, local to Dallas–Fort Worth).\nRun by Serenade Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Argyle
+ /76226/5177061\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/a2b9b5fdee88ae5b/\nConfirm the address and hours on the origina
+ l listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a2b9b5fdee88ae5b/
+END:VEVENT
+END:VCALENDAR

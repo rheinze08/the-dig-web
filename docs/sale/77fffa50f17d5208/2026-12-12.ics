@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77fffa50f17d5208-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:Soulshine in Leon Valley
+LOCATION:San Antonio\, TX 78240 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Green glass dessert dishes and a pitcher\, colorful mixing bow
+ ls\, blue floral casseroles and a Peter Rabbit mug.\nHours: 10 AM – 3 P
+ M (Saturday\, December 12\, local to San Antonio).\nRun by Soulshine Esta
+ te Sale Company.\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/TX/San-Antonio/78240/5176746\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/77fffa50f17d5208/\nConfirm the address a
+ nd hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/77fffa50f17d5208/
+END:VEVENT
+END:VCALENDAR

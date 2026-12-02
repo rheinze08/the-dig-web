@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e275ab209f26a3c1-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T140000Z
+DTEND:20261212T210000Z
+SUMMARY:Executive Home- Like New! Pre-sale Opportunities
+LOCATION:Brentwood\, TN 37027 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A tufted bench and nailhead-trimmed chairs flank a long dining
+  table. Upholstered stools line the kitchen island.\nHours: 8 AM – 3 PM
+  (Saturday\, December 12\, local to Nashville).\nRun by Busy Bee Moving S
+ ales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TN
+ /Brentwood/37027/5167590\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/e275ab209f26a3c1/\nConfirm the address and hours on t
+ he original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e275ab209f26a3c1/
+END:VEVENT
+END:VCALENDAR

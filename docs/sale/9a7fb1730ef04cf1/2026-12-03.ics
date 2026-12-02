@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9a7fb1730ef04cf1-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Estate sale
+LOCATION:702 W Solano Dr near 7th ave / Bethany\, Phoenix\, AZ
+DESCRIPTION:Tools\, furniture\, jewelry\, vehicles and kitchen.\nHours: Op
+ ens 8 AM (Thursday\, December 3\, local to Phoenix).\nOriginal listing (C
+ raigslist Phoenix): https://www.craigslist.org/view/d/phoenix-estate-sale
+ /gdB4vHk5nhyDnUa5MwEMeG\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/9a7fb1730ef04cf1/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9a7fb1730ef04cf1/
+END:VEVENT
+END:VCALENDAR

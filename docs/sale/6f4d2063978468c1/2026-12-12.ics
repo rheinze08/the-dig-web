@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6f4d2063978468c1-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T160000Z
+DTEND:20261212T200000Z
+SUMMARY:Sun Lakes Estate Sale - by Integrity Estate Liquidations
+LOCATION:Chandler\, AZ 85248 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 1 PM (Saturday\, December 12\, local to Phoeni
+ x).\nRun by AZ Integrity Estate Liquidations.\nOriginal listing (EstateSa
+ les.net): https://www.estatesales.net/AZ/Chandler/85248/5176464\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/6f4d2063978468
+ c1/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6f4d2063978468c1/
+END:VEVENT
+END:VCALENDAR

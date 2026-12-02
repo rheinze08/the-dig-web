@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2cede56a5496a82-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T160000Z
+DTEND:20261203T220000Z
+SUMMARY:Packed Estate Sale in the home of a Retired Antique Dealer and Sun
+ glasses dealer!!
+LOCATION:Fairview\, TN 37062 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Antiques.\nHours: 10 AM – 4 PM (Thursday\, December 3\, loca
+ l to Nashville).\nRun by New Life Estate Sales.\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/TN/Fairview/37062/5179320\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/c2cede56a549
+ 6a82/\nConfirm the address and hours on the original listing before you t
+ ravel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c2cede56a5496a82/
+END:VEVENT
+END:VCALENDAR

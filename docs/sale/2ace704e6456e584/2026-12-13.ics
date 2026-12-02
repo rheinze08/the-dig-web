@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ace704e6456e584-2026-12-13@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261213T170000Z
+DTEND:20261213T220000Z
+SUMMARY:“Deck the Halls with Luxury” Nashville Estate Sale!
+LOCATION:Nashville\, TN 37205 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A pink handbag marked Balenciaga\, a red knot-front bag\, a cr
+ eam flap bag and a black zippered wristlet.\nHours: 11 AM – 4 PM (Sunda
+ y\, December 13\, local to Nashville).\nRun by Marigold Estate Sales - TN
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/TN/Nas
+ hville/37205/5177280\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/2ace704e6456e584/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2ace704e6456e584/
+END:VEVENT
+END:VCALENDAR

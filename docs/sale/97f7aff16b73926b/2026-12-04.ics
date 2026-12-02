@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97f7aff16b73926b-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:CHANTAL'S PROMOTES A WONDERFUL NORTH AUSTIN ESTATE SALE ( PRE SALE
+  AVAILABLE ON LARGE ITEMS )
+LOCATION:11714 Santa Cruz Dr\, Austin\, TX 78759
+DESCRIPTION:Cameos and strands of beads sit beside rows of boxed rings. A 
+ blue-lined chest holds knives\, spoons and forks.\nHours: 9 AM – 4 PM (
+ Friday\, December 4\, local to Austin).\nRun by Chantal's Estate Sales.\n
+ Original listing (EstateSales.org): https://estatesales.org/estate-sales/
+ tx/austin/78759/chantals-promotes-a-wonderful-north-2476036\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/97f7aff16b73926b/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/97f7aff16b73926b/
+END:VEVENT
+END:VCALENDAR

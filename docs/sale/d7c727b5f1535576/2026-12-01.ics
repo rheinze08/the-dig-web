@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7c727b5f1535576-2026-12-01@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:6028-30 S Flores sale Tues - Friday
+LOCATION:San Antonio\, TX (Address releases Monday 9:00 AM)
+DESCRIPTION:Tools\, collectibles\, vehicles and antiques.\nHours: Opens 10
+  AM (Tuesday\, December 1\, local to San Antonio).\nOriginal listing (Cra
+ igslist San Antonio): https://www.craigslist.org/view/d/san-antonio-flore
+ s-sale-tues-friday/tkWqWGNw1kofkfk7xoHddH\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/d7c727b5f1535576/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d7c727b5f1535576/
+END:VEVENT
+END:VCALENDAR

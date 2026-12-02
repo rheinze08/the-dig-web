@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fe409bfb6db09fe-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T210000Z
+SUMMARY:Discover Treasures in Avondale
+LOCATION:Avondale\, AZ 85392 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing and christmas decor.\nHours: 8 
+ AM – 2 PM (Thursday\, December 3\, local to Phoenix).\nRun by Windsor E
+ state Services.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/AZ/Avondale/85392/5178369\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/7fe409bfb6db09fe/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7fe409bfb6db09fe/
+END:VEVENT
+END:VCALENDAR

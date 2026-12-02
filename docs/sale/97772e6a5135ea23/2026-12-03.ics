@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97772e6a5135ea23-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T210000Z
+SUMMARY:Joyful
+LOCATION:Fayetteville\, GA 30214 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A floral chaise and a wicker sofa have bright pillows. Colorfu
+ l chairs surround a black tile-top table.\nHours: 10 AM – 4 PM (Thursda
+ y\, December 3\, local to Atlanta).\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/GA/Fayetteville/30214/5177331\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/97772e6a5135ea23/\nC
+ onfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/97772e6a5135ea23/
+END:VEVENT
+END:VCALENDAR

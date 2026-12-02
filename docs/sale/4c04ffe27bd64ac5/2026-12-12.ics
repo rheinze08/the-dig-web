@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c04ffe27bd64ac5-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T160000Z
+DTEND:20261212T200000Z
+SUMMARY:Fountain Hills 3 Million Dollar Home Estate Sale
+LOCATION:14238 Territory Trail\, Fountain Hills\, AZ 85268
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: 9 
+ AM – 1 PM (Saturday\, December 12\, local to Phoenix).\nRun by Fresh St
+ art Estate Sales LLC.\nOriginal listing (EstateSales.org): https://estate
+ sales.org/estate-sales/az/fountain-hills/85268/fountain-hills-3-million-d
+ ollar-2476317\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/4c04ffe27bd64ac5/\nConfirm the address and hours on the original
+  listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4c04ffe27bd64ac5/
+END:VEVENT
+END:VCALENDAR

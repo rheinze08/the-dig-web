@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ccc06d300992ba8-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T160000Z
+DTEND:20261205T210000Z
+SUMMARY:Upscale Phoenix Downsizing Estate Sale: Eileen Fisher\, Coach\, Da
+ nsko & Quality Home Goods
+LOCATION:Phoenix\, AZ 85014 (Address releases Friday 9:00 AM)
+DESCRIPTION:An Eileen Fisher cardigan hangs near jackets and a denim skirt
+ . The shoe display includes cuffed UGG boots and sandals.\nHours: 9 AM 
+ – 2 PM (Saturday\, December 5\, local to Phoenix).\nOriginal listing (E
+ stateSales.net): https://www.estatesales.net/AZ/Phoenix/85014/5177766\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/9ccc06d3
+ 00992ba8/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9ccc06d300992ba8/
+END:VEVENT
+END:VCALENDAR

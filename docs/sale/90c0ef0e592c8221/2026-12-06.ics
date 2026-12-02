@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90c0ef0e592c8221-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261206T160000Z
+DTEND:20261206T210000Z
+SUMMARY:The Finer Things
+LOCATION:San Antonio\, TX 78230 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A Sony tube TV sits on a dresser. Patterned pillows and bundle
+ s of bed linens cover a bed.\nHours: 10 AM – 3 PM (Sunday\, December 6\
+ , local to San Antonio).\nRun by Free Bird Home Editing LLC.\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78230
+ /5177358\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/90c0ef0e592c8221/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/90c0ef0e592c8221/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df094ffedea72450-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:Huge Rock&Mineral Collection+X-Mas+Vintage Collectibles+Mens Cloth
+ ing+Vtg Tools++Pics&details coming
+LOCATION:Sun City\, AZ 85373 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, collectibles\, vehicles and clothing.\nHours
+ : 8 AM – 2 PM (Saturday\, December 12\, local to Phoenix).\nRun by Atom
+ ic Estate Sales.\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/AZ/Sun-City/85373/5176413\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/df094ffedea72450/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/df094ffedea72450/
+END:VEVENT
+END:VCALENDAR

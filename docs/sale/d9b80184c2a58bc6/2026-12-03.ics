@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9b80184c2a58bc6-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T210000Z
+SUMMARY:A House Full of Good Finds at Collector's Estate Sale Dec. 3rd\, 4
+ th and 5th.
+LOCATION:204 Bramerton Ct\, Franklin\, TN 37069
+DESCRIPTION:Furniture\, collectibles\, clothing\, books and art.\nHours: 9
+  AM – 3 PM (Thursday\, December 3\, local to Nashville).\nRun by Collec
+ tor's Estate Sales.\nOriginal listing (EstateSales.org): https://estatesa
+ les.org/estate-sales/tn/franklin/37069/a-house-full-of-good-2475966\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/d9b80184c2
+ a58bc6/\nConfirm the address and hours on the original listing before you
+  travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d9b80184c2a58bc6/
+END:VEVENT
+END:VCALENDAR

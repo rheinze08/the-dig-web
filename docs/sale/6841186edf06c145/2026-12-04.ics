@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6841186edf06c145-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:Get It While You Can-Ltd Opportunity!
+LOCATION:Richardson\, TX 75080 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: 9 
+ AM – 4 PM (Friday\, December 4\, local to Dallas–Fort Worth).\nRun by
+  Flycatcher Decor.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Richardson/75080/5174784\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/6841186edf06c145/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6841186edf06c145/
+END:VEVENT
+END:VCALENDAR

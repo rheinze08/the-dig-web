@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4a752f512efefa13-2026-12-11@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
 SUMMARY:Estate Sale by Family Tree Estates
 LOCATION:South Houston\, TX 77587 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Vehicles.\nHours: 10 AM – 4 PM (Friday\, December 11\, local
-  to Houston).\nRun by Family Tree Estate Sales.\nOriginal listing (Estate
- Sales.net): https://www.estatesales.net/TX/South-Houston/77587/5165838\nS
- ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/4a752f5
- 12efefa13/\nConfirm the address and hours on the original listing before 
- you travel.
+DESCRIPTION:Photos show motorcycles\, a black two-door car and two pinball
+  machines marked Bank-A-Ball and Joust.\nHours: 10 AM – 4 PM (Friday\, 
+ December 11\, local to Houston).\nRun by Family Tree Estate Sales.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/TX/South-Houst
+ on/77587/5165838\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/4a752f512efefa13/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4a752f512efefa13/
 END:VEVENT
 END:VCALENDAR

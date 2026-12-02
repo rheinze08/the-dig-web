@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d6252b163b6c34f-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T173000Z
+DTEND:20261203T223000Z
+SUMMARY:AZ JeM Group
+LOCATION:Scottsdale\, AZ 85254 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 10:30 AM – 3:30 PM (Thursday\, December 3\, local to Phoenix)
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sco
+ ttsdale/85254/5177958\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/1d6252b163b6c34f/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1d6252b163b6c34f/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60d0370e7141903e-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T160000Z
+DTEND:20261206T000000Z
+SUMMARY:Warehouse Sale And Holiday Open House With Santa
+LOCATION:Decatur\, GA 30032 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 11 AM – 7 PM (Saturday\, December 5\, local to Atlant
+ a).\nRun by Bennett And Sudderth LLC.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/GA/Decatur/30032/5179464\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/60d0370e7141903e/\nConf
+ irm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/60d0370e7141903e/
+END:VEVENT
+END:VCALENDAR

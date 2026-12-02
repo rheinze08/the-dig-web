@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:db8d10f9c4370295-2026-12-05@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261205T150000Z
 DTEND:20261205T210000Z
 SUMMARY:A Step Back in Time – Vintage Treasures\, Timeless Furniture & A
  ntique Collectibles Estate Sale
 LOCATION:Houston\, TX 77023 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
- s: 9 AM – 3 PM (Saturday\, December 5\, local to Houston).\nRun by Wild
- flower Lane Estate Sales.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/TX/Houston/77023/5175399\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/db8d10f9c4370295/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:Floral armchairs flank a console radio. Framed pictures and a 
+ tabletop radio sit on a blue sofa.\nHours: 9 AM – 3 PM (Saturday\, Dece
+ mber 5\, local to Houston).\nRun by Wildflower Lane Estate Sales.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TX/Houston/7702
+ 3/5175399\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/db8d10f9c4370295/\nConfirm the address and hours on the original lis
+ ting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/db8d10f9c4370295/
 END:VEVENT
 END:VCALENDAR

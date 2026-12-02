@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:352dbf5e439f46ad-2026-12-07@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261207T150000Z
+DTEND:20261207T210000Z
+SUMMARY:Moving On Estate Sale ~ Embry Hills ~ Atlanta ~ DOOZIE OF A SALE!
+LOCATION:Atlanta\, GA 30341 (Address releases Friday 9:00 AM)
+DESCRIPTION:Cane-back chairs ring an oval dining table. Blue stemware and 
+ platters fill a second table near the china cabinet.\nHours: 10 AM – 4 
+ PM (Monday\, December 7\, local to Atlanta).\nRun by Mary Monroe Ltd (mov
+ ing On Estate Sale).\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/GA/Atlanta/30341/5177322\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/352dbf5e439f46ad/\nConfirm the address a
+ nd hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/352dbf5e439f46ad/
+END:VEVENT
+END:VCALENDAR

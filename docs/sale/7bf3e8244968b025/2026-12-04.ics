@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7bf3e8244968b025-2026-12-04@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261204T150000Z
 DTEND:20261204T210000Z
 SUMMARY:Cozy and Collected...Presented by Nanette
 LOCATION:Kennesaw\, GA 30152 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Friday\, December 4\, local to Atlanta)
- .\nRun by Signature Estate Sales.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/GA/Kennesaw/30152/5130249\nSale page on The Dig
- : https://rheinze08.github.io/the-dig-web/sale/7bf3e8244968b025/\nConfirm
-  the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, kitchen and christmas decor.\nHours: 10 AM – 4 P
+ M (Friday\, December 4\, local to Atlanta).\nRun by Signature Estate Sale
+ s.\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Ke
+ nnesaw/30152/5130249\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/7bf3e8244968b025/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7bf3e8244968b025/
 END:VEVENT
 END:VCALENDAR

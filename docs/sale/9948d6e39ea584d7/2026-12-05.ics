@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9948d6e39ea584d7-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T170000Z
+DTEND:20261205T230000Z
+SUMMARY:🔥 2-DAY SALE – CLEARNACE SALE – EVERYTHING MUST GO 🔥
+LOCATION:5812 W 80th Cir\, Arvada\, CO 80003
+DESCRIPTION:Boots fill several shelves. Other photos show rows of sneakers
+ \, handbags\, folded jeans and two blue armchairs.\nHours: 10 AM – 4 PM
+  (Saturday\, December 5\, local to Denver).\nRun by Caring Transitions No
+ rth West Denver.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/co/arvada/80003/2day-sale-clearnace-sale-everything-247
+ 6150\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 9948d6e39ea584d7/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9948d6e39ea584d7/
+END:VEVENT
+END:VCALENDAR

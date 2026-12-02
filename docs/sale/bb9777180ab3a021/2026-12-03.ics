@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb9777180ab3a021-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T210000Z
+SUMMARY:Bits and Pieces in Euless-Chic & Colorful Air B&B Liquidation
+LOCATION:Euless\, TX 76039 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:An orange sofa and armchair sit on a patterned rug. Framed Mat
+ isse prints hang on the wall and rest on the mantel.\nHours: 9 AM – 3 P
+ M (Thursday\, December 3\, local to Dallas–Fort Worth).\nRun by Bits An
+ d Pieces Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/TX/Euless/76039/5177658\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/bb9777180ab3a021/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/bb9777180ab3a021/
+END:VEVENT
+END:VCALENDAR

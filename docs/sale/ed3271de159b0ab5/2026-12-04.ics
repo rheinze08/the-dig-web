@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed3271de159b0ab5-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T140000Z
+DTEND:20261204T191500Z
+SUMMARY:AtoZ Estate Sales - Sun City Estate Sale No2 (SCB)
+LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and art.\nHours:
+  7 AM – 12:15 PM (Friday\, December 4\, local to Phoenix).\nRun by A to
+  Z Estate Sales.\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/AZ/Sun-City/85351/5177916\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/ed3271de159b0ab5/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ed3271de159b0ab5/
+END:VEVENT
+END:VCALENDAR

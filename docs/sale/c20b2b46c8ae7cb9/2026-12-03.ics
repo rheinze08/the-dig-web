@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c20b2b46c8ae7cb9-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T140000Z
+DTEND:20261203T191500Z
+SUMMARY:AtoZ Estate Sales - Peoria Estate Sale
+LOCATION:Peoria\, AZ 85381 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A striped bedspread covers a white bed with a curved headboard
+ . A bedside lamp sits on a black three-drawer nightstand.\nHours: 7 AM 
+ – 12:15 PM (Thursday\, December 3\, local to Phoenix).\nRun by A to Z E
+ state Sales.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/AZ/Peoria/85381/5177922\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/c20b2b46c8ae7cb9/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c20b2b46c8ae7cb9/
+END:VEVENT
+END:VCALENDAR

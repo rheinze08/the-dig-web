@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:86186f34d2f94748-2026-12-05@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261205T160000Z
 DTEND:20261205T210000Z
 SUMMARY:Denver Hybrid Estate Sale | Antique & Mid-Century Furniture\, Ston
  eware & More
 LOCATION:Denver\, CO 80224 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
- urs: 9 AM – 2 PM (Saturday\, December 5\, local to Denver).\nRun by Gra
- sons Of Southwest Denver\, CO.\nOriginal listing (EstateSales.org): https
- ://estatesales.org/estate-sales/co/denver/80224/denver-hybrid-estate-sale
- -antique-2475688\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/86186f34d2f94748/\nConfirm the address and hours on the origi
- nal listing before you travel.
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 2 PM (Saturday\, December 5\, local to Denver).\nRun by Grason
+ s Of Southwest Denver\, CO.\nOriginal listing (EstateSales.org): https://
+ estatesales.org/estate-sales/co/denver/80224/denver-hybrid-estate-sale-an
+ tique-2475688\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/86186f34d2f94748/\nConfirm the address and hours on the original
+  listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/86186f34d2f94748/
 END:VEVENT
 END:VCALENDAR

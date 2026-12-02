@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:949f76638e78aaf2-2026-12-12@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261212T160000Z
 DTEND:20261212T220000Z
 SUMMARY:Bulverde Estate Sale…pictures updated
 LOCATION:San Antonio\, TX 78261 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture.\nHours: 10 AM – 4 PM (Saturday\, December 12\, lo
- cal to San Antonio).\nRun by The Elite Group Estate Sales\, LLC.\nOrigina
- l listing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/7
- 8261/5157930\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
- eb/sale/949f76638e78aaf2/\nConfirm the address and hours on the original 
- listing before you travel.
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and kitchen.\nHo
+ urs: 10 AM – 4 PM (Saturday\, December 12\, local to San Antonio).\nRun
+  by The Elite Group Estate Sales\, LLC.\nOriginal listing (EstateSales.ne
+ t): https://www.estatesales.net/TX/San-Antonio/78261/5157930\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/949f76638e78aaf2/
+ \nConfirm the address and hours on the original listing before you travel
+ .
 URL:https://rheinze08.github.io/the-dig-web/sale/949f76638e78aaf2/
 END:VEVENT
 END:VCALENDAR

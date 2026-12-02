@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fd45c998d597313-2026-12-02@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Leather Couch\, French Cabinet\, Dressers and more!
+LOCATION:Sandy Springs\, GA 30328 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, electronics\, crystal and mid-century.\
+ nHours: Opens 10 AM (Wednesday\, December 2\, local to Atlanta).\nRun by 
+ Dunwoody Estate Treasures.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/GA/Atlanta/30328/5176569\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/
+END:VEVENT
+END:VCALENDAR

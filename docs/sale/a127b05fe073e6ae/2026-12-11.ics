@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a127b05fe073e6ae-2026-12-11@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Vintage West University Estate Treasures for All just in time for 
+ Christmas!
+LOCATION:Houston\, TX 77005 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, antiques and christmas decor.\nHours: 9 
+ AM – 4 PM (Friday\, December 11\, local to Houston).\nRun by Margie Bee
+ gle Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/Houston/77005/5176308\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/a127b05fe073e6ae/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a127b05fe073e6ae/
+END:VEVENT
+END:VCALENDAR

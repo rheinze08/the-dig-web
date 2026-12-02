@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e92541f3f6d53d26-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T220000Z
+SUMMARY:Fresh Discounts Up To 75% OFF
+LOCATION:Atlanta\, GA 30318 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, books\, art and antiques.\nHours: 10 AM – 5 PM (
+ Thursday\, December 3\, local to Atlanta).\nRun by The Turnage Place Esta
+ te Sales Co..\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/GA/Atlanta/30318/5175876\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/e92541f3f6d53d26/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e92541f3f6d53d26/
+END:VEVENT
+END:VCALENDAR

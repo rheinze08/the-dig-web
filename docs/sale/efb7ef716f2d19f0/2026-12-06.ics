@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:efb7ef716f2d19f0-2026-12-06@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261206T160000Z
 DTEND:20261206T210000Z
 SUMMARY:Holiday Treasures & Fabulous Finds – A Five-Consignor Estate Sal
  e in One Location!
 LOCATION:Denver\, CO 80222 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and art.\nHours: 9 
- AM – 2 PM (Sunday\, December 6\, local to Denver).\nRun by Clearpath Es
- tate Sales\, LLC.\nOriginal listing (EstateSales.net): https://www.estate
- sales.net/CO/Denver/80222/5174253\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/efb7ef716f2d19f0/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, art and toys & games.\nHo
+ urs: 9 AM – 2 PM (Sunday\, December 6\, local to Denver).\nRun by Clear
+ path Estate Sales\, LLC.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/CO/Denver/80222/5174253\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/efb7ef716f2d19f0/\nConfirm the addres
+ s and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/efb7ef716f2d19f0/
 END:VEVENT
 END:VCALENDAR

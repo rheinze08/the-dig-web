@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa0dff904baa0be1-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T160000Z
+DTEND:20261203T220000Z
+SUMMARY:PACKED Franklin Estate Sale! This is going to be amazing!
+LOCATION:Franklin\, TN 37064 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Thursday\, December 3\, local to Nashvi
+ lle).\nRun by New Life Estate Sales.\nOriginal listing (EstateSales.org):
+  https://estatesales.org/estate-sales/tn/franklin/37064/packed-franklin-e
+ state-sale-this-2476169\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/fa0dff904baa0be1/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/fa0dff904baa0be1/
+END:VEVENT
+END:VCALENDAR

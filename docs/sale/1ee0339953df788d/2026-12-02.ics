@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ee0339953df788d-2026-12-02@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mahogany and Marble Furniture\, Tons of Decor\, China Never Opened
+ \, Outdoor Must Haves
+LOCATION:Atlanta\, GA 30338 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:A black grand piano and bench\, a sideboard with turned legs\,
+  a mirrored dresser and a lamp with a rose-patterned shade.\nHours: Opens
+  10 AM (Wednesday\, December 2\, local to Atlanta).\nRun by Dunwoody Esta
+ te Treasures.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/GA/Atlanta/30338/5170545\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/1ee0339953df788d/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1ee0339953df788d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b9276d1c4ce6a0bd-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T170000Z
+DTEND:20261205T230000Z
+SUMMARY:2-DAY SALE – CLEARNACE SALE – EVERYTHING MUST GO
+LOCATION:Arvada\, CO 80003 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Shelves hold diapers and baby bottles. Tables display small sh
+ oes\, bodysuits and a blue zip-up romper.\nHours: 10 AM – 4 PM (Saturda
+ y\, December 5\, local to Denver).\nRun by Caring Transitions of Northwes
+ t Denver.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/CO/Arvada/80003/5177763\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/b9276d1c4ce6a0bd/\nConfirm the address and hours on 
+ the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b9276d1c4ce6a0bd/
+END:VEVENT
+END:VCALENDAR

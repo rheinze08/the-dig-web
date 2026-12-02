@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d212e6a42956c6b9-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T150000Z
+DTEND:20261212T200000Z
+SUMMARY:Huge 3 Day Collectibles\, Vintage and MORE Mesa Estate Sale by Rad
+ iant Estate Sales
+LOCATION:Mesa\, AZ 85201 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and vehic
+ les.\nHours: 8 AM – 1 PM (Saturday\, December 12\, local to Phoenix).\n
+ Run by Radiant Estate Sales.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/AZ/Mesa/85201/5170668\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/d212e6a42956c6b9/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d212e6a42956c6b9/
+END:VEVENT
+END:VCALENDAR

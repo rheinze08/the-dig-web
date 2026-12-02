@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:51eaab85f9306e2b-2026-12-11@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Incredible Historic Lake Como/Westover Hills Time Capsule Estate S
  ale
 LOCATION:Fort Worth\, TX 76107 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
- urs: Opens 10 AM (Friday\, December 11\, local to Dallas–Fort Worth).\n
- Run by Labelz Reborn.\nOriginal listing (EstateSales.net): https://www.es
- tatesales.net/TX/Fort-Worth/76107/5167788\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/51eaab85f9306e2b/\nConfirm the addre
- ss and hours on the original listing before you travel.
+DESCRIPTION:Oval-back chairs surround a round table. Other photos show two
+  sofas\, pale tufted armchairs and a floral armchair.\nHours: Opens 10 AM
+  (Friday\, December 11\, local to Dallas–Fort Worth).\nRun by Labelz Re
+ born.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Fort-Worth/76107/5167788\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/51eaab85f9306e2b/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/51eaab85f9306e2b/
 END:VEVENT
 END:VCALENDAR

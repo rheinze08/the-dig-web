@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d384ceb60c6b2c8-2026-12-05@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261205T150000Z
+DTEND:20261205T210000Z
+SUMMARY:Come Find Your PERFECT PIECE at this GORGEOUS Home in Alpharetta!
+LOCATION:Alpharetta\, GA 30005 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A tall table lamp sits on a glass-top end table. Another photo
+  shows a mortar and pestle.\nHours: 10 AM – 4 PM (Saturday\, December 5
+ \, local to Atlanta).\nRun by The Perfect Piece Estate Liquidators\, Inc.
+ .\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sal
+ es/ga/alpharetta/30005/come-find-your-perfect-piece-2472985\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/5d384ceb60c6b2c8/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5d384ceb60c6b2c8/
+END:VEVENT
+END:VCALENDAR

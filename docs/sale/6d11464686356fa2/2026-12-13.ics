@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d11464686356fa2-2026-12-13@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Estate Sale: Shop\, Welding\, Jewelry\, Woodworking\, & Garden Equ
+ ipment
+LOCATION:Phoenix\, AZ (Address releases Saturday 9:00 AM)
+DESCRIPTION:Tools and jewelry.\nHours: Opens 9 AM (Sunday\, December 13\, 
+ local to Phoenix).\nOriginal listing (Craigslist Phoenix): https://www.cr
+ aigslist.org/view/d/phoenix-estate-sale-shop-welding/dwFqvX2L81cALVkPaSTT
+ 3x\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/6d
+ 11464686356fa2/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6d11464686356fa2/
+END:VEVENT
+END:VCALENDAR

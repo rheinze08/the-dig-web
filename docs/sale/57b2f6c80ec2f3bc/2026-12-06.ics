@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57b2f6c80ec2f3bc-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261206T170000Z
+DTEND:20261206T220000Z
+SUMMARY:Mid-Century Charm & Vintage Treasures Estate Sale
+LOCATION:Scottsdale\, AZ 85255 (Address releases Friday 9:00 AM)
+DESCRIPTION:A Nintendo GameCube sits with three controllers and game cases
+ . Shelves hold bull figurines and a Roman-numeral clock.\nHours: 10 AM 
+ – 3 PM (Sunday\, December 6\, local to Phoenix).\nRun by Mc Estate Sale
+ s.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sc
+ ottsdale/85255/5176917\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/57b2f6c80ec2f3bc/\nConfirm the address and hours on the
+  original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/57b2f6c80ec2f3bc/
+END:VEVENT
+END:VCALENDAR

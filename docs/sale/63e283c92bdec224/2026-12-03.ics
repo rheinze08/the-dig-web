@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:63e283c92bdec224-2026-12-03@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261203T153000Z
 DTEND:20261203T223000Z
 SUMMARY:Estate Sale - Alamo Heights\, 312 Joliet
 LOCATION:312 Joliet\, Alamo Heights\, TX 78209
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 9:30 AM – 4:30 PM (Thursday\, December 3\, local to San Antonio).\nRu
- n by Marcia Harris Antiques & Estate Sales LLC.\nOriginal listing (Estate
- Sales.net): https://www.estatesales.net/TX/San-Antonio/78209/5175717\nSal
- e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/63e283c92
- bdec224/\nConfirm the address and hours on the original listing before yo
- u travel.
+DESCRIPTION:Duck decoys line a shelf above colorful figurines. A striped l
+ oveseat sits beneath framed floral art.\nHours: 9:30 AM – 4:30 PM (Thur
+ sday\, December 3\, local to San Antonio).\nRun by Marcia Harris Antiques
+  & Estate Sales LLC.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/San-Antonio/78209/5175717\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/63e283c92bdec224/\nConfirm the addre
+ ss and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/63e283c92bdec224/
 END:VEVENT
 END:VCALENDAR

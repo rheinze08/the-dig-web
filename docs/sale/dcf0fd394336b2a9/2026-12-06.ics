@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dcf0fd394336b2a9-2026-12-06@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Victorian style Estate Sale: Dolls\, Books\, Jewelry and More!
+LOCATION:400 Homestead Drive\, Kyle\, TX
+DESCRIPTION:Jewelry\, books\, toys & games and dolls.\nHours: Opens 10 AM 
+ (Sunday\, December 6\, local to Austin).\nOriginal listing (Craigslist Au
+ stin): https://www.craigslist.org/view/d/kyle-victorian-style-estate-sale
+ -dolls/hPsgVzLMxwywFJAdQQBaYN\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/dcf0fd394336b2a9/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/dcf0fd394336b2a9/
+END:VEVENT
+END:VCALENDAR

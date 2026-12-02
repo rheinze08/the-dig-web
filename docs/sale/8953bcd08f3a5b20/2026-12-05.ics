@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8953bcd08f3a5b20-2026-12-05@rheinze08.github.io
-DTSTAMP:20261129T193310Z
+DTSTAMP:20261202T133952Z
 DTSTART:20261205T150000Z
 DTEND:20261206T000000Z
 SUMMARY:League City Estate Sale ***Huge***
 LOCATION:League City\, TX 77573 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, collectibles\, kitchen and cloth
- ing.\nHours: 9 AM – 6 PM (Saturday\, December 5\, local to Houston).\nR
- un by Yolanda's Estate Sales.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/TX/League-City/77573/5175360\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/8953bcd08f3a5b20/\nConfirm 
- the address and hours on the original listing before you travel.
+DESCRIPTION:Two brown recliners flank a glass-top table with a cowboy-them
+ ed lamp. A tiered chandelier hangs over the dining area.\nHours: 9 AM –
+  6 PM (Saturday\, December 5\, local to Houston).\nRun by Yolanda's Estat
+ e Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /TX/League-City/77573/5175360\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/8953bcd08f3a5b20/\nConfirm the address and hours
+  on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8953bcd08f3a5b20/
 END:VEVENT
 END:VCALENDAR

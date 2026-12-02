@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:289a8a90e43e8ad6-2026-12-03@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261203T150000Z
+DTEND:20261203T210000Z
+SUMMARY:Husband and wife Estate sales
+LOCATION:Chandler\, AZ 85225 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Fishing rods lean against the wall\, and bins hold reels\, col
+ orful lures and bobbers.\nHours: 8 AM – 2 PM (Thursday\, December 3\, l
+ ocal to Phoenix).\nRun by Husband And Wife Estate Sales.\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/AZ/Chandler/85225/517705
+ 2\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/289
+ a8a90e43e8ad6/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/289a8a90e43e8ad6/
+END:VEVENT
+END:VCALENDAR

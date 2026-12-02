@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8d76474c61d6223b-2026-12-12@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261212T170000Z
+DTEND:20261212T220000Z
+SUMMARY:Clean Contemporary Estate in Sloan’s Lake
+LOCATION:Denver\, CO 80212 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and art.\nHours: 10 AM 
+ – 3 PM (Saturday\, December 12\, local to Denver).\nRun by Meadowlark E
+ state Services.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/CO/Denver/80212/5179287\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/8d76474c61d6223b/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8d76474c61d6223b/
+END:VEVENT
+END:VCALENDAR

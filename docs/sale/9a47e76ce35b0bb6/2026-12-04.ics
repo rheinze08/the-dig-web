@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9a47e76ce35b0bb6-2026-12-04@rheinze08.github.io
+DTSTAMP:20261202T133952Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:Getting out of the junk business sale
+LOCATION:Mount Juliet\, TN 37122 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, December 4\, local to Nashville
+ ).\nOriginal listing (EstateSales.net): https://www.estatesales.net/TN/Mo
+ unt-Juliet/37122/5177304\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/9a47e76ce35b0bb6/\nConfirm the address and hours on t
+ he original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9a47e76ce35b0bb6/
+END:VEVENT
+END:VCALENDAR
