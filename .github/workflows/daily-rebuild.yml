@@ -25,6 +25,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Put the local Node.js on the path
+        run: |
+          if [ -d /opt/node/bin ]; then echo "/opt/node/bin" >> "$GITHUB_PATH"; fi
+
       - name: Rebuild and publish
         env:
           GITHUB_TOKEN: ${{ github.token }}
