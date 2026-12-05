@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:356a03e58ea3b05f-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T160000Z
 DTEND:20261205T210000Z
-SUMMARY:Clear Out Sale. Most items 75% off
-LOCATION:Trophy Club\, TX 76262 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and kitchen.\nHo
- urs: 10 AM – 3 PM (Saturday\, December 5\, local to Dallas–Fort Worth
- ).\nRun by Trophy Estate Sale.\nOriginal listing (EstateSales.net): https
- ://www.estatesales.net/TX/Roanoke/76262/5177640\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/356a03e58ea3b05f/\nConfirm the
-  address and hours on the original listing before you travel.
+SUMMARY:Clear Out Sale. 75% off most items
+LOCATION:104 Forest Hill Dr\, Trophy Club\, TX 76262
+DESCRIPTION:Two dolls wear matching striped shirts. Other photos show a ta
+ bletop Christmas tree and a tall green bud vase.\nHours: 10 AM – 3 PM (
+ Saturday\, December 5\, local to Dallas–Fort Worth).\nRun by Trophy Est
+ ate Sale.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/Roanoke/76262/5177640\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/356a03e58ea3b05f/\nConfirm the address and hours on
+  the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/356a03e58ea3b05f/
 END:VEVENT
 END:VCALENDAR

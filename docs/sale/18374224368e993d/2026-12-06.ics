@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:18374224368e993d-2026-12-06@rheinze08.github.io
-DTSTAMP:20261202T133952Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:HUGE ESTATE SALE! Fri-Sun • 8-4pm
-LOCATION:3316 Vintage Dr\, Round Rock\, TX 78664
+DTSTAMP:20261205T043053Z
+DTSTART:20261206T140000Z
+DTEND:20261206T220000Z
+SUMMARY:Vintage Drive Estate Sale
+LOCATION:3316 Vintage Drive\, Round Rock\, TX 78664
 DESCRIPTION:Two green club chairs flank a floral sectional. Tables hold sh
- aded lamps\, vases and a large black clock.\nHours: Opens 8 AM (Sunday\, 
- December 6\, local to Austin).\nOriginal listing (EstateSales.org): https
- ://estatesales.org/estate-sales/tx/round-rock/78664/huge-estate-sale-fris
- un-84pm-2476086\nSale page on The Dig: https://rheinze08.github.io/the-di
- g-web/sale/18374224368e993d/\nConfirm the address and hours on the origin
- al listing before you travel.
+ aded lamps\, vases and a large black clock.\nHours: 8 AM – 4 PM (Sunday
+ \, December 6\, local to Austin).\nRun by Bluebonnets & Lace Estate Sales
+ .\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sal
+ es/tx/round-rock/78664/huge-estate-sale-frisun-84pm-2476086\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/18374224368e993d/\
+ nConfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/18374224368e993d/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e17ba86f065e4bc4-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Festive Fun in Frisco
+LOCATION:Frisco\, TX 75033 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Blue armchairs flank a glass-top coffee table. Other photos sh
+ ow lamps\, teacups and a mirrored cabinet.\nHours: 9 AM – 4 PM (Friday\
+ , December 11\, local to Dallas–Fort Worth).\nRun by Chickadee Lane Est
+ ate And Moving Sales\, LLC.\nOriginal listing (EstateSales.org): https://
+ estatesales.org/estate-sales/tx/frisco/75033/festive-fun-in-frisco-247654
+ 6\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e17
+ ba86f065e4bc4/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e17ba86f065e4bc4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91b8657434bdfc9c-2026-12-12@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:Aglow in Addison
+LOCATION:Addison\, TX 75001 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:An upright piano has a bench. Tree-patterned plates and mugs s
+ it on a dining table\, and floral art hangs above a sofa.\nHours: 9 AM 
+ – 4 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by
+  Chickadee Lane Estate And Moving Sales\, LLC.\nOriginal listing (EstateS
+ ales.org): https://estatesales.org/estate-sales/tx/addison/75001/aglow-in
+ -addison-2476541\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/91b8657434bdfc9c/\nConfirm the address and hours on the origi
+ nal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/91b8657434bdfc9c/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b39f4331308c27ad-2026-12-06@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261206T170000Z
 DTEND:20261206T210000Z
 SUMMARY:Houston Estate Sale!
-LOCATION:Houston\, TX 77071 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and electronics.\nHours
- : 11 AM – 3 PM (Sunday\, December 6\, local to Houston).\nRun by Elite 
- Estate Sales Inc.\nOriginal listing (EstateSales.org): https://estatesale
- s.org/estate-sales/tx/houston/77071/houston-estate-sale-2474981\nSale pag
- e on The Dig: https://rheinze08.github.io/the-dig-web/sale/b39f4331308c27
- ad/\nConfirm the address and hours on the original listing before you tra
- vel.
+LOCATION:7923 Albin Ln\, Houston\, TX 77071
+DESCRIPTION:Stemware and plates cover a table. A tall floor lamp stands ne
+ ar a sofa\, and books fill a bookcase.\nHours: 11 AM – 3 PM (Sunday\, D
+ ecember 6\, local to Houston).\nRun by Elite Estate Sales Inc.\nOriginal 
+ listing (EstateSales.org): https://estatesales.org/estate-sales/tx/housto
+ n/77071/houston-estate-sale-2474981\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/b39f4331308c27ad/\nConfirm the address and
+  hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b39f4331308c27ad/
 END:VEVENT
 END:VCALENDAR

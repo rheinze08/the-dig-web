@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6672ccb2cc2ba9da-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Arlington Estate sale C S & M
+LOCATION:Arlington\, TX (Address releases Thursday 9:00 AM)
+DESCRIPTION:Large portrait posters\, a box of records\, a mirrored headboa
+ rd and racks of colorful shirts are pictured.\nHours: Hours not listed (F
+ riday\, December 4\, local to Dallas–Fort Worth).\nOriginal listing (Cr
+ aigslist Dallas / Fort Worth): https://www.craigslist.org/view/d/arlingto
+ n-arlington-estate-sale-s/3iNjeRnyr6Lw2T7pSFThgS\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/6672ccb2cc2ba9da/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6672ccb2cc2ba9da/
+END:VEVENT
+END:VCALENDAR

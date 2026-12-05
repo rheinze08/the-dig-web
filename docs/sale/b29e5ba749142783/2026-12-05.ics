@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b29e5ba749142783-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
+SUMMARY:Rural Floresville Estate Sale
+LOCATION:224 Misty Bend\, Floresville\, TX 78114
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 10 AM – 5 PM (Saturday\, December 5\, local to San Antonio).\nRun by
+  Denny Harrison.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tx/floresville/78114/rural-floresville-estate-sale-2473
+ 938\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/b
+ 29e5ba749142783/\nConfirm the address and hours on the original listing b
+ efore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b29e5ba749142783/
+END:VEVENT
+END:VCALENDAR

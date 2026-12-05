@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ebae29a0af19cbc0-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T140000Z
 DTEND:20261204T200000Z
-SUMMARY:Mama / Nana's Estate Sale
-LOCATION:Dallas\, TX 75228 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 8 AM – 2 PM (Friday\, December 4\, local to Dallas–Fort Wor
- th).\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
- Dallas/75228/5178135\nSale page on The Dig: https://rheinze08.github.io/t
- he-dig-web/sale/ebae29a0af19cbc0/\nConfirm the address and hours on the o
- riginal listing before you travel.
+SUMMARY:(25% OFF) Day 2 - Mama / Nana's Estate Sale
+LOCATION:11021 Genetta Drive\, Dallas\, TX 75228
+DESCRIPTION:Patio chairs surround a glass-top table. Other photos show fol
+ ding chairs\, large planters and garden rakes.\nHours: 8 AM – 2 PM (Fri
+ day\, December 4\, local to Dallas–Fort Worth).\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Dallas/75228/5178135\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/ebae29a0af19
+ cbc0/\nConfirm the address and hours on the original listing before you t
+ ravel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ebae29a0af19cbc0/
 END:VEVENT
 END:VCALENDAR

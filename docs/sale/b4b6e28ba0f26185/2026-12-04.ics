@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b4b6e28ba0f26185-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T160000Z
 DTEND:20261204T220000Z
-SUMMARY:Fantastic Sale for Extending Christmas and Hanukkah Gift $s
-LOCATION:Littleton\, CO 80128 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
- ours: 9 AM – 3 PM (Friday\, December 4\, local to Denver).\nRun by Prem
- ier Estate Liquidators\, LLC.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/CO/Littleton/80128/5179137\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/b4b6e28ba0f26185/\nConfirm th
- e address and hours on the original listing before you travel.
+SUMMARY:Fantastic Sale - Extend Gift $s
+LOCATION:8042 S Jay\, Littleton\, CO 80128
+DESCRIPTION:A globe sits on a rolltop desk with a swivel chair. Other phot
+ os show a sideboard\, an owl vase and a Minolta camera.\nHours: 9 AM – 
+ 3 PM (Friday\, December 4\, local to Denver).\nRun by Premier Estate Liqu
+ idators\, LLC.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/CO/Littleton/80128/5179137\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/b4b6e28ba0f26185/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b4b6e28ba0f26185/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73bcb5f50d091fa0-2026-12-10@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261210T140000Z
+DTEND:20261210T090000Z
+SUMMARY:VERY LARGE Estate Sale
+LOCATION:6719 Hunters Creek Ln\, Baytown\, TX 77521
+DESCRIPTION:Furniture\, antiques and lamps.\nHours: 8 AM – 3 AM (Thursda
+ y\, December 10\, local to Houston).\nOriginal listing (EstateSales.org):
+  https://estatesales.org/estate-sales/tx/baytown/77521/very-large-estate-
+ sale-2476569\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/73bcb5f50d091fa0/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/73bcb5f50d091fa0/
+END:VEVENT
+END:VCALENDAR

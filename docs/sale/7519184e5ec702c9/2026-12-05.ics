@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7519184e5ec702c9-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+SUMMARY:~Incredible Denton Estate Sale! Stunning Furniture\, Accents\, Fit
+ ness\, Glassware\, Collectibles & More
+LOCATION:4121 Cadena Rd\, Denton\, TX 76210
+DESCRIPTION:A carved console table holds a grape-patterned plate and three
+  candle holders between cream-upholstered armchairs.\nHours: 9 AM – 4 P
+ M (Saturday\, December 5\, local to Dallas–Fort Worth).\nRun by DFW Est
+ ate Liquidators.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tx/denton/76210/incredible-denton-estate-sale-stunning-
+ 2469686\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/7519184e5ec702c9/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7519184e5ec702c9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79cdb46023319165-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T150000Z
+DTEND:20261204T200000Z
+SUMMARY:Sun City Sale Estate Sale by Anchor Point Estates
+LOCATION:13643 N 107th Ln\, Sun City\, AZ 85351
+DESCRIPTION:Dressed dolls fill a curved-front curio cabinet. Other photos 
+ show horse figurines\, a mantel clock and a chess set.\nHours: 8 AM – 1
+  PM (Friday\, December 4\, local to Phoenix).\nRun by Anchor Point Estate
+ s.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sa
+ les/az/sun-city/85351/sun-city-sale-estate-sale-2476492\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/79cdb46023319165/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/79cdb46023319165/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b0c32c6312c16f0-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T150000Z
+DTEND:20261217T190000Z
+SUMMARY:Vintage & Nostalgic! Scientist\, Gardeners\, cartoonist!
+LOCATION:Atlanta\, GA 30341 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 2 PM (Thursday\, December 17\, local to Atlan
+ ta).\nRun by Atlas South Estate Sales LLC.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/GA/Atlanta/30341/5175642\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/4b0c32c6312c16f0/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4b0c32c6312c16f0/
+END:VEVENT
+END:VCALENDAR

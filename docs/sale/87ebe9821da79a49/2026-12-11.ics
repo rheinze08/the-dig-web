@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87ebe9821da79a49-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Huge Warehouse Sale Antiques Collectibles Toys Tools Craft Hobby I
+ tems Decor XMAS
+LOCATION:3903 Eisenhauer\, San Antonio\, TX 78218
+DESCRIPTION:Tools\, vinyl & records\, collectibles\, toys & games and anti
+ ques.\nHours: 9 AM – 4 PM (Friday\, December 11\, local to San Antonio)
+ .\nRun by Alamo City Mercantale.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/San-Antonio/78218/5182008\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/87ebe9821da79a49/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/87ebe9821da79a49/
+END:VEVENT
+END:VCALENDAR

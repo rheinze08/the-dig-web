@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9a7fb1730ef04cf1-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Estate sale
 LOCATION:702 W Solano Dr near 7th ave / Bethany\, Phoenix\, AZ
-DESCRIPTION:Tools\, furniture\, jewelry\, vehicles and kitchen.\nHours: Op
- ens 8 AM (Friday\, December 4\, local to Phoenix).\nOriginal listing (Cra
- igslist Phoenix): https://www.craigslist.org/view/d/phoenix-estate-sale/g
- dB4vHk5nhyDnUa5MwEMeG\nSale page on The Dig: https://rheinze08.github.io/
- the-dig-web/sale/9a7fb1730ef04cf1/\nConfirm the address and hours on the 
- original listing before you travel.
+DESCRIPTION:The photos show a turquoise car\, a round crib\, bunk beds wit
+ h ladders\, and a daybed beside a stack of storage drawers.\nHours: Opens
+  8 AM (Friday\, December 4\, local to Phoenix).\nOriginal listing (Craigs
+ list Phoenix): https://www.craigslist.org/view/d/phoenix-estate-sale/gdB4
+ vHk5nhyDnUa5MwEMeG\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/9a7fb1730ef04cf1/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/9a7fb1730ef04cf1/
 END:VEVENT
 END:VCALENDAR

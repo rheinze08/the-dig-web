@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5cf34828f65556e-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T180000Z
+DTEND:20261217T220000Z
+SUMMARY:1838 farmhouse: Burr Sisters Art Collection\, guns\, tractor
+LOCATION:3025 York Rd\, Pleasant View\, TN 37146
+DESCRIPTION:Tools\, furniture\, jewelry\, vehicles and kitchen.\nHours: 12
+  PM – 4 PM (Thursday\, December 17\, local to Nashville).\nRun by Count
+ ry Roads Estate Sales.\nOriginal listing (EstateSales.org): https://estat
+ esales.org/estate-sales/tn/pleasant-view/37146/1838-farmhouse-burr-sister
+ s-art-2476775\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/f5cf34828f65556e/\nConfirm the address and hours on the original
+  listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f5cf34828f65556e/
+END:VEVENT
+END:VCALENDAR

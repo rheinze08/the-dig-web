@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a89e96b3ca5398f1-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261211T170000Z
+DTEND:20261211T210000Z
+SUMMARY:Estate Sale | Quality Furniture\, Cherry Dining Set\, Executive De
+ sk\, Kitchen Items\, Outdoor Patio\,etc
+LOCATION:Centennial\, CO 80112 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A pale green tufted sofa and two matching armchairs surround a
+  round coffee table with a floral border.\nHours: 10 AM – 2 PM (Friday\
+ , December 11\, local to Denver).\nRun by Centennial Estate Sales.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/CO/Englewood/8
+ 0112/5173212\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/a89e96b3ca5398f1/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a89e96b3ca5398f1/
+END:VEVENT
+END:VCALENDAR

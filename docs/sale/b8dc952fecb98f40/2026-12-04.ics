@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b8dc952fecb98f40-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T170000Z
 DTEND:20261204T223000Z
-SUMMARY:Winter Final Blowout | We’re Clearing Out the Warehouse!
-LOCATION:Houston\, TX 77054 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 11 AM – 4:30 PM (Friday\, December 4\, local to Houst
- on).\nRun by Sharp Family Estate Sales.\nOriginal listing (EstateSales.ne
- t): https://www.estatesales.net/TX/Houston/77054/5178039\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/b8dc952fecb98f40/\nCo
- nfirm the address and hours on the original listing before you travel.
+SUMMARY:25% OFF Winter Final Blowout | We’re Clearing Out the Warehouse!
+LOCATION:2014 Engelmohr st\, Houston\, TX 77054
+DESCRIPTION:Furniture\, clothing\, art\, crystal and antiques.\nHours: 11 
+ AM – 4:30 PM (Friday\, December 4\, local to Houston).\nRun by Sharp Fa
+ mily Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Houston/77054/5178039\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/b8dc952fecb98f40/\nConfirm the address and
+  hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b8dc952fecb98f40/
 END:VEVENT
 END:VCALENDAR

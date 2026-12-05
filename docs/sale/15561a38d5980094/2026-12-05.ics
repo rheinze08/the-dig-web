@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:15561a38d5980094-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
-DTSTART:20261205T150000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T160000Z
+DTEND:20261205T210000Z
 SUMMARY:Welcome Home AMAZING VINTAGE COLLECTION SALE
-LOCATION:Dallas\, TX 75228 (Address releases Wednesday 9:00 AM)
+LOCATION:2310 Springhill Dr.\, Dallas\, TX 75228
 DESCRIPTION:Blue butterfly mugs line a shelf\, and yellow-handled pliers r
- est in a red toolbox.\nHours: 9 AM – 4 PM (Saturday\, December 5\, loca
- l to Dallas–Fort Worth).\nRun by Welcome Home.\nOriginal listing (Estat
- eSales.net): https://www.estatesales.net/TX/Dallas/75228/5169933\nSale pa
- ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/15561a38d5980
- 094/\nConfirm the address and hours on the original listing before you tr
- avel.
+ est in a red toolbox.\nHours: 10 AM – 3 PM (Saturday\, December 5\, loc
+ al to Dallas–Fort Worth).\nRun by Welcome Home.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Dallas/75228/5169933\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/15561a38d598
+ 0094/\nConfirm the address and hours on the original listing before you t
+ ravel.
 URL:https://rheinze08.github.io/the-dig-web/sale/15561a38d5980094/
 END:VEVENT
 END:VCALENDAR

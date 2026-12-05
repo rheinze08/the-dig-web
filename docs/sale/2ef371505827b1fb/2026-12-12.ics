@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ef371505827b1fb-2026-12-12@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:A Little Something Fun in Lakewood - One Day Only
+LOCATION:Lakewood\, CO 80228 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, books\, art and electronics.\nHours: Opens
+  10 AM (Saturday\, December 12\, local to Denver).\nRun by Aardvark Estat
+ e Services And Appraisals.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/CO/Denver/80228/5181516\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/2ef371505827b1fb/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2ef371505827b1fb/
+END:VEVENT
+END:VCALENDAR

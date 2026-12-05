@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9171feea47f161b-2026-12-13@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261213T160000Z
+DTEND:20261213T210000Z
+SUMMARY:Dripping Springs Founders Ridge Sale
+LOCATION:Dripping Springs\, TX 78620 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Sunday\, December 13\, local to Austin)
+ .\nRun by Relic Revival Estate Sales & Services.\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TX/Dripping-Springs/78620/518071
+ 8\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e91
+ 71feea47f161b/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e9171feea47f161b/
+END:VEVENT
+END:VCALENDAR

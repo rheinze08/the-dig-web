@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7bf3e8244968b025-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T150000Z
 DTEND:20261205T210000Z
 SUMMARY:Cozy and Collected...Presented by Nanette
-LOCATION:Kennesaw\, GA 30152 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen and christmas decor.\nHours: 10 AM – 4 P
- M (Saturday\, December 5\, local to Atlanta).\nRun by Signature Estate Sa
- les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/
- Kennesaw/30152/5130249\nSale page on The Dig: https://rheinze08.github.io
- /the-dig-web/sale/7bf3e8244968b025/\nConfirm the address and hours on the
-  original listing before you travel.
+LOCATION:955 Tarpley Road\, Kennesaw\, GA 30152
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and china.\nHours: 10
+  AM – 4 PM (Saturday\, December 5\, local to Atlanta).\nRun by Signatur
+ e Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/GA/Kennesaw/30152/5130249\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/7bf3e8244968b025/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7bf3e8244968b025/
 END:VEVENT
 END:VCALENDAR

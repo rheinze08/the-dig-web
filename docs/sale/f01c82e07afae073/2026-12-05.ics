@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f01c82e07afae073-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Huge Estate Sale in Centennial - Star Wars\, Comics\, Music + MORE
  !
 LOCATION:Centennial\, CO (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Collectibles\, clothing\, toys & games\, comics and christmas 
- decor.\nHours: Opens 9 AM (Saturday\, December 5\, local to Denver).\nOri
- ginal listing (Craigslist Denver): https://www.craigslist.org/view/d/auro
- ra-huge-estate-sale-in-centennial/omUj2WKc3vkh1PB5UsYA79\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/f01c82e07afae073/\nCo
- nfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Packaged Star Wars figures and boxes of comics are shown along
+ side an acoustic guitar\, an electric guitar and a bass.\nHours: Opens 9 
+ AM (Saturday\, December 5\, local to Denver).\nOriginal listing (Craigsli
+ st Denver): https://www.craigslist.org/view/d/aurora-huge-estate-sale-in-
+ centennial/omUj2WKc3vkh1PB5UsYA79\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/f01c82e07afae073/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f01c82e07afae073/
 END:VEVENT
 END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4c04ffe27bd64ac5-2026-12-12@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261212T160000Z
 DTEND:20261212T200000Z
-SUMMARY:Fountain Hills 3 Million Dollar Home Estate Sale
-LOCATION:14238 Territory Trail\, Fountain Hills\, AZ 85268
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: 9 
- AM – 1 PM (Saturday\, December 12\, local to Phoenix).\nRun by Fresh St
- art Estate Sales LLC.\nOriginal listing (EstateSales.org): https://estate
- sales.org/estate-sales/az/fountain-hills/85268/fountain-hills-3-million-d
- ollar-2476317\nSale page on The Dig: https://rheinze08.github.io/the-dig-
- web/sale/4c04ffe27bd64ac5/\nConfirm the address and hours on the original
-  listing before you travel.
+SUMMARY:Ft Hills 3 Million Dollar Home Estate Sale
+LOCATION:Fountain Hills\, AZ 85268 (Address releases Friday 9:00 AM)
+DESCRIPTION:The sofas face a round coffee table and an ottoman. Shelves ho
+ ld ghost figurines and pumpkin decorations.\nHours: 9 AM – 1 PM (Saturd
+ ay\, December 12\, local to Phoenix).\nRun by Fresh Start Estate Sales.\n
+ Original listing (EstateSales.org): https://estatesales.org/estate-sales/
+ az/fountain-hills/85268/fountain-hills-3-million-dollar-2476317\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/4c04ffe27bd64a
+ c5/\nConfirm the address and hours on the original listing before you tra
+ vel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4c04ffe27bd64ac5/
 END:VEVENT
 END:VCALENDAR

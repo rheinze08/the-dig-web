@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8d76474c61d6223b-2026-12-11@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261211T170000Z
 DTEND:20261211T220000Z
 SUMMARY:Clean Contemporary Estate in Sloan’s Lake
 LOCATION:Denver\, CO 80212 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and art.\nHours: 10 AM 
- – 3 PM (Friday\, December 11\, local to Denver).\nRun by Meadowlark Est
- ate Services.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/CO/Denver/80212/5179287\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/8d76474c61d6223b/\nConfirm the address and hours
-  on the original listing before you travel.
+DESCRIPTION:A glass-top coffee table stands on a patterned rug in front of
+  a brown sofa. A loveseat has green pillows.\nHours: 10 AM – 3 PM (Frid
+ ay\, December 11\, local to Denver).\nRun by Meadowlark Estate Services.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/CO/Denve
+ r/80212/5179287\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/8d76474c61d6223b/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8d76474c61d6223b/
 END:VEVENT
 END:VCALENDAR

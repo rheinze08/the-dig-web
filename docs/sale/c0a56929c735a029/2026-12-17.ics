@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c0a56929c735a029-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T160000Z
+DTEND:20261217T210000Z
+SUMMARY:KISMET ESTATE SALES: Vintage Lover's Dream! Woodworking\, Trains\,
+  Crafts and Collectible Treasures!
+LOCATION:Broomfield\, CO 80020 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, collectibles\, vehicles\, kitchen and electronics.\nHo
+ urs: 9 AM – 2 PM (Thursday\, December 17\, local to Denver).\nRun by Ki
+ smet Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/CO/Broomfield/80020/5174238\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/c0a56929c735a029/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c0a56929c735a029/
+END:VEVENT
+END:VCALENDAR

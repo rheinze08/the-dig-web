@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0bfa92fcf93c8d45-2026-12-13@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261213T150000Z
+DTEND:20261214T000000Z
+SUMMARY:DAD IS DOWNSIZING FOR THE HOLIDAYS!
+LOCATION:Bedford\, TX 76021 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, books\, toys & games and lamps.\nHours:
+  9 AM – 6 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\nRu
+ n by Two Mamas Estate Sale Services.\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/TX/Bedford/76021/5182131\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/0bfa92fcf93c8d45/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0bfa92fcf93c8d45/
+END:VEVENT
+END:VCALENDAR

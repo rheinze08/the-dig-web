@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95809771223919cd-2026-12-03@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Westbury 60's/70's Mid Century Modern+Folk Art Collector's Estate 
+ Sale
+LOCATION:10815 Atwell\, Houston\, TX
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and art.\nHours: 
+ Hours not listed (Thursday\, December 3\, local to Houston).\nOriginal li
+ sting (Craigslist Houston): https://www.craigslist.org/view/d/houston-wes
+ tbury-60s-70s-mid-century/gdt6DxBXvWvtJNQUfXjnzA\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/95809771223919cd/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/95809771223919cd/
+END:VEVENT
+END:VCALENDAR

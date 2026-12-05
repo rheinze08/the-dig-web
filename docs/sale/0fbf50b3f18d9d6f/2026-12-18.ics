@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fbf50b3f18d9d6f-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:Richardson Estate Sale
+LOCATION:Dallas\, TX 75248 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Friday\, December 18\, local to Dallas
+ –Fort Worth).\nRun by Stardust Antiques & Estate Sales.\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/TX/Dallas/75248/5126172
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0fbf
+ 50b3f18d9d6f/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0fbf50b3f18d9d6f/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d8c7aa04e04988f-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T150000Z
+DTEND:20261205T230000Z
+SUMMARY:Leon Springs Estate Sale
+LOCATION:21703 Monarch Pass Dr.\, San Antonio\, TX 78255
+DESCRIPTION:Candlesticks and serving utensils sit below a framed sailing s
+ hip picture. A snare drum rests in its case on a red sofa.\nHours: 9 AM 
+ – 5 PM (Saturday\, December 5\, local to San Antonio).\nRun by Lions Es
+ tate Sales Co..\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/TX/San-Antonio/78255/5180142\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/4d8c7aa04e04988f/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4d8c7aa04e04988f/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ef2fb2503db5856-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T150000Z
+DTEND:20261217T210000Z
+SUMMARY:Vintage Finds & Timeless Treasures in Euless
+LOCATION:Euless\, TX 76040 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Collectibles\, books and antiques.\nHours: 9 AM – 3 PM (Thur
+ sday\, December 17\, local to Dallas–Fort Worth).\nRun by Kazen Propert
+ y Rescue Services.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Euless/76040/5180538\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/0ef2fb2503db5856/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0ef2fb2503db5856/
+END:VEVENT
+END:VCALENDAR

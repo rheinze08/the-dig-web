@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c63aa5fc6d0c5fa3-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:SUN LAKES ESTATE SALE – ONE DAY ONLY! Friday\, December 4 | 8-11
+  AM
+LOCATION:Sun Lakes\, AZ (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
+ s: Hours not listed (Friday\, December 4\, local to Phoenix).\nOriginal l
+ isting (Craigslist Phoenix): https://www.craigslist.org/view/d/chandler-s
+ un-lakes-estate-sale-one-day/tVER6BUPcW7Fz4RHbRHuky\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/c63aa5fc6d0c5fa3/\nConfirm
+  the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c63aa5fc6d0c5fa3/
+END:VEVENT
+END:VCALENDAR

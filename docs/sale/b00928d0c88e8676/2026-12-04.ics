@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b00928d0c88e8676-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
-DTSTART:20261204T160000Z
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T150000Z
 DTEND:20261204T220000Z
 SUMMARY:Saginaw\, where someone else’s stuff becomes your Christmas mira
  cle!
-LOCATION:Fort Worth\, TX 76179 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, clothing\, china\, antiques and rugs.\nHours: 10 A
- M – 4 PM (Friday\, December 4\, local to Dallas–Fort Worth).\nRun by 
- Wright Choice Estate Sales.\nOriginal listing (EstateSales.net): https://
- www.estatesales.net/TX/Fort-Worth/76179/5174811\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/b00928d0c88e8676/\nConfirm the
-  address and hours on the original listing before you travel.
+LOCATION:5701 Northfield Dr\, Fort Worth\, TX 76179
+DESCRIPTION:Furniture\, clothing\, china\, antiques and rugs.\nHours: 9 AM
+  – 4 PM (Friday\, December 4\, local to Dallas–Fort Worth).\nRun by W
+ right Choice Estate Sales.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/Fort-Worth/76179/5174811\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/b00928d0c88e8676/\nConfirm the 
+ address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b00928d0c88e8676/
 END:VEVENT
 END:VCALENDAR

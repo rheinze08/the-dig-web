@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20aa5f9de0848376-2026-12-13@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261213T160000Z
+DTEND:20261213T190000Z
+SUMMARY:South Austin Estate Sale: Designer Purses\, Collector Dolls\, NASC
+ AR\, Western Clothing & Christmas
+LOCATION:Austin\, TX 78737 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Shelves hold quilted purses\, floral handbags and tall rain bo
+ ots. Orange-flowered mugs sit above stacks of plates.\nHours: 10 AM – 1
+  PM (Sunday\, December 13\, local to Austin).\nRun by Salt Heir.\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/TX/Austin/78737/
+ 5180115\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/20aa5f9de0848376/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/20aa5f9de0848376/
+END:VEVENT
+END:VCALENDAR

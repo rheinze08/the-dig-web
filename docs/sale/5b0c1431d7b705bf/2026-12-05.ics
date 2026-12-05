@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5b0c1431d7b705bf-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T160000Z
 DTEND:20261205T200000Z
-SUMMARY:Phoenix Estate Sale Cobra\, Ford Truck Ford Ford
-LOCATION:Phoenix\, AZ 85021 (Address releases Thursday 9:00 AM)
+SUMMARY:Phoenix Estate Sale
+LOCATION:1817 W El Caminito Dr\, Phoenix\, AZ 85021
 DESCRIPTION:A blue roadster with white racing stripes has a roll bar\, sid
  e exhaust pipes and white bucket seats.\nHours: 9 AM – 1 PM (Saturday\,
-  December 5\, local to Phoenix).\nRun by Fresh Start Estate Sales.\nOrigi
- nal listing (EstateSales.org): https://estatesales.org/estate-sales/az/ph
- oenix/85021/phoenix-estate-sale-2470694\nSale page on The Dig: https://rh
- einze08.github.io/the-dig-web/sale/5b0c1431d7b705bf/\nConfirm the address
-  and hours on the original listing before you travel.
+  December 5\, local to Phoenix).\nRun by Fresh Start Estate Sales LLC.\nO
+ riginal listing (EstateSales.org): https://estatesales.org/estate-sales/a
+ z/phoenix/85021/phoenix-estate-sale-2470694\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/5b0c1431d7b705bf/\nConfirm the add
+ ress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5b0c1431d7b705bf/
 END:VEVENT
 END:VCALENDAR

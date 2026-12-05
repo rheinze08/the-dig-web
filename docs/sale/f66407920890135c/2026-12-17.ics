@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f66407920890135c-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T150000Z
+DTEND:20261217T190000Z
+SUMMARY:Vintage treasures in Sun City
+LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 8 AM – 12 PM (Thursday\, December 17\, local to Phoen
+ ix).\nRun by Allegro Estate Sales & Services Az LLC.\nOriginal listing (E
+ stateSales.net): https://www.estatesales.net/AZ/Sun-City/85351/5164644\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f664079
+ 20890135c/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f66407920890135c/
+END:VEVENT
+END:VCALENDAR

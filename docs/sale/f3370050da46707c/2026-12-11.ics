@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3370050da46707c-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261211T160000Z
+DTEND:20261211T210000Z
+SUMMARY:ABOUT THE HOUSE in Prestonwood
+LOCATION:Dallas\, TX 75248 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Friday\, December 11\, local to Dallas
+ –Fort Worth).\nRun by About The House.\nOriginal listing (EstateSales.n
+ et): https://www.estatesales.net/TX/Dallas/75248/5180958\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/f3370050da46707c/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f3370050da46707c/
+END:VEVENT
+END:VCALENDAR

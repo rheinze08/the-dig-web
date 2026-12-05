@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2063db6796999d1f-2026-12-13@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:East Cobb – Vintage Charm\, Nostalgic Finds & Unexpected Treasur
+ es!
+LOCATION:Marietta\, GA 30068 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Floral cups and saucers cover an oval dining table. A rabbit p
+ late\, fringed rug and carved cabinet are also shown.\nHours: 10 AM – 4
+  PM (Sunday\, December 13\, local to Atlanta).\nRun by Powers Estate Sale
+ s.\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Ma
+ rietta/30068/5180517\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/2063db6796999d1f/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2063db6796999d1f/
+END:VEVENT
+END:VCALENDAR

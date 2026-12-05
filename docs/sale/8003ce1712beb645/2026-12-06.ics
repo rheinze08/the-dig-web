@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8003ce1712beb645-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261206T150000Z
+DTEND:20261206T230000Z
+SUMMARY:90% Sidewalk Estate Sale Extended 4 Days!
+LOCATION:1301 Custer Road #706 (Directly behind the Tee Time Bar and Kirin
+  Court Chinese Restaurant Plano)\, Plano\, TX 75075
+DESCRIPTION:Hours: 9 AM – 5 PM (Sunday\, December 6\, local to Dallas–
+ Fort Worth).\nRun by Crush Estate Sales.\nOriginal listing (EstateSales.n
+ et): https://www.estatesales.net/TX/Plano/75075/5181249\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/8003ce1712beb645/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8003ce1712beb645/
+END:VEVENT
+END:VCALENDAR

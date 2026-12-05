@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c32c9b9a2c064b1-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T150000Z
+DTEND:20261217T220000Z
+SUMMARY:Vintage and New Holiday Extravaganza in Plano
+LOCATION:Plano\, TX 75023 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, kitchen and cloth
+ ing.\nHours: 9 AM – 4 PM (Thursday\, December 17\, local to Dallas–Fo
+ rt Worth).\nRun by Treasures Once More\, LLC.\nOriginal listing (EstateSa
+ les.org): https://estatesales.org/estate-sales/tx/plano/75023/vintage-and
+ -new-holiday-extravaganza-2476053\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/6c32c9b9a2c064b1/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6c32c9b9a2c064b1/
+END:VEVENT
+END:VCALENDAR

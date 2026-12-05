@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fa0dff904baa0be1-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:PACKED Franklin Estate Sale! This is going to be amazing!
-LOCATION:Franklin\, TN 37064 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, December 5\, local to Nashvi
- lle).\nRun by New Life Estate Sales.\nOriginal listing (EstateSales.org):
-  https://estatesales.org/estate-sales/tn/franklin/37064/packed-franklin-e
- state-sale-this-2476169\nSale page on The Dig: https://rheinze08.github.i
- o/the-dig-web/sale/fa0dff904baa0be1/\nConfirm the address and hours on th
- e original listing before you travel.
+LOCATION:704 Hillsboro Rd\, Franklin\, TN 37064
+DESCRIPTION:Tables hold pink glass dishes and corn-shaped serving pieces. 
+ A Guns N' Roses banner hangs behind cheerleading tops.\nHours: 10 AM – 
+ 4 PM (Saturday\, December 5\, local to Nashville).\nRun by New Life Estat
+ e Sales.\nOriginal listing (EstateSales.org): https://estatesales.org/est
+ ate-sales/tn/franklin/37064/packed-franklin-estate-sale-this-2476169\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/fa0dff904
+ baa0be1/\nConfirm the address and hours on the original listing before yo
+ u travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/fa0dff904baa0be1/
 END:VEVENT
 END:VCALENDAR

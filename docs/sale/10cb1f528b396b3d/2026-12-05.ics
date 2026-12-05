@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:10cb1f528b396b3d-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T153000Z
+DTEND:20261205T220000Z
+SUMMARY:North Lake Highlands - Estate Sale
+LOCATION:9742 Burleson Drive\, Dallas\, TX 75243
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and kitchen.\nHo
+ urs: 9:30 AM – 4 PM (Saturday\, December 5\, local to Dallas–Fort Wor
+ th).\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Dallas/75243/5181060\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/10cb1f528b396b3d/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/10cb1f528b396b3d/
+END:VEVENT
+END:VCALENDAR

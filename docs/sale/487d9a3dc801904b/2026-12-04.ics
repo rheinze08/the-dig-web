@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:487d9a3dc801904b-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T170000Z
 DTEND:20261204T210000Z
 SUMMARY:Great gifts\, and the things you didn’t know you needed <3
-LOCATION:Erie\, CO 80516 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, books and art.\nHours: 10 AM 
- – 2 PM (Friday\, December 4\, local to Denver).\nRun by Old Soul Estate
- s.\nOriginal listing (EstateSales.net): https://www.estatesales.net/CO/Er
- ie/80516/5179242\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/487d9a3dc801904b/\nConfirm the address and hours on the origi
- nal listing before you travel.
+LOCATION:315 Moffat Street\, Erie\, CO 80516
+DESCRIPTION:Minerals and shells fill a glass-front cabinet and a ladder sh
+ elf. Stereo speakers are stacked on a chest of drawers.\nHours: 10 AM –
+  2 PM (Friday\, December 4\, local to Denver).\nRun by Old Soul Estates.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/CO/Erie/
+ 80516/5179242\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/487d9a3dc801904b/\nConfirm the address and hours on the original
+  listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/487d9a3dc801904b/
 END:VEVENT
 END:VCALENDAR

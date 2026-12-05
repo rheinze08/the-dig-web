@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62f82eeb36b1a7cf-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261206T170000Z
+DTEND:20261206T220000Z
+SUMMARY:New stock\, Nostalgic Showroom Sale Saturday and Sunday
+LOCATION:2360 Dayton St\, Aurora\, CO 80010
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and vehicle
+ s.\nHours: 10 AM – 3 PM (Sunday\, December 6\, local to Denver).\nRun b
+ y Caring Transitions Of North Aurora.\nOriginal listing (EstateSales.org)
+ : https://estatesales.org/estate-sales/co/aurora/80010/new-stock-nostalgi
+ c-showroom-sale-2476533\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/62f82eeb36b1a7cf/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/62f82eeb36b1a7cf/
+END:VEVENT
+END:VCALENDAR

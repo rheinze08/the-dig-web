@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c1a600cfda16e002-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ESTATE SALE IN CHASTAIN PARK
-LOCATION:SANDY SPRINGS\, GA (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: Ho
- urs not listed (Friday\, December 4\, local to Atlanta).\nOriginal listin
- g (Craigslist Atlanta): https://www.craigslist.org/view/d/atlanta-estate-
- sale-in-chastain-park/mXEsoC9xhzUR9vosxj3VzE\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/c1a600cfda16e002/\nConfirm the ad
- dress and hours on the original listing before you travel.
+LOCATION:4684 LAKE FOREST DRIVE\, SANDY SPRINGS\, GA
+DESCRIPTION:Green bowls sit on a table with orange chairs. A glass-front c
+ abinet holds figurines and decorative plates.\nHours: Hours not listed (F
+ riday\, December 4\, local to Atlanta).\nOriginal listing (Craigslist Atl
+ anta): https://www.craigslist.org/view/d/atlanta-estate-sale-in-chastain-
+ park/mXEsoC9xhzUR9vosxj3VzE\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/c1a600cfda16e002/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c1a600cfda16e002/
 END:VEVENT
 END:VCALENDAR

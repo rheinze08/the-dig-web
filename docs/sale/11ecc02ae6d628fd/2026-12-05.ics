@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11ecc02ae6d628fd-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Estate Sale!
+LOCATION:11521 East Monterey near Signal Butte\, Mesa\, AZ
+DESCRIPTION:Tools\, furniture\, jewelry\, clothing and books.\nHours: Open
+ s 8 AM (Saturday\, December 5\, local to Phoenix).\nOriginal listing (Cra
+ igslist Phoenix): https://www.craigslist.org/view/d/mesa-estate-sale/6F6R
+ qEPDHhNp8ekCkYYJ8p\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/11ecc02ae6d628fd/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/11ecc02ae6d628fd/
+END:VEVENT
+END:VCALENDAR

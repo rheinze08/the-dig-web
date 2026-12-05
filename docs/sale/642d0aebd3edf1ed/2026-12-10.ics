@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:642d0aebd3edf1ed-2026-12-10@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Private Furniture Sale / Furniture and Interiors
+LOCATION:Austin\, TX 78746 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Furniture\, electronics\, china\, antiques and lamps.\nHours: 
+ Opens 10 AM (Thursday\, December 10\, local to Austin).\nRun by Armstrong
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Austin/78746/5181423\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/642d0aebd3edf1ed/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/642d0aebd3edf1ed/
+END:VEVENT
+END:VCALENDAR

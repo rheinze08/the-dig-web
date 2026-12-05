@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:94572a97665f58fa-2026-12-10@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261210T160000Z
 DTEND:20261210T200000Z
 SUMMARY:“Holiday Wrap Up!”
 LOCATION:Mount Juliet\, TN 37122 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Furniture\, clothing\, toys & games and china.\nHours: 10 AM 
- – 2 PM (Thursday\, December 10\, local to Nashville).\nRun by Country m
- ouse City mouse Estate Sales.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/TN/Mount-Juliet/37122/5177682\nSale page on The Dig
- : https://rheinze08.github.io/the-dig-web/sale/94572a97665f58fa/\nConfirm
-  the address and hours on the original listing before you travel.
+DESCRIPTION:Red-and-white Coca-Cola pants and a blue sleeveless floral dre
+ ss appear with Combi-O-Mixers and Gnip Gnop boxes.\nHours: 10 AM – 2 PM
+  (Thursday\, December 10\, local to Nashville).\nRun by Country mouse Cit
+ y mouse Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/TN/Mount-Juliet/37122/5177682\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/94572a97665f58fa/\nConfirm the add
+ ress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/94572a97665f58fa/
 END:VEVENT
 END:VCALENDAR

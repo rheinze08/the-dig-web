@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:128b092744703193-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T150000Z
+DTEND:20261217T200000Z
+SUMMARY:SUN CITY 2 DAY SALE
+LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, art\, china and antiques.\nHours: 8 AM 
+ – 1 PM (Thursday\, December 17\, local to Phoenix).\nRun by Imperial Es
+ tate Sales LLC.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/AZ/Sun-City/85351/5170866\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/128b092744703193/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/128b092744703193/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b268ff96e45c4a3-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T160000Z
+DTEND:20261205T110000Z
+SUMMARY:ONE-DAY ONLY ESTATE SALE BLOWOUT!
+LOCATION:1412 S Revere\, Mesa\, AZ 85210
+DESCRIPTION:Furniture\, collectibles and kitchen.\nHours: 9 AM – 4 AM (S
+ aturday\, December 5\, local to Phoenix).\nOriginal listing (EstateSales.
+ org): https://estatesales.org/estate-sales/az/mesa/85210/oneday-only-esta
+ te-sale-blowout-2476459\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/9b268ff96e45c4a3/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9b268ff96e45c4a3/
+END:VEVENT
+END:VCALENDAR

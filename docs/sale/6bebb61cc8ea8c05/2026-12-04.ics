@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6bebb61cc8ea8c05-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:Two-Day Mesa Estate Sale | Furniture\, Tools & Holiday Décor
+LOCATION:2613 S Playa\, Mesa\, AZ 85202
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 8 AM – 2 PM (Friday\, December 4\, local to Phoenix).\nRun by Linden
+  Estate Sales.\nOriginal listing (Craigslist Phoenix): https://www.craigs
+ list.org/view/d/mesa-two-day-mesa-estate-sale-furniture/moBD5WhfZ3GYw7MWP
+ UKsEW\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /6bebb61cc8ea8c05/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6bebb61cc8ea8c05/
+END:VEVENT
+END:VCALENDAR

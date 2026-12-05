@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0915935d6d21b0b0-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T140000Z
+DTEND:20261204T230000Z
+SUMMARY:FANTASTIC WAREHOUSE SALE!!!
+LOCATION:300 DRIFTWOOD STREET\, Nashville\, TN 37210
+DESCRIPTION:An oval casserole dish with a clear patterned lid sits in fron
+ t of labeled kitchen canisters.\nHours: 8 AM – 5 PM (Friday\, December 
+ 4\, local to Nashville).\nRun by Estate Sales By Sheila.\nOriginal listin
+ g (EstateSales.org): https://estatesales.org/estate-sales/tn/nashville/37
+ 210/fantastic-warehouse-estate-sale-2471423\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/0915935d6d21b0b0/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0915935d6d21b0b0/
+END:VEVENT
+END:VCALENDAR

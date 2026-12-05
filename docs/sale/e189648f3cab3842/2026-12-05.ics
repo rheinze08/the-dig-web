@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e189648f3cab3842-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Estate Sale- Everything Must Go!
+LOCATION:2732 W 37th Ave near 37th/Clay St\, Denver\, CO
+DESCRIPTION:Furniture\, clothing\, antiques and patio furniture.\nHours: O
+ pens 9 AM (Saturday\, December 5\, local to Denver).\nOriginal listing (C
+ raigslist Denver): https://www.craigslist.org/view/d/denver-estate-sale-e
+ verything-must-go/vnnqp7YVyY4gLb231sFb25\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/e189648f3cab3842/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e189648f3cab3842/
+END:VEVENT
+END:VCALENDAR

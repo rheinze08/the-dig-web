@@ -5,20 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ee7e77beda36efcc-2026-12-11@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
-SUMMARY:Donna Davis LLC - Estate of Author Margaret Bowles\, Orginal paint
- ings\,furniture
+SUMMARY:Donna Davis Estate Sales LLC presents the estate of famous author 
+ Margaret Boyles. Furniture\, original art \, vintage and antiques
 LOCATION:Atlanta\, GA 30350 (Address releases Thursday 9:00 AM)
 DESCRIPTION:A secretary desk has a fold-down writing surface and a glass-f
  ront bookcase. Framed portraits show children.\nHours: 10 AM – 4 PM (Fr
  iday\, December 11\, local to Atlanta).\nRun by Donna Davis Estate Sales 
- LLC\, Downsizing and Estate Appraisal Services.\nOriginal listing (Estate
- Sales.org): https://estatesales.org/estate-sales/ga/atlanta/30350/donna-d
- avis-estate-sales-llc-2475846\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/ee7e77beda36efcc/\nConfirm the address and hours
-  on the original listing before you travel.
+ LLC\, Downsizing\, Senior Moves.\nOriginal listing (EstateSales.org): htt
+ ps://estatesales.org/estate-sales/ga/atlanta/30350/donna-davis-estate-sal
+ es-llc-2475846\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/ee7e77beda36efcc/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ee7e77beda36efcc/
 END:VEVENT
 END:VCALENDAR

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9e52f1dac3def090-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T150000Z
 DTEND:20261205T210000Z
-SUMMARY:Books Galore in Nashville!
-LOCATION:Nashville\, TN 37205 (Address releases Wednesday 9:00 AM)
+SUMMARY:$1 Books Galore in Nashville!
+LOCATION:316 Sunnyside Dr.\, Nashville\, TN 37205
 DESCRIPTION:The four-door sedan has tan seats and a sunroof. Its odometer 
  displays 095132.\nHours: 9 AM – 3 PM (Saturday\, December 5\, local to 
  Nashville).\nRun by Another's Treasure Estate Sales LLC.\nOriginal listin

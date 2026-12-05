@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:69d85ecf252227b3-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T170000Z
 DTEND:20261205T220000Z
 SUMMARY:Down to the Wire? Come To Briar
-LOCATION:Boulder\, CO 80301 (Address releases Friday 9:00 AM)
-DESCRIPTION:Jewelry\, kitchen\, electronics and christmas decor.\nHours: 1
- 0 AM – 3 PM (Saturday\, December 5\, local to Denver).\nRun by Everyday
-  Estate Management.\nOriginal listing (EstateSales.net): https://www.esta
- tesales.net/CO/Boulder/80301/5177949\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/69d85ecf252227b3/\nConfirm the address an
- d hours on the original listing before you travel.
+LOCATION:4854 Briar Ridge Court\, Boulder\, CO 80301
+DESCRIPTION:A case holds flatware. A kettle sits beside rows of stemware\,
+  and a white garden bench has a floral back.\nHours: 10 AM – 3 PM (Satu
+ rday\, December 5\, local to Denver).\nRun by Everyday Estate Management.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/CO/Boul
+ der/80301/5177949\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/69d85ecf252227b3/\nConfirm the address and hours on the orig
+ inal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/69d85ecf252227b3/
 END:VEVENT
 END:VCALENDAR

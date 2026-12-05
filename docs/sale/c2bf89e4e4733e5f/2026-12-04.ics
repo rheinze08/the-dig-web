@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c2bf89e4e4733e5f-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Fantastic Sale for Stretching Gift $s
 LOCATION:Littleton\, CO (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
- ours: Hours not listed (Friday\, December 4\, local to Denver).\nOriginal
-  listing (Craigslist Denver): https://www.craigslist.org/view/d/littleton
- -fantastic-sale-for-stretching/a3jD8vobbfYDypG7rPtURs\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/c2bf89e4e4733e5f/\nConfi
- rm the address and hours on the original listing before you travel.
+DESCRIPTION:Beatles and Survivor record sleeves are shown\, along with Roc
+ kies mugs\, a floral plate and a rolltop desk.\nHours: Hours not listed (
+ Friday\, December 4\, local to Denver).\nOriginal listing (Craigslist Den
+ ver): https://www.craigslist.org/view/d/littleton-fantastic-sale-for-stre
+ tching/a3jD8vobbfYDypG7rPtURs\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/c2bf89e4e4733e5f/\nConfirm the address and hours
+  on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c2bf89e4e4733e5f/
 END:VEVENT
 END:VCALENDAR

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7a8c56ddf7829468-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T160000Z
 DTEND:20261205T000000Z
 SUMMARY:Estate Sales by Anthony ... Another Fabulous Estate Sale with Grea
  t Treasures
-LOCATION:Coppell\, TX 75019 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 6 PM (Friday\, December 4\, local to Dallas
- –Fort Worth).\nRun by Estate Sales By Anthony.\nOriginal listing (Estat
- eSales.net): https://www.estatesales.net/TX/Coppell/75019/5176779\nSale p
- age on The Dig: https://rheinze08.github.io/the-dig-web/sale/7a8c56ddf782
- 9468/\nConfirm the address and hours on the original listing before you t
- ravel.
+LOCATION:149 Meadowglen Cir\, Coppell\, TX 75019
+DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
+ ours: 10 AM – 6 PM (Friday\, December 4\, local to Dallas–Fort Worth)
+ .\nRun by Estate Sales By Anthony.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/TX/Coppell/75019/5176779\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/7a8c56ddf7829468/\nConfirm
+  the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7a8c56ddf7829468/
 END:VEVENT
 END:VCALENDAR

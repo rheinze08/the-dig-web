@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0a8e5833bf24b13d-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T150000Z
 DTEND:20261204T210000Z
 SUMMARY:PEARLAND ESTATE SALE in Green Tee Terrace
-LOCATION:Pearland\, TX 77581 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and books.\nHours: 9 
- AM – 3 PM (Friday\, December 4\, local to Houston).\nRun by Two Moms Es
- tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
- net/TX/Pearland/77581/5178855\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/0a8e5833bf24b13d/\nConfirm the address and hours
-  on the original listing before you travel.
+LOCATION:2308 Augusta\, Pearland\, TX 77581
+DESCRIPTION:A framed red flower mosaic and an Italian kitchen plaque hang 
+ on walls. A white washer and dryer stand side by side.\nHours: 9 AM – 3
+  PM (Friday\, December 4\, local to Houston).\nRun by Two Moms Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/P
+ earland/77581/5178855\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/0a8e5833bf24b13d/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0a8e5833bf24b13d/
 END:VEVENT
 END:VCALENDAR

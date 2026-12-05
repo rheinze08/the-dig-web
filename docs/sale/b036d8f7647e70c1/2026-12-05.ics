@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b036d8f7647e70c1-2026-12-05@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261205T140000Z
 DTEND:20261205T200000Z
 SUMMARY:Snellville Estate Sale | Antique Oak\, Victorian Bedroom\, Grandfa
@@ -13,12 +13,12 @@ SUMMARY:Snellville Estate Sale | Antique Oak\, Victorian Bedroom\, Grandfa
 LOCATION:4335 Ivy Lynn Pl SW\, Snellville\, GA 30039
 DESCRIPTION:An open mirrored armoire holds bracelets. Eagle plates hang on
   a wall\, and a lamp sits on a three-drawer nightstand.\nHours: 9 AM – 
- 3 PM (Saturday\, December 5\, local to Atlanta).\nRun by Top Shelf Estate
-  Sales.\nOriginal listing (EstateSales.org): https://estatesales.org/esta
- te-sales/ga/snellville/30039/snellville-estate-sale-antique-oak-2474740\n
- Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/b036d8
- f7647e70c1/\nConfirm the address and hours on the original listing before
-  you travel.
+ 3 PM (Saturday\, December 5\, local to Atlanta).\nRun by Top Shelf & Co R
+ ealty & Estate Sales.\nOriginal listing (EstateSales.org): https://estate
+ sales.org/estate-sales/ga/snellville/30039/snellville-estate-sale-antique
+ -oak-2474740\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/b036d8f7647e70c1/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b036d8f7647e70c1/
 END:VEVENT
 END:VCALENDAR

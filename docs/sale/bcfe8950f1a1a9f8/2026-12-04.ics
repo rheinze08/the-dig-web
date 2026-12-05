@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bcfe8950f1a1a9f8-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:Estate sale
+LOCATION:702 w Solano Dr\, Phoenix\, AZ 85013
+DESCRIPTION:Tools\, furniture\, jewelry\, vehicles and kitchen.\nHours: 8 
+ AM – 2 PM (Friday\, December 4\, local to Phoenix).\nRun by Starlite Es
+ tate.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ
+ /Phoenix/85013/5178030\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/bcfe8950f1a1a9f8/\nConfirm the address and hours on the
+  original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/bcfe8950f1a1a9f8/
+END:VEVENT
+END:VCALENDAR

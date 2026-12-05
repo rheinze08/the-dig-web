@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:918070e4e40fe6ad-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T140000Z
 DTEND:20261204T190000Z
 SUMMARY:Stylish Goodyear Estate Sale by Under the Sun
-LOCATION:Goodyear\, AZ 85338 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, lamps and patio furniture.\nHours: 7 AM 
- – 12 PM (Friday\, December 4\, local to Phoenix).\nRun by All Under The
-  Sun Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
- esales.net/AZ/Goodyear/85338/5178234\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/918070e4e40fe6ad/\nConfirm the address an
- d hours on the original listing before you travel.
+LOCATION:15843 W Apache St\, Goodyear\, AZ 85338
+DESCRIPTION:A blue sofa and striped armchairs face an LG television and so
+ undbar\, with a pale coffee table between them.\nHours: 7 AM – 12 PM (F
+ riday\, December 4\, local to Phoenix).\nRun by All Under The Sun Estate 
+ Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/A
+ Z/Goodyear/85338/5178234\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/918070e4e40fe6ad/\nConfirm the address and hours on t
+ he original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/918070e4e40fe6ad/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f2885f01a8f1b101-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T170000Z
 DTEND:20261204T210000Z
 SUMMARY:Afton Oaks
-LOCATION:Houston\, TX 77027 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Jewelry and clothing.\nHours: 11 AM – 3 PM (Friday\, Decembe
- r 4\, local to Houston).\nRun by LK Estate Sales.\nOriginal listing (Esta
- teSales.net): https://www.estatesales.net/TX/Houston/77027/5176356\nSale 
- page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f2885f01a8f
- 1b101/\nConfirm the address and hours on the original listing before you 
- travel.
+LOCATION:4738 Banning Dr\, Houston\, TX 77027
+DESCRIPTION:Jewelry\, collectibles\, clothing\, art and rugs.\nHours: 11 A
+ M – 3 PM (Friday\, December 4\, local to Houston).\nRun by LK Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Houston/77027/5176356\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/f2885f01a8f1b101/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f2885f01a8f1b101/
 END:VEVENT
 END:VCALENDAR

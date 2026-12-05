@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3eff197290fad443-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261211T140000Z
+DTEND:20261211T210000Z
+SUMMARY:Attention! All Pickers\, this ones for you! - ONE DAY SALE
+LOCATION:Kennesaw\, GA 30144 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A U.S. Open ’93 T-shirt\, red stocking\, holly-patterned run
+ ner\, floral flannel gown and Panasonic clock radio are shown.\nHours: 9 
+ AM – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by Shadetree 
+ Partners\, Inc.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/GA/Kennesaw/30144/5170839\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/3eff197290fad443/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3eff197290fad443/
+END:VEVENT
+END:VCALENDAR

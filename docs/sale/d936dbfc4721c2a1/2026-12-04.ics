@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d936dbfc4721c2a1-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:GENERATIONS OF ITEMS
+LOCATION:27107 AUTUMN SPRING\, Boerne\, TX 78006
+DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, December 4\, local to San Anton
+ io).\nRun by From Trash To Treasure.\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/TX/Boerne/78006/5170566\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/d936dbfc4721c2a1/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d936dbfc4721c2a1/
+END:VEVENT
+END:VCALENDAR

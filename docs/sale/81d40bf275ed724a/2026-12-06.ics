@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:81d40bf275ed724a-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261206T160000Z
+DTEND:20261206T220000Z
+SUMMARY:Estate Sale whole House-Moving
+LOCATION:5323 E Laurel Ln\, Scottsdale\, AZ 85254
+DESCRIPTION:A black Dremel tool bag has a zippered top and webbing handles
+ .\nHours: 9 AM – 3 PM (Sunday\, December 6\, local to Phoenix).\nOrigin
+ al listing (EstateSales.org): https://estatesales.org/estate-sales/az/sco
+ ttsdale/85254/estate-sale-whole-housemoving-2476511\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/81d40bf275ed724a/\nConfirm
+  the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/81d40bf275ed724a/
+END:VEVENT
+END:VCALENDAR

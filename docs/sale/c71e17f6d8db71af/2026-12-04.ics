@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c71e17f6d8db71af-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T160000Z
 DTEND:20261204T210000Z
 SUMMARY:On The Bay
-LOCATION:Seabrook\, TX 77586 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, crystal and antiques.\nHours:
-  10 AM – 3 PM (Friday\, December 4\, local to Houston).\nOriginal listi
- ng (EstateSales.net): https://www.estatesales.net/TX/Seabrook/77586/51765
- 30\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c7
- 1e17f6d8db71af/\nConfirm the address and hours on the original listing be
- fore you travel.
+LOCATION:2917 Seargent Street\, Seabrook\, TX 77586
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and crystal.\nHours: 
+ 10 AM – 3 PM (Friday\, December 4\, local to Houston).\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/TX/Seabrook/77586/517653
+ 0\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c71
+ e17f6d8db71af/\nConfirm the address and hours on the original listing bef
+ ore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c71e17f6d8db71af/
 END:VEVENT
 END:VCALENDAR

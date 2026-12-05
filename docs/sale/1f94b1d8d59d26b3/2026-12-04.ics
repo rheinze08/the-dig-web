@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1f94b1d8d59d26b3-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T140000Z
-DTEND:20261204T180000Z
-SUMMARY:Smart Choice Estate Sales
+DTEND:20261204T200000Z
+SUMMARY:50 % OFF Smart Choice Estate Sales
 LOCATION:14523 W. White Rock Dr.\, Sun City West\, AZ 85375
-DESCRIPTION:Art and electronics.\nHours: 7 AM – 11 AM (Friday\, December
-  4\, local to Phoenix).\nRun by Smart Choice Estate Sales.\nOriginal list
- ing (EstateSales.net): https://www.estatesales.net/AZ/Sun-City-West/85375
- /5164986\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
- ale/1f94b1d8d59d26b3/\nConfirm the address and hours on the original list
- ing before you travel.
+DESCRIPTION:Art and electronics.\nHours: 7 AM – 1 PM (Friday\, December 
+ 4\, local to Phoenix).\nRun by Smart Choice Estate Sales.\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/AZ/Sun-City-West/85375/
+ 5164986\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/1f94b1d8d59d26b3/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1f94b1d8d59d26b3/
 END:VEVENT
 END:VCALENDAR

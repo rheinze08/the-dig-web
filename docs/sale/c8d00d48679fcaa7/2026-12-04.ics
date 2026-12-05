@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c8d00d48679fcaa7-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261204T150000Z
 DTEND:20261204T183000Z
 SUMMARY:WONDERFUL AND FULL HOME WITH A 2008 PRISTINE HONDA ACCORD EXL COUP
  E IN PHX. THIS WEEKEND!
-LOCATION:Phoenix\, AZ 85044 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 8 AM – 11:30 AM (Friday\, December 4\, local to Phoen
- ix).\nRun by Trinity AZ Estate Sales LLC.\nOriginal listing (EstateSales.
- org): https://estatesales.org/estate-sales/az/phoenix/85044/wonderful-and
- -full-home-with-2476136\nSale page on The Dig: https://rheinze08.github.i
- o/the-dig-web/sale/c8d00d48679fcaa7/\nConfirm the address and hours on th
- e original listing before you travel.
+LOCATION:4301 E. Yawepe St.\, Phoenix\, AZ 85044
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 8 AM – 11:30 AM (Friday\, December 4\, local to Phoenix).\nRun by Tr
+ inity Sales Of Az.\nOriginal listing (EstateSales.org): https://estatesal
+ es.org/estate-sales/az/phoenix/85044/wonderful-and-full-home-with-2476136
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c8d0
+ 0d48679fcaa7/\nConfirm the address and hours on the original listing befo
+ re you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c8d00d48679fcaa7/
 END:VEVENT
 END:VCALENDAR

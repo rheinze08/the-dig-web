@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:12973b93d83529e9-2026-12-12@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261212T140000Z
 DTEND:20261212T210000Z
 SUMMARY:50 Years of Memories Estate Sale
 LOCATION:Phoenix\, AZ 85022 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and art.\nHours: 7 
- AM – 2 PM (Saturday\, December 12\, local to Phoenix).\nRun by The Calh
- oun Collective Estate Services\, LLC.\nOriginal listing (EstateSales.net)
- : https://www.estatesales.net/AZ/Phoenix/85022/5179350\nSale page on The 
- Dig: https://rheinze08.github.io/the-dig-web/sale/12973b93d83529e9/\nConf
- irm the address and hours on the original listing before you travel.
+DESCRIPTION:An iridescent floral dish\, a ruffled bowl and an engraved ewe
+ r are shown\, as well as a green tufted armchair.\nHours: 7 AM – 2 PM (
+ Saturday\, December 12\, local to Phoenix).\nRun by The Calhoun Collectiv
+ e Estate Services\, LLC.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/AZ/Phoenix/85022/5179350\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/12973b93d83529e9/\nConfirm the addre
+ ss and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/12973b93d83529e9/
 END:VEVENT
 END:VCALENDAR

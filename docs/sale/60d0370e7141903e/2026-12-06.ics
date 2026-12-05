@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:60d0370e7141903e-2026-12-06@rheinze08.github.io
-DTSTAMP:20261202T133952Z
+DTSTAMP:20261205T043053Z
 DTSTART:20261206T160000Z
 DTEND:20261207T000000Z
 SUMMARY:Warehouse Sale And Holiday Open House With Santa
-LOCATION:Decatur\, GA 30032 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 11 AM – 7 PM (Sunday\, December 6\, local to Atlanta)
- .\nRun by Bennett And Sudderth LLC.\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/GA/Decatur/30032/5179464\nSale page on The Di
- g: https://rheinze08.github.io/the-dig-web/sale/60d0370e7141903e/\nConfir
- m the address and hours on the original listing before you travel.
+LOCATION:3429 Covington Hwy Suite B\, Decatur\, GA 30032
+DESCRIPTION:Two zebra-print armchairs\, a brown rolled-arm chair with thro
+ w pillows\, Santa figures and tabletop Christmas trees.\nHours: 11 AM –
+  7 PM (Sunday\, December 6\, local to Atlanta).\nRun by Bennett And Sudde
+ rth LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /GA/Decatur/30032/5179464\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/60d0370e7141903e/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/60d0370e7141903e/
 END:VEVENT
 END:VCALENDAR

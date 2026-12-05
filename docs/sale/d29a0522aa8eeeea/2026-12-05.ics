@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d29a0522aa8eeeea-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T150000Z
+DTEND:20261205T230000Z
+SUMMARY:Southlake Estate Sale
+LOCATION:1439 Flamingo Circle\, Southlake\, TX 76092
+DESCRIPTION:Books\, a bicycle and a ladder fill the garage. Indoors\, tabl
+ es hold serving dishes\, figurines and Christmas decorations.\nHours: 9 A
+ M – 5 PM (Saturday\, December 5\, local to Dallas–Fort Worth).\nRun b
+ y Triguytreasures.\nOriginal listing (EstateSales.org): https://estatesal
+ es.org/estate-sales/tx/southlake/76092/southlake-estate-sale-2476534\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/d29a0522a
+ a8eeeea/\nConfirm the address and hours on the original listing before yo
+ u travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d29a0522aa8eeeea/
+END:VEVENT
+END:VCALENDAR

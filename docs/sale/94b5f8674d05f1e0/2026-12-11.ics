@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94b5f8674d05f1e0-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261211T150000Z
+DTEND:20261212T000000Z
+SUMMARY:Bargains & treasures
+LOCATION:2790 w. Jett rd\, San Antonio\, TX 78264
+DESCRIPTION:Furniture\, collectibles\, kitchen\, toys & games and antiques
+ .\nHours: 9 AM – 6 PM (Friday\, December 11\, local to San Antonio).\nR
+ un by Bargains & Treasure.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/San-Antonio/78264/5181711\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/94b5f8674d05f1e0/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/94b5f8674d05f1e0/
+END:VEVENT
+END:VCALENDAR

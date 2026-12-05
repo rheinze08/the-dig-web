@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cb431916e2edadf9-2026-12-04@rheinze08.github.io
-DTSTAMP:20261202T133952Z
-DTSTART:20261204T150000Z
-DTEND:20261204T200000Z
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T140000Z
+DTEND:20261204T190000Z
 SUMMARY:Amazing Finds Estate Sales
-LOCATION:Scottsdale\, AZ 85254 (Address releases Thursday 9:00 AM)
+LOCATION:5850 E Hartford Ave\, Scottsdale\, AZ 85254
 DESCRIPTION:Nested bowls sit beside a round clock\, patterned vases\, a fr
- amed harbor scene and a large white seashell.\nHours: 8 AM – 1 PM (Frid
- ay\, December 4\, local to Phoenix).\nRun by Amazing Finds Estate Sales.\
- nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Scott
- sdale/85254/5169471\nSale page on The Dig: https://rheinze08.github.io/th
- e-dig-web/sale/cb431916e2edadf9/\nConfirm the address and hours on the or
- iginal listing before you travel.
+ amed harbor scene and a large white seashell.\nHours: 7 AM – 12 PM (Fri
+ day\, December 4\, local to Phoenix).\nRun by Amazing Finds Estate Sales.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Scot
+ tsdale/85254/5169471\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/cb431916e2edadf9/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cb431916e2edadf9/
 END:VEVENT
 END:VCALENDAR

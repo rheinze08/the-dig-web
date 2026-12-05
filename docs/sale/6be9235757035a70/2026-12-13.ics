@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6be9235757035a70-2026-12-13@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261213T160000Z
+DTEND:20261213T230000Z
+SUMMARY:Estate Sale: Shop\, Welding\, Jewelry\, Woodworking\, & Garden Equ
+ ipment (West Valley)
+LOCATION:Phoenix\, AZ 85037 (Address releases Saturday 9:00 AM)
+DESCRIPTION:A green-handled Hitachi pneumatic stapler sits in a fitted car
+ rying case.\nHours: 9 AM – 4 PM (Sunday\, December 13\, local to Phoeni
+ x).\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
+ ales/az/phoenix/85037/estate-sale-shop-welding-jewelry-2476337\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/6be9235757035a7
+ 0/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/6be9235757035a70/
+END:VEVENT
+END:VCALENDAR

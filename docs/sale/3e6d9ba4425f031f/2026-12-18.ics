@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e6d9ba4425f031f-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261218T153000Z
+DTEND:20261218T220000Z
+SUMMARY:BLUE STAR ESTATE SALES
+LOCATION:Richardson\, TX 75082 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Silver.\nHours: 9:30 AM – 4 PM (Friday\, December 18\, local
+  to Dallas–Fort Worth).\nRun by Blue Star Estate Sales.\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/TX/Richardson/75082/517
+ 9614\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 3e6d9ba4425f031f/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3e6d9ba4425f031f/
+END:VEVENT
+END:VCALENDAR

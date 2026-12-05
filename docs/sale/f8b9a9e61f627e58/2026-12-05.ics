@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8b9a9e61f627e58-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
+SUMMARY:Redbird Ranch Sale: Over 90% NEW Items! Tools\, Electronics & More
+LOCATION:San Antonio\, TX 78253 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, vehicles\, kitchen\, clothing and electronics.\nHours:
+  10 AM – 5 PM (Saturday\, December 5\, local to San Antonio).\nRun by S
+ atx Select Liquidators LLC.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/TX/San-Antonio/78253/5180982\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/f8b9a9e61f627e58/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f8b9a9e61f627e58/
+END:VEVENT
+END:VCALENDAR

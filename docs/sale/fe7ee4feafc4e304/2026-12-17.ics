@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe7ee4feafc4e304-2026-12-17@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261217T150000Z
+DTEND:20261217T220000Z
+SUMMARY:Welcome Home Garland Vintage POKEMAN & Bargain Buys!
+LOCATION:Garland\, TX 75042 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and electronics.
+ \nHours: 9 AM – 4 PM (Thursday\, December 17\, local to Dallas–Fort W
+ orth).\nRun by Welcome Home.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/TX/Garland/75042/5114538\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/fe7ee4feafc4e304/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/fe7ee4feafc4e304/
+END:VEVENT
+END:VCALENDAR

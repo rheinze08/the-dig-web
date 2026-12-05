@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a1a684885f4dcda0-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T043053Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:Rustic Roots and Worldly Elegance in Wimberley
+LOCATION:125 Water Park Rd\, Wimberley\, TX 78676
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 3 PM (Friday\, December 4\, local to Austin).\nRun by Creativ
+ e Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales.
+ org/estate-sales/tx/wimberley/78676/rustic-roots-and-worldly-elegance-247
+ 5545\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ a1a684885f4dcda0/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a1a684885f4dcda0/
+END:VEVENT
+END:VCALENDAR
