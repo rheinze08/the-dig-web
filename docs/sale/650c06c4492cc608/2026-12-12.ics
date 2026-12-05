@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:650c06c4492cc608-2026-12-12@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261212T140000Z
+DTEND:20261212T223000Z
+SUMMARY:Morningside/VA-Highland Estate Sale – Luxury Home Packed Full\, 
+ Priced Below Typical Estate Sales!
+LOCATION:Atlanta\, GA 30306 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 5:30 PM (Saturday\, December 12\, local to Atlanta).\nRun by M
+ elody Estate Sales.\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/GA/Atlanta/30306/5182950\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/650c06c4492cc608/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/650c06c4492cc608/
+END:VEVENT
+END:VCALENDAR

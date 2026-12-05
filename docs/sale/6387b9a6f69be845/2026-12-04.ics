@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6387b9a6f69be845-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:50% OFF EVERYTHING! Fun in the Sun City!
+LOCATION:13248 W Pomegranate Dr\, Sun City West\, AZ 85375
+DESCRIPTION:Furniture\, kitchen\, clothing and art.\nHours: 8 AM – 2 PM 
+ (Friday\, December 4\, local to Phoenix).\nRun by Az Elegant Estates LLC.
+ \nOriginal listing (EstateSales.org): https://estatesales.org/estate-sale
+ s/az/sun-city-west/85375/50-off-everything-fun-in-2472805\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/6387b9a6f69be845/\nC
+ onfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6387b9a6f69be845/
+END:VEVENT
+END:VCALENDAR

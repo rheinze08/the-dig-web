@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5b6a4215ede93824-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:50%+ OFF Collector's Estate Sale Dec.5th’
+LOCATION:204 Bramerton Court\, Franklin\, TN 37069
+DESCRIPTION:Furniture\, collectibles\, clothing\, books and art.\nHours: 9
+  AM – 3 PM (Friday\, December 4\, local to Nashville).\nRun by Collecto
+ rs Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tn/franklin/37069/50-off-collectors-estate-sale-2475966
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/5b6a
+ 4215ede93824/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5b6a4215ede93824/
+END:VEVENT
+END:VCALENDAR

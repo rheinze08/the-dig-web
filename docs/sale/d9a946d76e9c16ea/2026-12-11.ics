@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d9a946d76e9c16ea-2026-12-11@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261211T160000Z
 DTEND:20261211T200000Z
 SUMMARY:ESTATE IN TIME® - NORTH SCOTTSDALE ESTATE SALE| EXTRAORDINARY ART
   & RARE TREASURES
 LOCATION:Scottsdale\, AZ 85255 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Art.\nHours: 9 AM – 1 PM (Friday\, December 11\, local to Ph
- oenix).\nRun by Estate In Time.\nOriginal listing (EstateSales.org): http
- s://estatesales.org/estate-sales/az/scottsdale/85255/estate-in-time-north
- -scottsdale-2476770\nSale page on The Dig: https://rheinze08.github.io/th
- e-dig-web/sale/d9a946d76e9c16ea/\nConfirm the address and hours on the or
- iginal listing before you travel.
+DESCRIPTION:A George Zee & Co. carved chest stands beside a cabinet of bir
+ d figurines. A bison sculpture is also pictured.\nHours: 9 AM – 1 PM (F
+ riday\, December 11\, local to Phoenix).\nRun by Estate In Time.\nOrigina
+ l listing (EstateSales.org): https://estatesales.org/estate-sales/az/scot
+ tsdale/85255/estate-in-time-north-scottsdale-2476770\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/d9a946d76e9c16ea/\nConfir
+ m the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d9a946d76e9c16ea/
 END:VEVENT
 END:VCALENDAR

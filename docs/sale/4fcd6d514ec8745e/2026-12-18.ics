@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4fcd6d514ec8745e-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:Beautiful Scottsdale Estate Sale - Loaded with Furniture\, Decor\,
+  Kitchen\, Garage\, Patio & Much More!
+LOCATION:Scottsdale\, AZ 85254 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
+ en.\nHours: 8 AM – 2 PM (Friday\, December 18\, local to Phoenix).\nRun
+  by Full House Estate Sales.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/AZ/Scottsdale/85254/5163165\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/4fcd6d514ec8745e/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4fcd6d514ec8745e/
+END:VEVENT
+END:VCALENDAR

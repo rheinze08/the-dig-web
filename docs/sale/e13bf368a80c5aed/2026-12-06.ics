@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e13bf368a80c5aed-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261206T150000Z
+DTEND:20261206T190000Z
+SUMMARY:Design District Sale
+LOCATION:101 Manufaturing st\, Dallas\, TX 75206
+DESCRIPTION:Furniture\, collectibles\, art\, mirrors and christmas decor.\
+ nHours: 9 AM – 1 PM (Sunday\, December 6\, local to Dallas–Fort Worth
+ ).\nRun by Jg Sales.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/Dallas/75206/5183037\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/e13bf368a80c5aed/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e13bf368a80c5aed/
+END:VEVENT
+END:VCALENDAR

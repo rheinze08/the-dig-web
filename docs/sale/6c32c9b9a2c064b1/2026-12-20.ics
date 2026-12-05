@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6c32c9b9a2c064b1-2026-12-20@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261220T160000Z
 DTEND:20261220T210000Z
 SUMMARY:Vintage and New Holiday Extravaganza in Plano
 LOCATION:Plano\, TX 75023 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, collectibles\, kitchen and cloth
- ing.\nHours: 10 AM – 3 PM (Sunday\, December 20\, local to Dallas–For
- t Worth).\nRun by Treasures Once More\, LLC.\nOriginal listing (EstateSal
- es.org): https://estatesales.org/estate-sales/tx/plano/75023/vintage-and-
- new-holiday-extravaganza-2476053\nSale page on The Dig: https://rheinze08
- .github.io/the-dig-web/sale/6c32c9b9a2c064b1/\nConfirm the address and ho
- urs on the original listing before you travel.
+DESCRIPTION:Framed pieces show a cowboy in a red neckerchief\, horses by a
+  stream\, an eagle and a humorous bathroom scene.\nHours: 10 AM – 3 PM 
+ (Sunday\, December 20\, local to Dallas–Fort Worth).\nRun by Treasures 
+ Once More\, LLC.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tx/plano/75023/vintage-and-new-holiday-extravaganza-247
+ 6053\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 6c32c9b9a2c064b1/\nConfirm the address and hours on the original listing 
+ before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6c32c9b9a2c064b1/
 END:VEVENT
 END:VCALENDAR

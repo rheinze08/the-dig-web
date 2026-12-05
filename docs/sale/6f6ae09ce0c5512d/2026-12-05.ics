@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6f6ae09ce0c5512d-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261205T160000Z
+DTEND:20261205T220000Z
+SUMMARY:Deals On The Hill\, Come On For Real! 50% all day Boulder Dash
+LOCATION:7586 Chatham Way\, Boulder\, CO 80301
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 9 AM – 3 PM (Saturday\, December 5\, local to Denver).\nRun by Front
+  Porch Estate Sales.\nOriginal listing (Craigslist Denver): https://www.c
+ raigslist.org/view/d/boulder-50-off-estate-sale-in-boulder/kcM6itXtkfiEaR
+ UqkXXH7A\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/6f6ae09ce0c5512d/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6f6ae09ce0c5512d/
+END:VEVENT
+END:VCALENDAR

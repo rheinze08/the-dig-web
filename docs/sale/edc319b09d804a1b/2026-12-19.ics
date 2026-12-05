@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edc319b09d804a1b-2026-12-19@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261219T150000Z
+DTEND:20261219T200000Z
+SUMMARY:Austin Estate Sale in Barton Creek West | Picture Frames & Porcela
+ in Plates
+LOCATION:Austin\, TX 78733 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, art\, toys & games and china.\nHours: 9 
+ AM – 2 PM (Saturday\, December 19\, local to Austin).\nRun by Blue Moon
+  Estate Sales of Hill Country/Greater Austin.\nOriginal listing (EstateSa
+ les.net): https://www.estatesales.net/TX/Austin/78733/5172927\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/edc319b09d804a1b
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/edc319b09d804a1b/
+END:VEVENT
+END:VCALENDAR

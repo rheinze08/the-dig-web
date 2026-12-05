@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0fbf50b3f18d9d6f-2026-12-18@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261218T150000Z
 DTEND:20261218T210000Z
-SUMMARY:Richardson Estate Sale
+SUMMARY:Elegant Richardson Time Capsule Estate Sale
 LOCATION:Dallas\, TX 75248 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 3 PM (Friday\, December 18\, local to Dallas
- –Fort Worth).\nRun by Stardust Antiques & Estate Sales.\nOriginal listi
- ng (EstateSales.net): https://www.estatesales.net/TX/Dallas/75248/5126172
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0fbf
- 50b3f18d9d6f/\nConfirm the address and hours on the original listing befo
- re you travel.
+DESCRIPTION:Santa-face mugs sit beside a tabletop Christmas tree. Other ph
+ otos show framed landscapes and glasses with beaded feet.\nHours: 9 AM 
+ – 3 PM (Friday\, December 18\, local to Dallas–Fort Worth).\nRun by S
+ tardust Antiques & Estate Sales.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/Dallas/75248/5126172\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/0fbf50b3f18d9d6f/\nConfirm th
+ e address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0fbf50b3f18d9d6f/
 END:VEVENT
 END:VCALENDAR

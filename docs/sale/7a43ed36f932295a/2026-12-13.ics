@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7a43ed36f932295a-2026-12-13@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261213T150000Z
 DTEND:20261213T230000Z
 SUMMARY:El Lago (Seabrook) Estate Sale
 LOCATION:Seabrook\, TX 77586 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
- s: 9 AM – 5 PM (Sunday\, December 13\, local to Houston).\nRun by Yolan
- da's Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
- esales.net/TX/Seabrook/77586/5181171\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/7a43ed36f932295a/\nConfirm the address an
- d hours on the original listing before you travel.
+DESCRIPTION:Mikasa Peony Rose plates and teacups cover a dining table with
+  burgundy chairs beside a glass-front china cabinet.\nHours: 9 AM – 5 P
+ M (Sunday\, December 13\, local to Houston).\nRun by Yolanda's Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/S
+ eabrook/77586/5181171\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/7a43ed36f932295a/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7a43ed36f932295a/
 END:VEVENT
 END:VCALENDAR

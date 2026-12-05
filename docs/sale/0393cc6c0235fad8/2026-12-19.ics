@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0393cc6c0235fad8-2026-12-19@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261219T160000Z
+DTEND:20261219T230000Z
+SUMMARY:Grand Christmas Sale by Treme
+LOCATION:Grand Prairie\, TX 75052 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Christmas decor.\nHours: 10 AM – 5 PM (Saturday\, December 1
+ 9\, local to Dallas–Fort Worth).\nRun by Treme Realty LLC.\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TX/Grand-Prairie/750
+ 52/5176458\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/0393cc6c0235fad8/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0393cc6c0235fad8/
+END:VEVENT
+END:VCALENDAR

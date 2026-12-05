@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:675bc7021d463f82-2026-12-10@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Tumbleweed Estate Sales- Custom jewelry collection & Christmas Orn
  aments
 LOCATION:Surprise\, AZ 85388 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Jewelry\, collectibles\, crystal\, silver and christmas decor.
- \nHours: Opens 8 AM (Thursday\, December 10\, local to Phoenix).\nRun by 
- Tumbleweed Estate Sales.\nOriginal listing (EstateSales.net): https://www
- .estatesales.net/AZ/Surprise/85388/5181846\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/675bc7021d463f82/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:A square pendant hangs from strands of beads. Other pieces inc
+ lude a purple bead necklace and an orange ring.\nHours: Opens 8 AM (Thurs
+ day\, December 10\, local to Phoenix).\nRun by Tumbleweed Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/AZ/Surpri
+ se/85388/5181846\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/675bc7021d463f82/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/675bc7021d463f82/
 END:VEVENT
 END:VCALENDAR

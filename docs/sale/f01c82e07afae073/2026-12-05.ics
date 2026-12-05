@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f01c82e07afae073-2026-12-05@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Huge Estate Sale in Centennial - Star Wars\, Comics\, Music + MORE
- !
-LOCATION:Centennial\, CO (Address releases Wednesday 9:00 AM)
+SUMMARY:Huge Estate Sale in Centennial - Star Wars\, Comics\, Music 50% of
+ f today only
+LOCATION:Centennial\, CO (Address releases Friday 9:00 AM)
 DESCRIPTION:Packaged Star Wars figures and boxes of comics are shown along
  side an acoustic guitar\, an electric guitar and a bass.\nHours: Opens 9 
  AM (Saturday\, December 5\, local to Denver).\nOriginal listing (Craigsli

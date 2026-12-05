@@ -5,10 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5e39903b7fe3f11a-2026-12-05@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261205T140000Z
 DTEND:20261205T200000Z
-SUMMARY:Guilford Forest Estate Sale. 4695 Guilford forest dr SW
+SUMMARY:Guilford Forest Estate Sale. 4695 Guilford forest dr SW (4695 Guil
+ ford
 LOCATION:4695 Guilford forest dr sw near Campbellton & Boat Rock\, Atlanta
  \, GA
 DESCRIPTION:Furniture\, kitchen\, clothing\, art and electronics.\nHours: 

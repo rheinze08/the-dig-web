@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ad726400d7e1dd1-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:Buckhead Multi Estate Sale- Antiques\, Jewelry\, Fine Art\, Design
+ er Clothing\, Furniture\, China & More
+LOCATION:Atlanta\, GA 30324 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, clothing\, art and china.\nHours: 10 AM 
+ – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by Peachtree Bat
+ tle Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/GA/Atlanta/30324/5182908\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/3ad726400d7e1dd1/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3ad726400d7e1dd1/
+END:VEVENT
+END:VCALENDAR

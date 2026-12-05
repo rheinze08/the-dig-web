@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d60dfe445cf24c54-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261218T140000Z
+DTEND:20261218T210000Z
+SUMMARY:Gorgeous Franklin Home Moving Sale
+LOCATION:Brentwood\, TN 37027 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 8 AM – 3 PM (Friday\, December 18\, local to Nashvill
+ e).\nRun by Busy Bee Moving Sales.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/TN/Brentwood/37027/5174424\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/d60dfe445cf24c54/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d60dfe445cf24c54/
+END:VEVENT
+END:VCALENDAR

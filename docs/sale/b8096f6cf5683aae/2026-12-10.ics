@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b8096f6cf5683aae-2026-12-10@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261210T160000Z
 DTEND:20261210T220000Z
 SUMMARY:Ritzy Red Arlington
 LOCATION:Arlington\, TX 76015 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, kitchen and mid-century.\nHours: 10 AM – 4 PM (Thurs
- day\, December 10\, local to Dallas–Fort Worth).\nRun by Ritzy Red Auct
- ions and Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
- statesales.net/TX/Arlington/76015/5181741\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/b8096f6cf5683aae/\nConfirm the addre
- ss and hours on the original listing before you travel.
+DESCRIPTION:Gold-tone armadillos\, birds\, a lobster and a small rocking h
+ orse share a table with a patterned lidded jar.\nHours: 10 AM – 4 PM (T
+ hursday\, December 10\, local to Dallas–Fort Worth).\nRun by Ritzy Red 
+ Auctions and Estate Sales.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/Arlington/76015/5181741\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/b8096f6cf5683aae/\nConfirm the a
+ ddress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b8096f6cf5683aae/
 END:VEVENT
 END:VCALENDAR

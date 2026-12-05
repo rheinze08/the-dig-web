@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2233106051d21319-2026-12-11@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261211T140000Z
 DTEND:20261212T020000Z
 SUMMARY:Huge Atlanta Antique Estate Liquidation
 LOCATION:Atlanta\, GA 30310 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Collectibles\, vehicles and antiques.\nHours: 9 AM – 9 PM (F
- riday\, December 11\, local to Atlanta).\nRun by JOHNEVIEVE.\nOriginal li
- sting (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30310/518
- 1033\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
- 2233106051d21319/\nConfirm the address and hours on the original listing 
- before you travel.
+DESCRIPTION:A curved upholstered settee sits among framed mirrors\, a four
+ -drawer dresser and a decorated desk with a round stool.\nHours: 9 AM –
+  9 PM (Friday\, December 11\, local to Atlanta).\nRun by JOHNEVIEVE.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/3
+ 0310/5181033\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/2233106051d21319/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2233106051d21319/
 END:VEVENT
 END:VCALENDAR

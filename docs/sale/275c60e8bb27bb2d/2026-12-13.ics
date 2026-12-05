@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:275c60e8bb27bb2d-2026-12-13@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261213T170000Z
+DTEND:20261213T210000Z
+SUMMARY:The Estate Sale of the Year — Lago Vista’s Hidden Treasures Un
+ locked!
+LOCATION:Lago Vista\, TX 78645 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Collectibles and vehicles.\nHours: 11 AM – 3 PM (Sunday\, De
+ cember 13\, local to Austin).\nRun by My Estate To Liquidate.\nOriginal l
+ isting (EstateSales.net): https://www.estatesales.net/TX/Leander/78645/51
+ 82818\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /275c60e8bb27bb2d/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/275c60e8bb27bb2d/
+END:VEVENT
+END:VCALENDAR

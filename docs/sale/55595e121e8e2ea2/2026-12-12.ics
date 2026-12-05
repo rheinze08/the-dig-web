@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55595e121e8e2ea2-2026-12-12@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:3 Day Grasons of Gilbert & Chandler Estate Sales & Business liquid
+ ation
+LOCATION:Fountain Hills\, AZ 85268 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: 9 
+ AM – 2 PM (Saturday\, December 12\, local to Phoenix).\nRun by Grasons 
+ Of Gilbert\, AZ.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/az/fountain-hills/85268/3-day-fountain-hills-grasons-24
+ 76429\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /55595e121e8e2ea2/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/55595e121e8e2ea2/
+END:VEVENT
+END:VCALENDAR

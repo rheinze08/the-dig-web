@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ec6f8f3e8c8e0a5-2026-12-04@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261204T150000Z
+DTEND:20261204T183000Z
+SUMMARY:WONDERFUL AND FULL HOME WITH A 2008 PRISTINE HONDA ACCORD EXL COUP
+ E IN PHX. THIS WEEKEND!
+LOCATION:4301 E. Yawepe St.\, Phoenix\, AZ 85044
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 8 AM – 11:30 AM (Friday\, December 4\, local to Phoenix).\nRun by Tr
+ inity Sales Of Az.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/AZ/Phoenix/85044/5177676\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/0ec6f8f3e8c8e0a5/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0ec6f8f3e8c8e0a5/
+END:VEVENT
+END:VCALENDAR

@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5fd1c3f51a9d683c-2026-12-05@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261205T170000Z
 DTEND:20261205T230000Z
-SUMMARY:Something for everyone on Ensenada
+SUMMARY:50% off everything on Ensenada
 LOCATION:2328 s Ensenada st\, Aurora\, CO 80013
 DESCRIPTION:Baseball caps line the mantel and sofa. Tables hold yellow bow
  ls\, bird mugs\, stemware and stacks of plates.\nHours: 10 AM – 4 PM (S

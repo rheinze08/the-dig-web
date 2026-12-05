@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c2030cfb62206ddd-2026-12-12@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
-SUMMARY:DELUXE POP-UP WED 4-8pm TREASURE TROVE ESTATE SALE BY COTTAGE CLAS
- SICS!
+SUMMARY:DELUXE POP-UP WED 4-8pm TREASURE TROVE 3+ ESTATES! ANTIQUES INDIAN
+  JEWELRY HERMES GUCCI FURS
 LOCATION:Fort Worth\, TX 76107 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, art and antiques.\nHours: 9 A
- M – 4 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun 
- by Cottage Classics Estate Sales.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/TX/Fort-Worth/76107/5173875\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/c2030cfb62206ddd/\nConfi
- rm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 4 PM (Saturday\, December 12\, local to Dallas–Fort Worth
+ ).\nRun by Cottage Classics Estate Sales.\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/TX/Fort-Worth/76107/5173875\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/c2030cfb62206ddd
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
 URL:https://rheinze08.github.io/the-dig-web/sale/c2030cfb62206ddd/
 END:VEVENT
 END:VCALENDAR

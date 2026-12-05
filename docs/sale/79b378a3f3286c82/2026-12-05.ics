@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79b378a3f3286c82-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261205T140000Z
+DTEND:20261205T200000Z
+SUMMARY:SATURDAY 50% OFF! Snellville Estate Sale | Antique Oak\, Victorian
+  Bedroom\, Grandfather Clock & More
+LOCATION:4335 Ivy Lynn Pl SW\, Snellville\, GA 30039
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 3 PM (Saturday\, December 5\, local to Atlanta).\nRun by Top 
+ Shelf & Co Realty & Estate Sales.\nOriginal listing (EstateSales.org): ht
+ tps://estatesales.org/estate-sales/ga/snellville/30039/saturday-50-off-sn
+ ellville-estate-2474740\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/79b378a3f3286c82/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/79b378a3f3286c82/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e87929610f7809cd-2026-12-18@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261218T160000Z
 DTEND:20261218T200000Z
 SUMMARY:Grasons of Nashville - Mt. Juliet - Old Hickory Lake Estate Sale
 LOCATION:Hendersonville\, TN 37075 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and electro
- nics.\nHours: 10 AM – 2 PM (Friday\, December 18\, local to Nashville).
- \nRun by Grasons Of Nashville\, TN.\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/TN/Hendersonville/37075/5151189\nSale page on
-  The Dig: https://rheinze08.github.io/the-dig-web/sale/e87929610f7809cd/\
- nConfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Photos show a Ms. Pac-Man cabinet\, a four-masted model ship\,
+  a model warship and shelves of blue tumblers.\nHours: 10 AM – 2 PM (Fr
+ iday\, December 18\, local to Nashville).\nRun by Grasons Of Nashville\, 
+ TN.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TN/H
+ endersonville/37075/5151189\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/e87929610f7809cd/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e87929610f7809cd/
 END:VEVENT
 END:VCALENDAR

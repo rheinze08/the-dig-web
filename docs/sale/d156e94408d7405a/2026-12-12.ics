@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d156e94408d7405a-2026-12-12@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:FANTASTIC Flowermound Sale - TOOLS\, TOOLS\,TOOLS
+LOCATION:Flower Mound\, TX 75022 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, clothing\, art and electronics.\nHours: 9 
+ AM – 4 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun
+  by Dusty Gold Estate Sales.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/TX/Flower-Mound/75022/5171085\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/d156e94408d7405a/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d156e94408d7405a/
+END:VEVENT
+END:VCALENDAR

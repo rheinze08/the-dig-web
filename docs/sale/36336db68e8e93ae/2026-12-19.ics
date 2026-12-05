@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36336db68e8e93ae-2026-12-19@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261219T160000Z
+DTEND:20261219T210000Z
+SUMMARY:The Greatest of All Part 2 @ Olmos Park
+LOCATION:Olmos Park\, TX 78212 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing and books.\nHours: 10 AM – 3 
+ PM (Saturday\, December 19\, local to San Antonio).\nRun by Estates By Em
+ ilee LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/San-Antonio/78212/5158008\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/36336db68e8e93ae/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/36336db68e8e93ae/
+END:VEVENT
+END:VCALENDAR

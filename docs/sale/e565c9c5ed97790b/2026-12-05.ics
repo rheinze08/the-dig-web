@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e565c9c5ed97790b-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Estate Sale - Christmas Gifts Galore - Sun City
+LOCATION:10909 W Windsor Dr\, Sun City\, AZ
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
+ s: Opens 8 AM (Saturday\, December 5\, local to Phoenix).\nOriginal listi
+ ng (Craigslist Phoenix): https://www.craigslist.org/view/d/sun-city-estat
+ e-sale-christmas-gifts/oK2pShBakGEoeTRuEq1ZHk\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/e565c9c5ed97790b/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e565c9c5ed97790b/
+END:VEVENT
+END:VCALENDAR

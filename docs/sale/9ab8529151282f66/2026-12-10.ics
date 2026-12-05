@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ab8529151282f66-2026-12-10@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261210T160000Z
+DTEND:20261210T200000Z
+SUMMARY:Sparta - Online Shop Open Now!
+LOCATION:Austin\, TX 78729 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 10 A
+ M – 2 PM (Thursday\, December 10\, local to Austin).\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/TX/Austin/78729/5182743\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/9ab8529
+ 151282f66/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9ab8529151282f66/
+END:VEVENT
+END:VCALENDAR

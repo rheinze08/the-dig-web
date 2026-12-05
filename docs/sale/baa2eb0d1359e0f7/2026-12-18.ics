@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baa2eb0d1359e0f7-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:PICS ADDED 12/2 SOMETHING FOR EVERYONE MESA ESTATE SALE! HOUSE\, G
+ ARAGE\, WORK ROOM FULL!
+LOCATION:Mesa\, AZ 85206 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 8 AM – 2 PM (Friday\, December 18\, local to Phoenix).\nRun b
+ y House Of Hamblin.\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/AZ/Mesa/85206/5138682\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/baa2eb0d1359e0f7/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/baa2eb0d1359e0f7/
+END:VEVENT
+END:VCALENDAR

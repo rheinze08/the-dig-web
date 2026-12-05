@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:607f55ee25ff6332-2026-12-19@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:VINTAGE ANTIQUE FURNITURE & APPLIANCE BONANZA ESTATE SALE BY ALAMO
   AZEK ESTATE SALES DFW
 LOCATION:Mesquite\, TX 75150 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: 9 
- AM – 4 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun
-  by Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): https:
- //estatesales.org/estate-sales/tx/mesquite/75150/vintage-antique-furnitur
- e-appliance-bonanza-2476670\nSale page on The Dig: https://rheinze08.gith
- ub.io/the-dig-web/sale/607f55ee25ff6332/\nConfirm the address and hours o
- n the original listing before you travel.
+DESCRIPTION:A tall mirror rises over a vanity with drawers. A wall clock h
+ as Roman numerals\, and an exercise glider stands by books.\nHours: 9 AM 
+ – 4 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun by
+  Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): https://e
+ statesales.org/estate-sales/tx/mesquite/75150/vintage-antique-furniture-a
+ ppliance-bonanza-2476670\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/607f55ee25ff6332/\nConfirm the address and hours on t
+ he original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/607f55ee25ff6332/
 END:VEVENT
 END:VCALENDAR

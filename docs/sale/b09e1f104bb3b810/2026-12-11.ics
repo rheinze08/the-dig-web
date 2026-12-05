@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b09e1f104bb3b810-2026-12-11@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261211T160000Z
+DTEND:20261211T220000Z
+SUMMARY:A Highlands Ranch Holiday Shopping Extravaganza!!
+LOCATION:Highlands Ranch\, CO 80130 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 3 PM (Friday\, December 11\, local to Denver).\nRun by Amethys
+ t Estate Services LLC.\nOriginal listing (EstateSales.org): https://estat
+ esales.org/estate-sales/co/littleton/80130/a-highlands-ranch-holiday-shop
+ ping-2476899\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/b09e1f104bb3b810/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b09e1f104bb3b810/
+END:VEVENT
+END:VCALENDAR

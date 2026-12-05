@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e8a62613b67641d-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261206T180000Z
+DTEND:20261206T220000Z
+SUMMARY:Everything must go\, come make an OFFER! ESTATE SALE in Mesa (McKe
+ llips & Val Vista)
+LOCATION:2038 N Lemon\, Mesa\, AZ 85215
+DESCRIPTION:Tools and furniture.\nHours: 11 AM – 3 PM (Sunday\, December
+  6\, local to Phoenix).\nOriginal listing (EstateSales.org): https://esta
+ tesales.org/estate-sales/az/mesa/85215/everything-must-go-come-make-24767
+ 48\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0e
+ 8a62613b67641d/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0e8a62613b67641d/
+END:VEVENT
+END:VCALENDAR

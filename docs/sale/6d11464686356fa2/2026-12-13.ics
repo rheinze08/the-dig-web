@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6d11464686356fa2-2026-12-13@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Estate Sale: Shop\, Welding\, Jewelry\, Woodworking\, & Garden Equ
- ipment
+SUMMARY:Estate Sale: Shop\, Welding\, Jewelry\, Woodworking & Some Garden 
+ Equip
 LOCATION:Phoenix\, AZ (Address releases Saturday 9:00 AM)
 DESCRIPTION:Tools and jewelry.\nHours: Opens 9 AM (Sunday\, December 13\, 
  local to Phoenix).\nOriginal listing (Craigslist Phoenix): https://www.cr

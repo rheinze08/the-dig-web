@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24f021246c2f7bbd-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261218T150000Z
+DTEND:20261218T220000Z
+SUMMARY:~Incredible Ft Worth Estate Sale! More info coming soon!
+LOCATION:Fort Worth\, TX 76131 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, December 18\, local to Dallas
+ –Fort Worth).\nRun by DFW Estate Liquidators.\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/TX/Fort-Worth/76131/5130954\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/24f021246c
+ 2f7bbd/\nConfirm the address and hours on the original listing before you
+  travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/24f021246c2f7bbd/
+END:VEVENT
+END:VCALENDAR

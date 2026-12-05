@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:400de28a492edaa9-2026-12-18@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:VINTAGE RETRO EARLY AMERICAN VIBES FURNITURE APPLIANCE ESTATE SALE
   BY ALAMO AZTEK ESTATE SALES DFW
 LOCATION:Dallas\, TX 75238 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
- s: 9 AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Worth).\n
- Run by Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): htt
- ps://estatesales.org/estate-sales/tx/dallas/75238/vintage-retro-early-ame
- rican-vibes-2473801\nSale page on The Dig: https://rheinze08.github.io/th
- e-dig-web/sale/400de28a492edaa9/\nConfirm the address and hours on the or
- iginal listing before you travel.
+DESCRIPTION:Striped chairs surround a dining table. Other pieces include a
+  drop-leaf table\, open shelves and a white writing desk.\nHours: 9 AM 
+ – 4 PM (Friday\, December 18\, local to Dallas–Fort Worth).\nRun by A
+ lamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): https://est
+ atesales.org/estate-sales/tx/dallas/75238/vintage-retro-early-american-vi
+ bes-2473801\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/400de28a492edaa9/\nConfirm the address and hours on the original l
+ isting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/400de28a492edaa9/
 END:VEVENT
 END:VCALENDAR

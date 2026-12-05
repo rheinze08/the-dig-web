@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:642d0aebd3edf1ed-2026-12-10@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Private Furniture Sale / Furniture and Interiors
 LOCATION:Austin\, TX 78746 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Furniture\, electronics\, china\, antiques and lamps.\nHours: 
- Opens 10 AM (Thursday\, December 10\, local to Austin).\nRun by Armstrong
-  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
- es.net/TX/Austin/78746/5181423\nSale page on The Dig: https://rheinze08.g
- ithub.io/the-dig-web/sale/642d0aebd3edf1ed/\nConfirm the address and hour
- s on the original listing before you travel.
+DESCRIPTION:A mirrored wardrobe has shelves and drawers. A handbag hangs f
+ rom a nightstand. A star decorates the pedestal tabletop.\nHours: Opens 1
+ 0 AM (Thursday\, December 10\, local to Austin).\nRun by Armstrong Estate
+  Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/
+ TX/Austin/78746/5181423\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/642d0aebd3edf1ed/\nConfirm the address and hours on th
+ e original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/642d0aebd3edf1ed/
 END:VEVENT
 END:VCALENDAR

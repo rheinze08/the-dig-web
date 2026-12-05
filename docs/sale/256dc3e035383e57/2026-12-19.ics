@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:256dc3e035383e57-2026-12-19@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261219T161500Z
+DTEND:20261219T230000Z
+SUMMARY:Lithia Springs Treasure Hunt
+LOCATION:Lithia Springs\, GA 30122 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 11:15 AM – 6 PM (Saturday\, December 19\, local to At
+ lanta).\nOriginal listing (EstateSales.net): https://www.estatesales.net/
+ GA/Lithia-Springs/30122/5178156\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/256dc3e035383e57/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/256dc3e035383e57/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0fe395893c956c9f-2026-12-05@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261205T150000Z
 DTEND:20261205T200000Z
 SUMMARY:Sun City Sale Estate Sale #2 by Anchor Point Estates
-LOCATION:Sun City\, AZ 85373 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, books\, art and mid-century.\nHours
- : 8 AM – 1 PM (Saturday\, December 5\, local to Phoenix).\nRun by Ancho
- r Point Estates.\nOriginal listing (EstateSales.org): https://estatesales
- .org/estate-sales/az/sun-city/85373/sun-city-sale-estate-sale-2476697\nSa
- le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0fe39589
- 3c956c9f/\nConfirm the address and hours on the original listing before y
- ou travel.
+LOCATION:19214 N Concho Cir\, Sun City\, AZ 85373
+DESCRIPTION:Hours: 8 AM – 1 PM (Saturday\, December 5\, local to Phoenix
+ ).\nRun by Anchor Point Estates.\nOriginal listing (EstateSales.org): htt
+ ps://estatesales.org/estate-sales/az/sun-city/85373/sun-city-sale-estate-
+ sale-2476697\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/0fe395893c956c9f/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0fe395893c956c9f/
 END:VEVENT
 END:VCALENDAR

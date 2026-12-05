@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5388a040f61ef3b-2026-12-19@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:BELLAIRE ELITE– Fine Art\, Sports Cards\, Jewelry\, Tools\, Ecle
+ ctic Treasures & Extraordinary Finds
+LOCATION:Bellaire\, TX 77401 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, collectibles and art.\nHours: 10 AM – 4 PM
+  (Saturday\, December 19\, local to Houston).\nRun by River Oaks Estate S
+ ales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Bellaire/77401/5167158\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/f5388a040f61ef3b/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f5388a040f61ef3b/
+END:VEVENT
+END:VCALENDAR

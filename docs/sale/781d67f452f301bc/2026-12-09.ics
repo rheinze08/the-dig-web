@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:781d67f452f301bc-2026-12-09@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261209T150000Z
 DTEND:20261209T220000Z
 SUMMARY:It’s About TIME\, In Overton Park! Clocks\, Antiques\, Books\, A
  rt\, M&M + MUCH MORE
 LOCATION:Fort Worth\, TX 76109 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 9 AM – 4 PM (Wednesday\, December 9\, local to Dallas–Fort 
- Worth).\nRun by Head Of Estates.\nOriginal listing (EstateSales.net): htt
- ps://www.estatesales.net/TX/Fort-Worth/76109/5181405\nSale page on The Di
- g: https://rheinze08.github.io/the-dig-web/sale/781d67f452f301bc/\nConfir
- m the address and hours on the original listing before you travel.
+DESCRIPTION:An oval frame holds a uniformed man’s portrait. Framed lands
+ capes hang above jewelry trays and a ship-wheel thermometer.\nHours: 9 AM
+  – 4 PM (Wednesday\, December 9\, local to Dallas–Fort Worth).\nRun b
+ y Head Of Estates.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Fort-Worth/76109/5181405\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/781d67f452f301bc/\nConfirm the address 
+ and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/781d67f452f301bc/
 END:VEVENT
 END:VCALENDAR

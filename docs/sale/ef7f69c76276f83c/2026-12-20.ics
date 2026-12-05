@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef7f69c76276f83c-2026-12-20@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:EVERYTHING FROM EVERYWHERE !!!!!!!MILITARY\, OLD TOYS
+LOCATION:San Antonio\, TX 78259 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Toys & games.\nHours: 9 AM – 4 PM (Sunday\, December 20\, lo
+ cal to San Antonio).\nRun by From Trash To Treasure.\nOriginal listing (E
+ stateSales.net): https://www.estatesales.net/TX/San-Antonio/78259/5137188
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ef7f
+ 69c76276f83c/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ef7f69c76276f83c/
+END:VEVENT
+END:VCALENDAR

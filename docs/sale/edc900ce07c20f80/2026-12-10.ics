@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edc900ce07c20f80-2026-12-10@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261210T190000Z
+DTEND:20261211T010000Z
+SUMMARY:Christmas Gift Hunt! Huge Book & Woodworking Tool Sale
+LOCATION:Round Rock\, TX 78681 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, collectibles\, kitchen and clothing.\nHours:
+  1 PM – 7 PM (Thursday\, December 10\, local to Austin).\nRun by Heirlo
+ om Harvesters.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Round-Rock/78681/5182617\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/edc900ce07c20f80/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/edc900ce07c20f80/
+END:VEVENT
+END:VCALENDAR

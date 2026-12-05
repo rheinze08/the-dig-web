@@ -5,10 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:818c14632fcc1c50-2026-12-04@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261204T160000Z
 DTEND:20261204T200000Z
-SUMMARY:Phoenix Estate Sale Cobra\, Ford Truck Ford Ford
+SUMMARY:Phoenix Estate Sale Cobra\, Ford Truck Ford Ford **(50% OFF SATURD
+ AY)**
 LOCATION:1817 W El Caminito\, Phoenix\, AZ 85021
 DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and vehicle
  s.\nHours: 9 AM – 1 PM (Friday\, December 4\, local to Phoenix).\nRun b

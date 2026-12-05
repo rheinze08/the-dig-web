@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eede4b19f6cb6938-2026-12-05@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Arlington Estate sale C S & M 25% off
+LOCATION:Arlington\, TX (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: Hours not listed (Saturday\, December 5\, local to Dall
+ as–Fort Worth).\nOriginal listing (Craigslist Dallas / Fort Worth): htt
+ ps://www.craigslist.org/view/d/arlington-arlington-estate-sale-s-25-off/3
+ iNjeRnyr6Lw2T7pSFThgS\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/eede4b19f6cb6938/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/eede4b19f6cb6938/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5755790fa81512b3-2026-12-17@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261217T150000Z
 DTEND:20261217T210000Z
 SUMMARY:A Collector’s Century in Belle Meade. Dec. 17\, 18\, 19!
 LOCATION:1502 Chickering Drive\, Nashville\, TN 37215
-DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and vehicle
- s.\nHours: 9 AM – 3 PM (Thursday\, December 17\, local to Nashville).\n
- Run by Collector's Estate Sales.\nOriginal listing (EstateSales.org): htt
- ps://estatesales.org/estate-sales/tn/nashville/37215/a-collectors-century
- -in-belle-2475477\nSale page on The Dig: https://rheinze08.github.io/the-
- dig-web/sale/5755790fa81512b3/\nConfirm the address and hours on the orig
- inal listing before you travel.
+DESCRIPTION:Cream sofas surround square tables on a patterned rug. A separ
+ ate wall display holds rows of tobacco pipes.\nHours: 9 AM – 3 PM (Thur
+ sday\, December 17\, local to Nashville).\nRun by Collector's Estate Sale
+ s.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sa
+ les/tn/nashville/37215/a-collectors-century-in-belle-2475477\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/5755790fa81512b3/
+ \nConfirm the address and hours on the original listing before you travel
+ .
 URL:https://rheinze08.github.io/the-dig-web/sale/5755790fa81512b3/
 END:VEVENT
 END:VCALENDAR

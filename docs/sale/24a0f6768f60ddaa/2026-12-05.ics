@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:24a0f6768f60ddaa-2026-12-05@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Estate Sale this weekend Fri/Sat/Sun
 LOCATION:10015 W Thunderbird Blvd near 99th Ave & Thunderbird\, Sun City W
  est\, AZ
-DESCRIPTION:Tools and furniture.\nHours: Opens 8 AM (Saturday\, December 5
- \, local to Phoenix).\nOriginal listing (Craigslist Phoenix): https://www
- .craigslist.org/view/d/sun-city-west-estate-sale-this-weekend/jDyeBgw4CC5
- hbmK63fPuYL\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
- b/sale/24a0f6768f60ddaa/\nConfirm the address and hours on the original l
- isting before you travel.
+DESCRIPTION:A large entertainment center\, a swivel bar stool\, countertop
+  ovens\, a food processor and a standing easel are pictured.\nHours: Open
+ s 8 AM (Saturday\, December 5\, local to Phoenix).\nOriginal listing (Cra
+ igslist Phoenix): https://www.craigslist.org/view/d/sun-city-west-estate-
+ sale-this-weekend/jDyeBgw4CC5hbmK63fPuYL\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/24a0f6768f60ddaa/\nConfirm the addres
+ s and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/24a0f6768f60ddaa/
 END:VEVENT
 END:VCALENDAR

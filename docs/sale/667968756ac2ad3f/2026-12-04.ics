@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:667968756ac2ad3f-2026-12-04@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261204T160000Z
 DTEND:20261204T200000Z
-SUMMARY:Mesa Estate Sale - by Integrity Estate Liquidations
+SUMMARY:50% off Sat - Mesa Estate Sale - by Integrity Estate Liquidations
 LOCATION:644 N. 64th St.\, Mesa\, AZ 85205
-DESCRIPTION:Tools\, furniture\, vinyl & records\, vehicles and kitchen.\nH
- ours: 9 AM – 1 PM (Friday\, December 4\, local to Phoenix).\nRun by AZ 
- Integrity Estate Liquidations.\nOriginal listing (EstateSales.net): https
- ://www.estatesales.net/AZ/Mesa/85205/5176461\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/667968756ac2ad3f/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and books.\nHour
+ s: 9 AM – 1 PM (Friday\, December 4\, local to Phoenix).\nRun by AZ Int
+ egrity Estate Liquidations.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/AZ/Mesa/85205/5176461\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/667968756ac2ad3f/\nConfirm the addre
+ ss and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/667968756ac2ad3f/
 END:VEVENT
 END:VCALENDAR

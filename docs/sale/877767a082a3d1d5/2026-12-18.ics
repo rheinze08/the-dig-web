@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:877767a082a3d1d5-2026-12-18@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261218T160000Z
+DTEND:20261218T220000Z
+SUMMARY:Castle Rock Bikes\, Plants and Furniture Blue Moon Estate Sale
+LOCATION:Castle Rock\, CO 80108 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 9 AM – 3 PM (Friday\, December 18\, local to Denver).\nRun by Blue M
+ oon Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/CO/Castle-Rock/80108/5179779\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/877767a082a3d1d5/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/877767a082a3d1d5/
+END:VEVENT
+END:VCALENDAR

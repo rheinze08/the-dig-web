@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e1337e8dac59c22-2026-12-03@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261203T140000Z
+DTEND:20261203T190000Z
+SUMMARY:25% Off Friday Pop’s Duluth Estate Sale: Vintage Finds\, Holiday
+  Décor & Collectibles
+LOCATION:3716 West Lawrenceville St\, Duluth\, GA 30096
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, vehicles and kitc
+ hen.\nHours: 9 AM – 2 PM (Thursday\, December 3\, local to Atlanta).\nR
+ un by Pop's Estate Sales.\nOriginal listing (EstateSales.net): https://ww
+ w.estatesales.net/GA/Duluth/30096/5176233\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/9e1337e8dac59c22/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9e1337e8dac59c22/
+END:VEVENT
+END:VCALENDAR

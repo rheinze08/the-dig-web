@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8d54f40e3c82961f-2026-12-12@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261212T150000Z
 DTEND:20261212T210000Z
 SUMMARY:Donna Davis LLC - Estate of Margaret Bowles\, Paintings\, Furnitur
  e\, Books\, Lrg Perfume Btl Coll.
 LOCATION:Atlanta\, GA 30350 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, clothing\, books\, art and toys & games.\nHours: 1
- 0 AM – 4 PM (Saturday\, December 12\, local to Atlanta).\nRun by Donna 
- Davis Estate Sales LLC\, Downsizing and Estate Appraisal Services.\nOrigi
- nal listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/303
- 50/5172864\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
- /sale/8d54f40e3c82961f/\nConfirm the address and hours on the original li
- sting before you travel.
+DESCRIPTION:A drop-front secretary holds books behind glass doors. Framed 
+ portraits show children and a woman holding a baby.\nHours: 10 AM – 4 P
+ M (Saturday\, December 12\, local to Atlanta).\nRun by Donna Davis Estate
+  Sales LLC\, Downsizing and Estate Appraisal Services.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30350/5172864\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8d54f4
+ 0e3c82961f/\nConfirm the address and hours on the original listing before
+  you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8d54f40e3c82961f/
 END:VEVENT
 END:VCALENDAR

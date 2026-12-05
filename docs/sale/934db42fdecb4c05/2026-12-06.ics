@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:934db42fdecb4c05-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Huge Blue Moon Estate Sales Treasure Hunt in Atlanta-PRICED TO SEL
+ L!
+LOCATION:ATLANTA\, GA (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: Hours not listed (Sunday\, December 6\, local to Atlanta).\nOri
+ ginal listing (Craigslist Atlanta): https://www.craigslist.org/view/d/atl
+ anta-huge-blue-moon-estate-sales/6VZzm3s2iDNbG5mjopz7vQ\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/934db42fdecb4c05/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/934db42fdecb4c05/
+END:VEVENT
+END:VCALENDAR

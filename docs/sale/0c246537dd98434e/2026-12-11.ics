@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0c246537dd98434e-2026-12-11@rheinze08.github.io
-DTSTAMP:20261205T043053Z
+DTSTAMP:20261205T192934Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
 SUMMARY:“Deck the Halls with Luxury” Nashville Estate Sale!
 LOCATION:Nashville\, TN 37205 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 3 PM (Friday\, December 11\, local to Nashvill
- e).\nRun by Marigold Estate Sales - TN.\nOriginal listing (EstateSales.or
- g): https://estatesales.org/estate-sales/tn/nashville/37205/deck-the-hall
- s-with-luxury-2476804\nSale page on The Dig: https://rheinze08.github.io/
- the-dig-web/sale/0c246537dd98434e/\nConfirm the address and hours on the 
- original listing before you travel.
+DESCRIPTION:A pink bag marked Balenciaga\, a red knotted handbag and a cre
+ am envelope clutch appear alongside black bags.\nHours: 9 AM – 3 PM (Fr
+ iday\, December 11\, local to Nashville).\nRun by Marigold Estate Sales -
+  TN.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-
+ sales/tn/nashville/37205/deck-the-halls-with-luxury-2476804\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/0c246537dd98434e/\
+ nConfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0c246537dd98434e/
 END:VEVENT
 END:VCALENDAR

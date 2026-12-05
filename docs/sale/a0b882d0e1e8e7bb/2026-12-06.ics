@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0b882d0e1e8e7bb-2026-12-06@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261206T150000Z
+DTEND:20261206T200000Z
+SUMMARY:50% OFF- Private Estate Sale- Western\, Tools\, Household
+LOCATION:15474 N 29th Ave\, Phoenix\, AZ 85053
+DESCRIPTION:Tools\, furniture\, electronics and toys & games.\nHours: 8 AM
+  – 1 PM (Sunday\, December 6\, local to Phoenix).\nOriginal listing (Es
+ tateSales.net): https://www.estatesales.net/AZ/Phoenix/85053/5180547\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a0b882d0e
+ 1e8e7bb/\nConfirm the address and hours on the original listing before yo
+ u travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a0b882d0e1e8e7bb/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca76c80f86849d42-2026-12-19@rheinze08.github.io
+DTSTAMP:20261205T192934Z
+DTSTART:20261219T160000Z
+DTEND:20261219T210000Z
+SUMMARY:Helping Hands in Carrollton
+LOCATION:Carrollton\, TX 75007 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 19\, local to Dalla
+ s–Fort Worth).\nRun by Helping Hands By Ms.kay.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Carrollton/75007/5182647\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ca76c80f
+ 86849d42/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ca76c80f86849d42/
+END:VEVENT
+END:VCALENDAR
