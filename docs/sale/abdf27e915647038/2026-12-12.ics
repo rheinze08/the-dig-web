@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:abdf27e915647038-2026-12-12@rheinze08.github.io
-DTSTAMP:20261205T192934Z
+DTSTAMP:20261206T193413Z
 DTSTART:20261212T160000Z
 DTEND:20261212T190000Z
-SUMMARY:ESTATE IN TIME® - NORTH SCOTTSDALE ESTATE SALE| EXTRAORDINARY ART
-  & RARE TREASURES
+SUMMARY:ESTATE IN TIME® -The Extraordinary\, the Unexpected & the Downrig
+ ht Fabulous! An Eclectic Estate Sale
 LOCATION:Scottsdale\, AZ 85255 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Jewelry\, clothing\, art and crystal.\nHours: 9 AM – 12 PM (
- Saturday\, December 12\, local to Phoenix).\nRun by An Estate In Time\, L
- LC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/S
- cottsdale/85255/5136303\nSale page on The Dig: https://rheinze08.github.i
- o/the-dig-web/sale/abdf27e915647038/\nConfirm the address and hours on th
- e original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 12 PM (Saturday\, December 12\, local to Phoenix).\nRun by 
+ An Estate In Time\, LLC.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/AZ/Scottsdale/85255/5136303\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/abdf27e915647038/\nConfirm the ad
+ dress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/abdf27e915647038/
 END:VEVENT
 END:VCALENDAR

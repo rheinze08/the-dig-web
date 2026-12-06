@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41c75f0bc3d1d1d2-2026-12-07@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261207T150000Z
+DTEND:20261207T160000Z
+SUMMARY:MON 75% off 9-10am SHOCK & AWE INTERIOR DESIGNERS DREAM! CHRISTMAS
+  EXPLOSION BLUE & WHITE P
+LOCATION:224 Casa Blanca Avenue\, Fort Worth\, TX 76107
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 10 AM (Monday\, December 7\, local to Dallas–Fort Worth).\nR
+ un by Cottage Classics Estate Sales.\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/TX/Fort-Worth/76107/5183334\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/41c75f0bc3d1d1d2/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/41c75f0bc3d1d1d2/
+END:VEVENT
+END:VCALENDAR

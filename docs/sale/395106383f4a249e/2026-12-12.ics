@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:395106383f4a249e-2026-12-12@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ESTATE SALE- RAIN OR SHINE!
+LOCATION:1275 Regency Center Drive SW near Danforth\, Atlanta\, GA
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: Op
+ ens 12 PM (Saturday\, December 12\, local to Atlanta).\nOriginal listing 
+ (Craigslist Atlanta): https://www.craigslist.org/view/d/atlanta-estate-sa
+ le-rain-or-shine/uoXremoHYgM3Dwd4rZkaQV\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/395106383f4a249e/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/395106383f4a249e/
+END:VEVENT
+END:VCALENDAR

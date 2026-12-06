@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a3af9a0feff8388e-2026-12-10@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261210T170000Z
+DTEND:20261210T220000Z
+SUMMARY:Centennial Mid Century\, Tools and Collectibles!
+LOCATION:Littleton\, CO 80122 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, collectibles\, toys & games and mid-century.
+ \nHours: 10 AM – 3 PM (Thursday\, December 10\, local to Denver).\nRun 
+ by Ck & Done.\nOriginal listing (EstateSales.org): https://estatesales.or
+ g/estate-sales/co/centennial/80122/centennial-mid-century-tools-and-24770
+ 28\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a3
+ af9a0feff8388e/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a3af9a0feff8388e/
+END:VEVENT
+END:VCALENDAR

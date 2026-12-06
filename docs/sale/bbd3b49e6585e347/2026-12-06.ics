@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bbd3b49e6585e347-2026-12-06@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:ESTATE SALE 305 Eagle Drive Bedford Texas 76021
+LOCATION:305 Eagle Dr near Brown Trail\, Bedford\, TX
+DESCRIPTION:Collectibles\, kitchen\, clothing\, toys & games and crystal.\
+ nHours: Opens 10 AM (Sunday\, December 6\, local to Dallas–Fort Worth).
+ \nOriginal listing (Craigslist Dallas / Fort Worth): https://www.craigsli
+ st.org/view/d/hurst-estate-sale-305-eagle-drive/5EYLryJpzvAp28SKJK7Ecf\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/bbd3b49
+ e6585e347/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/bbd3b49e6585e347/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5cb6acce76831bdf-2026-12-11@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:San Antonio Home for the Holidays Estate Sale- Christmas\, Clothes
+ \, Collectibles & More!
+LOCATION:San Antonio\, TX 78253 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
+ s: 9 AM – 3 PM (Friday\, December 11\, local to San Antonio).\nRun by O
+ dell Estate Sales & Liquidation.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/San-Antonio/78253/5183448\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/5cb6acce76831bdf/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5cb6acce76831bdf/
+END:VEVENT
+END:VCALENDAR

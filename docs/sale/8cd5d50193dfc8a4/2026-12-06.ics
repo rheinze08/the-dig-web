@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cd5d50193dfc8a4-2026-12-06@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261206T150000Z
+DTEND:20261206T190000Z
+SUMMARY:75% off today only 12/6 Large Private Estate Sale
+LOCATION:Phoenix\, AZ 85053 (Address releases Saturday 9:00 AM)
+DESCRIPTION:Tools and furniture.\nHours: 8 AM – 12 PM (Sunday\, December
+  6\, local to Phoenix).\nOriginal listing (EstateSales.org): https://esta
+ tesales.org/estate-sales/az/phoenix/85053/75-off-today-only-126-2476749\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8cd5d5
+ 0193dfc8a4/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8cd5d50193dfc8a4/
+END:VEVENT
+END:VCALENDAR

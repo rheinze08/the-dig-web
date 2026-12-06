@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0f68ac62e3bd71d2-2026-12-12@rheinze08.github.io
-DTSTAMP:20261205T192934Z
+DTSTAMP:20261206T193413Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:Some of This - Some of That
 LOCATION:Edgewater\, CO 80214 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Collectibles and antiques.\nHours: 9 AM – 2 PM (Saturday\, D
- ecember 12\, local to Denver).\nRun by A New Life Estate Sales.\nOriginal
-  listing (EstateSales.org): https://estatesales.org/estate-sales/co/edgew
- ater/80214/some-of-this-some-of-2476988\nSale page on The Dig: https://rh
- einze08.github.io/the-dig-web/sale/0f68ac62e3bd71d2/\nConfirm the address
-  and hours on the original listing before you travel.
+DESCRIPTION:Tools\, jewelry\, collectibles\, kitchen and books.\nHours: 9 
+ AM – 2 PM (Saturday\, December 12\, local to Denver).\nRun by A New Lif
+ e Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales.
+ org/estate-sales/co/edgewater/80214/some-of-this-some-of-2476988\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/0f68ac62e3bd7
+ 1d2/\nConfirm the address and hours on the original listing before you tr
+ avel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0f68ac62e3bd71d2/
 END:VEVENT
 END:VCALENDAR

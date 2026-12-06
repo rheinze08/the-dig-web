@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd09cde932b2a5c0-2026-12-06@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261206T140000Z
+DTEND:20261207T010000Z
+SUMMARY:Last Minute Estate Sale
+LOCATION:1220 Pine Hurst Dr\, Keller\, TX 76248
+DESCRIPTION:Furniture and mirrors.\nHours: 8 AM – 7 PM (Sunday\, Decembe
+ r 6\, local to Dallas–Fort Worth).\nOriginal listing (EstateSales.org):
+  https://estatesales.org/estate-sales/tx/keller/76248/last-minute-estate-
+ sale-2477066\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/dd09cde932b2a5c0/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/dd09cde932b2a5c0/
+END:VEVENT
+END:VCALENDAR

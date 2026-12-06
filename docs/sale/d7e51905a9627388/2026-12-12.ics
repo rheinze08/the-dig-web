@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7e51905a9627388-2026-12-12@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261212T170000Z
+DTEND:20261212T220000Z
+SUMMARY:Great Sale in The Backyard!!’
+LOCATION:Austin\, TX 78757 (Address releases Friday 9:00 AM)
+DESCRIPTION:Collectibles\, clothing and christmas decor.\nHours: 11 AM –
+  4 PM (Saturday\, December 12\, local to Austin).\nRun by Estate Services
+  of Austin.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Austin/78757/5183253\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/d7e51905a9627388/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d7e51905a9627388/
+END:VEVENT
+END:VCALENDAR

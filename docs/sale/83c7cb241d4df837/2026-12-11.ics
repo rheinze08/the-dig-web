@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:83c7cb241d4df837-2026-12-11@rheinze08.github.io
-DTSTAMP:20261205T192934Z
+DTSTAMP:20261206T193413Z
 DTSTART:20261211T160000Z
 DTEND:20261211T210000Z
 SUMMARY:*MUST SEE* PACKED Vintage Time Capsule\, Art & Chinoiserie in Buck
  head
 LOCATION:Atlanta\, GA 30327 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, collectibles\, clothing and art.
- \nHours: 11 AM – 4 PM (Friday\, December 11\, local to Atlanta).\nRun b
- y Certified Estate Sales.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/GA/Atlanta/30327/5169924\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/83c7cb241d4df837/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, kitchen and cloth
+ ing.\nHours: 11 AM – 4 PM (Friday\, December 11\, local to Atlanta).\nR
+ un by Certified Estate Sales.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/GA/Atlanta/30327/5169924\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/83c7cb241d4df837/\nConfirm the 
+ address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/83c7cb241d4df837/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b0973f37d037bc7-2026-12-11@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261211T160000Z
+DTEND:20261211T210000Z
+SUMMARY:Downsizing Sale in Westlake!
+LOCATION:Austin\, TX 78746 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: 10
+  AM – 3 PM (Friday\, December 11\, local to Austin).\nRun by Burgess Es
+ tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Austin/78746/5183472\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/7b0973f37d037bc7/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7b0973f37d037bc7/
+END:VEVENT
+END:VCALENDAR

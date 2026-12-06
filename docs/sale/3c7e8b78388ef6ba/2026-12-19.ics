@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c7e8b78388ef6ba-2026-12-19@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261219T150000Z
+DTEND:20261219T210000Z
+SUMMARY:Rockin' around the Rock - Round Rock\, TX blowout sale
+LOCATION:Round Rock\, TX 78664 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Saturday\, December 19\, local to Austin
+ ).\nRun by ATX & Beyond Estate Sales.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/TX/Round-Rock/78664/5183736\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/3c7e8b78388ef6ba/\nC
+ onfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3c7e8b78388ef6ba/
+END:VEVENT
+END:VCALENDAR

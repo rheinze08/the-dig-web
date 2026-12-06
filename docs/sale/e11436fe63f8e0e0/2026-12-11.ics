@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e11436fe63f8e0e0-2026-12-11@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261211T170000Z
+DTEND:20261212T000000Z
+SUMMARY:Slippery Slope Emporium’s Holiday Blowout
+LOCATION:Phoenix\, AZ 85021 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Jewelry\, clothing\, electronics and christmas decor.\nHours: 
+ 10 AM – 5 PM (Friday\, December 11\, local to Phoenix).\nRun by A-lot S
+ ales And Auctions.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/AZ/Phoenix/85021/5183865\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/e11436fe63f8e0e0/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e11436fe63f8e0e0/
+END:VEVENT
+END:VCALENDAR

@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:be56dcbc29c8b09d-2026-12-10@rheinze08.github.io
-DTSTAMP:20261205T192934Z
+DTSTAMP:20261206T193413Z
 DTSTART:20261210T150000Z
 DTEND:20261210T220000Z
-SUMMARY:Maple Street Estate Sales: East Cobb Estate Sale
+SUMMARY:Maple Street Estate Sales: East Cobb Estate Sale - Vintage Jaguar 
+ / Lincoln Town Car
 LOCATION:Marietta\, GA 30067 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 5 PM (Thursday\, December 10\, local to Atlan
- ta).\nRun by Maple Street Estate Sales.\nOriginal listing (EstateSales.ne
- t): https://www.estatesales.net/GA/Marietta/30067/5170404\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/be56dcbc29c8b09d/\nC
- onfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Tools\, furniture\, vehicles\, clothing and books.\nHours: 10 
+ AM – 5 PM (Thursday\, December 10\, local to Atlanta).\nRun by Maple St
+ reet Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/GA/Marietta/30067/5170404\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/be56dcbc29c8b09d/\nConfirm the address an
+ d hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/be56dcbc29c8b09d/
 END:VEVENT
 END:VCALENDAR

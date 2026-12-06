@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a6983d6a5d64f143-2026-12-04@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261204T140000Z
+DTEND:20261204T230000Z
+SUMMARY:50% OFF SUNDAY!!! !FANTASTIC WAREHOUSE SALE!!!
+LOCATION:300 DRIFTWOOD STREET\, Nashville\, TN 37210
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 8 AM – 5 PM (Friday\, December 4\, local to Nashville).\nRun by Es
+ tate Sales By Sheila.\nOriginal listing (EstateSales.org): https://estate
+ sales.org/estate-sales/tn/nashville/37210/30-off-saturdayfantastic-wareho
+ use-estate-2471423\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/a6983d6a5d64f143/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a6983d6a5d64f143/
+END:VEVENT
+END:VCALENDAR

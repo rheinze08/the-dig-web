@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26613e4915169891-2026-12-19@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261219T153000Z
+DTEND:20261219T223000Z
+SUMMARY:Best sale ever! ONE DAY ONLY!
+LOCATION:Southlake\, TX 76092 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9:30 AM – 4:30 PM (Saturday\, December 19\, local to Dallas–Fort
+  Worth).\nRun by Sarah Sells It.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/Southlake/76092/5167911\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/26613e4915169891/\nConfirm
+  the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/26613e4915169891/
+END:VEVENT
+END:VCALENDAR

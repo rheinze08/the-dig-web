@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9150b2803dc5cb40-2026-12-03@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261203T140000Z
+DTEND:20261203T210000Z
+SUMMARY:70 % OFF FULL HOUSE - PICKER’S DREAM ESTATE SALE! Vintage and Co
+ llectibles
+LOCATION:663 Clubland Circle SE\, Conyers\, GA 30094
+DESCRIPTION:Tools\, furniture\, collectibles\, clothing and art.\nHours: 9
+  AM – 4 PM (Thursday\, December 3\, local to Atlanta).\nRun by Rapid Es
+ tate Sales / Auction.\nOriginal listing (EstateSales.org): https://estate
+ sales.org/estate-sales/ga/conyers/30094/50-off-full-house-pickers-2473461
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/9150
+ b2803dc5cb40/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9150b2803dc5cb40/
+END:VEVENT
+END:VCALENDAR

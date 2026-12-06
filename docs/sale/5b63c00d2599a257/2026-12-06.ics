@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5b63c00d2599a257-2026-12-06@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261206T160000Z
+DTEND:20261206T200000Z
+SUMMARY:75% OFF Baccarat\, Brighton\, Asian Furniture\, Fine Crystal\, Vin
+ tage Collectibles & Christmas
+LOCATION:501 Fountainwood Dr\, Arlington\, TX 76012
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 10 AM – 2 PM (Sunday\, December 6\, local to Dallas–Fort Worth).
+ \nRun by Mansfield Estate Sales.\nOriginal listing (EstateSales.org): htt
+ ps://estatesales.org/estate-sales/tx/arlington/76012/50-off-baccarat-brig
+ hton-asian-2476138\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/5b63c00d2599a257/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5b63c00d2599a257/
+END:VEVENT
+END:VCALENDAR

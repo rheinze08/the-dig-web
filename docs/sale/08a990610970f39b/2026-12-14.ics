@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:08a990610970f39b-2026-12-14@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261214T160000Z
+DTEND:20261214T200000Z
+SUMMARY:Kates Greats Hurst sale
+LOCATION:Hurst\, TX 76053 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, books and art.\nHours: 10 AM 
+ – 2 PM (Monday\, December 14\, local to Dallas–Fort Worth).\nRun by K
+ ate's Greats.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/TX/Hurst/76053/5183454\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/08a990610970f39b/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/08a990610970f39b/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9c056c4371756f95-2026-12-11@rheinze08.github.io
-DTSTAMP:20261205T192934Z
+DTSTAMP:20261206T193413Z
 DTSTART:20261211T160000Z
 DTEND:20261211T230000Z
 SUMMARY:Southlake Estate Sale
 LOCATION:Southlake\, TX 76092 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 5 PM (Friday\, December 11\, local to Dallas
- –Fort Worth).\nRun by Estate Liquidators Dallas - Ruth McLeod.\nOrigina
- l listing (EstateSales.net): https://www.estatesales.net/TX/Southlake/760
- 92/5180856\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
- /sale/9c056c4371756f95/\nConfirm the address and hours on the original li
- sting before you travel.
+DESCRIPTION:Furniture\, jewelry\, art\, electronics and mid-century.\nHour
+ s: 10 AM – 5 PM (Friday\, December 11\, local to Dallas–Fort Worth).\
+ nRun by Estate Liquidators Dallas - Ruth McLeod.\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TX/Southlake/76092/5180856\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/9c056c4371
+ 756f95/\nConfirm the address and hours on the original listing before you
+  travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/9c056c4371756f95/
 END:VEVENT
 END:VCALENDAR

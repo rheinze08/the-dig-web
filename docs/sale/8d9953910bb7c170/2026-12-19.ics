@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8d9953910bb7c170-2026-12-19@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261219T140000Z
+DTEND:20261219T230000Z
+SUMMARY:PHASE 3 WONDERFUL EAST NASHVILLE ESTATE SALE!!!
+LOCATION:Nashville\, TN 37206 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture and clothing.\nHours: 8 AM – 5 PM (Saturday\, Dece
+ mber 19\, local to Nashville).\nRun by Estate Sales By Sheila.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/TN/Nashville/37206
+ /5178939\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/8d9953910bb7c170/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8d9953910bb7c170/
+END:VEVENT
+END:VCALENDAR

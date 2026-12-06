@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7bb6ed364b34113-2026-12-06@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:SUN 75% OFF 60's/70's Mid Century Modern + Folk Art Estate Sale
+LOCATION:10815 Atwell\, Houston\, TX
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and art.\nHours: 
+ Hours not listed (Sunday\, December 6\, local to Houston).\nOriginal list
+ ing (Craigslist Houston): https://www.craigslist.org/view/d/houston-sun-7
+ 5-off-60s-70s-mid-century/gdt6DxBXvWvtJNQUfXjnzA\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/a7bb6ed364b34113/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a7bb6ed364b34113/
+END:VEVENT
+END:VCALENDAR

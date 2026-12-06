@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:256ab300e6394573-2026-12-20@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261220T140000Z
+DTEND:20261220T230000Z
+SUMMARY:GREAT SOUTH NASHVILLE ESTATE SALE!!!
+LOCATION:Nashville\, TN 37211 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, clothing\, art and china.\nHours: 8 AM –
+  5 PM (Sunday\, December 20\, local to Nashville).\nRun by Estate Sales B
+ y Sheila.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TN/Nashville/37211/5178876\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/256ab300e6394573/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/256ab300e6394573/
+END:VEVENT
+END:VCALENDAR

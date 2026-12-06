@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:72a6386eb5573e09-2026-12-13@rheinze08.github.io
+DTSTAMP:20261206T193413Z
+DTSTART:20261213T180000Z
+DTEND:20261213T220000Z
+SUMMARY:James Major Estate Sales invites you to Your Christmas Castle!
+LOCATION:Kennedale\, TX 76060 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, clothing and crystal.\nHo
+ urs: 12 PM – 4 PM (Sunday\, December 13\, local to Dallas–Fort Worth)
+ .\nRun by James Major Estate Sales.\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/TX/Kennedale/76060/5183541\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/72a6386eb5573e09/\nConf
+ irm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/72a6386eb5573e09/
+END:VEVENT
+END:VCALENDAR
