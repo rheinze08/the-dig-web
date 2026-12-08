@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:89873d00c48a891b-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:An Amazing Family Estate Sale
+LOCATION:Carrollton\, TX 75007 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and art.\nHours: 9 AM 
+ – 4 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/TX/Carrollton/750
+ 07/5185029\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/89873d00c48a891b/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/89873d00c48a891b/
+END:VEVENT
+END:VCALENDAR

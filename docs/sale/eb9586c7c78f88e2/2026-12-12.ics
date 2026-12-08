@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eb9586c7c78f88e2-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T153000Z
 DTEND:20261212T223000Z
 SUMMARY:ESTATE SALE~HUNNICUT RD by DAVID C TURNER\, DALLAS ESTATE SALES
 LOCATION:Dallas\, TX 75228 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and books.\nHours: 9:
- 30 AM – 4:30 PM (Saturday\, December 12\, local to Dallas–Fort Worth)
- .\nRun by David C.Turner.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/TX/Dallas/75228/5182515\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/eb9586c7c78f88e2/\nConfirm the addre
- ss and hours on the original listing before you travel.
+DESCRIPTION:Two rag dolls sit on a teal armchair beside a glass-top table.
+  A domed floor lamp arches over a chaise lounge.\nHours: 9:30 AM – 4:30
+  PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by Davi
+ d C.Turner.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Dallas/75228/5182515\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/eb9586c7c78f88e2/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/eb9586c7c78f88e2/
 END:VEVENT
 END:VCALENDAR

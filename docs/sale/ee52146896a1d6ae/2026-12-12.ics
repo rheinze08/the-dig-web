@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ee52146896a1d6ae-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
-DTSTART:20261212T150000Z
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:Blue Moon Estate Sale in Cat Mountain
-LOCATION:Austin\, TX 78731 (Address releases Friday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 3 PM (Saturday\, December 12\, local to Austin
- ).\nRun by Blue Moon Estate Sales.\nOriginal listing (EstateSales.net): h
- ttps://www.estatesales.net/TX/Austin/78731/5171454\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/ee52146896a1d6ae/\nConfirm 
- the address and hours on the original listing before you travel.
+LOCATION:Austin\, TX 78731 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 12\, local to Austi
+ n).\nRun by Blue Moon Estate Sales.\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/TX/Austin/78731/5171454\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/ee52146896a1d6ae/\nConfirm
+  the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ee52146896a1d6ae/
 END:VEVENT
 END:VCALENDAR

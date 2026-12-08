@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3870f94f6fe3db9c-2026-12-20@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261220T160000Z
+DTEND:20261220T200000Z
+SUMMARY:The Collectors Estate Sale Round 2! Packed with new treasures!
+LOCATION:Richardson\, TX 75080 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Collectibles and clothing.\nHours: 10 AM – 2 PM (Sunday\, De
+ cember 20\, local to Dallas–Fort Worth).\nRun by Estate Sales Dfw.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/Richardso
+ n/75080/5185263\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/3870f94f6fe3db9c/\nConfirm the address and hours on the origin
+ al listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3870f94f6fe3db9c/
+END:VEVENT
+END:VCALENDAR

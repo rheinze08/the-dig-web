@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b8f0cfb9e087f25-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:Donna Davis LLC - Marietta Square Sale Furniture\, Antiques More
+LOCATION:Marietta\, GA 30064 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and kitchen.\nHo
+ urs: 10 AM – 4 PM (Saturday\, December 12\, local to Atlanta).\nRun by 
+ Donna Davis Estate Sales LLC\, Downsizing and Estate Appraisal Services.\
+ nOriginal listing (EstateSales.org): https://estatesales.org/estate-sales
+ /ga/marietta/30064/donna-davis-llc-marietta-square-2477094\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/1b8f0cfb9e087f25/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1b8f0cfb9e087f25/
+END:VEVENT
+END:VCALENDAR

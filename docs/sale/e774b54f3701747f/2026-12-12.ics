@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e774b54f3701747f-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
+SUMMARY:Help Me Ronda Finishes the Year in North Dallas with a BANG!
+LOCATION:Dallas\, TX 75230 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, December 12\, local to Dalla
+ s–Fort Worth).\nRun by Help Me Ronda.\nOriginal listing (EstateSales.ne
+ t): https://www.estatesales.net/TX/Dallas/75230/5184612\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/e774b54f3701747f/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e774b54f3701747f/
+END:VEVENT
+END:VCALENDAR

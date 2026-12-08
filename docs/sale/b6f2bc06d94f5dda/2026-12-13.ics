@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b6f2bc06d94f5dda-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:25% to 75% OFF Daily!
+LOCATION:711 Trabert Ave NW\, Atlanta\, GA 30318
+DESCRIPTION:Furniture\, books\, art and antiques.\nHours: 10 AM – 5 PM (
+ Sunday\, December 13\, local to Atlanta).\nRun by The Turnage Place Estat
+ e Sales Co..\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/GA/Atlanta/30318/5184048\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/b6f2bc06d94f5dda/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b6f2bc06d94f5dda/
+END:VEVENT
+END:VCALENDAR

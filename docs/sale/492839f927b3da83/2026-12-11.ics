@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:492839f927b3da83-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261211T160000Z
+DTEND:20261211T220000Z
+SUMMARY:Hitchcock Estate Sale
+LOCATION:Hitchcock\, TX 77563 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and toys & games.\nHo
+ urs: 10 AM – 4 PM (Friday\, December 11\, local to Houston).\nRun by Pa
+ trice's Estate Sales.\nOriginal listing (EstateSales.org): https://estate
+ sales.org/estate-sales/tx/hitchcock/77563/hitchcock-estate-sale-2477153\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/492839
+ f927b3da83/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/492839f927b3da83/
+END:VEVENT
+END:VCALENDAR

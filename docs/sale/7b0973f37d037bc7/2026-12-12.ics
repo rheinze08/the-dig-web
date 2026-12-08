@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7b0973f37d037bc7-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:Downsizing Sale in Westlake!
 LOCATION:Austin\, TX 78746 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: 10
-  AM – 3 PM (Saturday\, December 12\, local to Austin).\nRun by Burgess 
- Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/TX/Austin/78746/5183472\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/7b0973f37d037bc7/\nConfirm the address and hours
-  on the original listing before you travel.
+DESCRIPTION:A chest of drawers\, a pendulum clock and a china cabinet appe
+ ar alongside shelves of stemware and stacked pink plates.\nHours: 10 AM 
+ – 3 PM (Saturday\, December 12\, local to Austin).\nRun by Burgess Esta
+ te Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/Austin/78746/5183472\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/7b0973f37d037bc7/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7b0973f37d037bc7/
 END:VEVENT
 END:VCALENDAR

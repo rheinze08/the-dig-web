@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bf0122139cb3da39-2026-12-13@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261213T150000Z
 DTEND:20261213T190000Z
 SUMMARY:Designer Johns Creek Estate Sale
 LOCATION:Johns Creek\, GA 30022 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 2 PM (Sunday\, December 13\, local to Atlanta
- ).\nRun by Georgia Bean Estate Sales.\nOriginal listing (EstateSales.net)
- : https://www.estatesales.net/GA/Alpharetta/30022/5172342\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/bf0122139cb3da39/\nC
- onfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, art\, crystal\, lamps and silver.\nHours: 10 AM 
+ – 2 PM (Sunday\, December 13\, local to Atlanta).\nRun by Georgia Bean 
+ Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/GA/Alpharetta/30022/5172342\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/bf0122139cb3da39/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/bf0122139cb3da39/
 END:VEVENT
 END:VCALENDAR

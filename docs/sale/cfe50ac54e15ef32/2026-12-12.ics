@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cfe50ac54e15ef32-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T160000Z
 DTEND:20261212T230000Z
 SUMMARY:Arlington Mansion by Treme
 LOCATION:Arlington\, TX 76016 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and art.\nHours:
-  10 AM – 5 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\
- nRun by Treme Realty LLC.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/TX/Arlington/76016/5163663\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/cfe50ac54e15ef32/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and kitchen.\nHo
+ urs: 10 AM – 5 PM (Saturday\, December 12\, local to Dallas–Fort Wort
+ h).\nRun by Treme Realty LLC.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/Arlington/76016/5163663\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/cfe50ac54e15ef32/\nConfirm th
+ e address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cfe50ac54e15ef32/
 END:VEVENT
 END:VCALENDAR

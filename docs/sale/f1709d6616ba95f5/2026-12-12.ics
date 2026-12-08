@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1709d6616ba95f5-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🎄 Holiday Finds at the Aurora Blue Moon Estate Sale | Dec. 11
+ –12
+LOCATION:Aurora\, CO (Address releases Thursday 9:00 AM)
+DESCRIPTION:Art and crystal.\nHours: Opens 9 AM (Saturday\, December 12\, 
+ local to Denver).\nOriginal listing (Craigslist Denver): https://www.crai
+ gslist.org/view/d/aurora-holiday-finds-at-the-aurora-blue/wmH5o1tzga2546j
+ 5FftxyR\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/f1709d6616ba95f5/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f1709d6616ba95f5/
+END:VEVENT
+END:VCALENDAR

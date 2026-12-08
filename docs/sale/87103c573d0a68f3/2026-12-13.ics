@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87103c573d0a68f3-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T170000Z
+DTEND:20261213T220000Z
+SUMMARY:Vintage\, Vintage\, Fun! Three Estates featured in One!
+LOCATION:Houston\, TX 77081 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 11 AM – 4 PM (Sunday\, December 13\, local to Houston).\nRun by To
+ wn and Country Estate Sales.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/TX/Houston/77081/5183244\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/87103c573d0a68f3/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/87103c573d0a68f3/
+END:VEVENT
+END:VCALENDAR

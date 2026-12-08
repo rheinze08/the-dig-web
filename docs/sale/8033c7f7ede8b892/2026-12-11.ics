@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8033c7f7ede8b892-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261211T153000Z
+DTEND:20261211T210000Z
+SUMMARY:Emerald Forest
+LOCATION:San Antonio\, TX 78259 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, art\, rugs and lamps.\nHours: 9:30 AM 
+ – 3 PM (Friday\, December 11\, local to San Antonio).\nRun by Estate So
+ lutions.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /TX/San-Antonio/78259/5183985\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/8033c7f7ede8b892/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8033c7f7ede8b892/
+END:VEVENT
+END:VCALENDAR

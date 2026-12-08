@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a52569c0ef70289c-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261210T150000Z
+DTEND:20261210T200000Z
+SUMMARY:Great AZ Hosts In Scottsdale!!
+LOCATION:Scottsdale\, AZ 85259 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, clothing and books.\nHours:
+  8 AM – 1 PM (Thursday\, December 10\, local to Phoenix).\nRun by Great
+  AZ Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/AZ/Scottsdale/85259/5184480\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/a52569c0ef70289c/\nConfirm the address a
+ nd hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a52569c0ef70289c/
+END:VEVENT
+END:VCALENDAR

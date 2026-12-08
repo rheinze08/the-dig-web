@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2ee06fbf6b9d3be-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:“Deck the Halls with Luxury” Nashville Estate Sale!
+LOCATION:Nashville\, TN 37205 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Clothing.\nHours: 10 AM – 4 PM (Sunday\, December 13\, local
+  to Nashville).\nRun by Marigold Estate Sales - TN.\nOriginal listing (Es
+ tateSales.org): https://estatesales.org/estate-sales/tn/nashville/37212/d
+ eck-the-halls-with-luxury-2476804\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/e2ee06fbf6b9d3be/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e2ee06fbf6b9d3be/
+END:VEVENT
+END:VCALENDAR

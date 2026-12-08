@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e23fc06d3bb697e8-2026-12-08@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261208T180000Z
+DTEND:20261208T210000Z
+SUMMARY:75% Off Sunday! Women's Plus Size Clothing Sale - New Items at Bar
+ gain Prices!
+LOCATION:11122 Candlelight Lane\, Dallas\, TX 75229
+DESCRIPTION:Clothing.\nHours: 12 PM – 3 PM (Tuesday\, December 8\, local
+  to Dallas–Fort Worth).\nRun by Highland Park Market - Fine Estate Sale
+ s and Pre-Demolition Sales.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/TX/Dallas/75229/5183049\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/e23fc06d3bb697e8/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e23fc06d3bb697e8/
+END:VEVENT
+END:VCALENDAR

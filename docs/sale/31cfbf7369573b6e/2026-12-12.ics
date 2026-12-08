@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:31cfbf7369573b6e-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:3 Day Grasons Estate Sales & Business liquidation
 LOCATION:Chandler\, AZ 85249 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
- s: 9 AM – 2 PM (Saturday\, December 12\, local to Phoenix).\nRun by Gra
- sons Of Gilbert\, AZ.\nOriginal listing (EstateSales.org): https://estate
- sales.org/estate-sales/az/chandler/85249/3-day-chandler-grasons-estate-24
- 76421\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
- /31cfbf7369573b6e/\nConfirm the address and hours on the original listing
-  before you travel.
+DESCRIPTION:A red E-Z-GO golf cart has a white canopy\, a windshield\, red
+  bench seating and a rear basket.\nHours: 9 AM – 2 PM (Saturday\, Decem
+ ber 12\, local to Phoenix).\nRun by Grasons Of Gilbert\, AZ.\nOriginal li
+ sting (EstateSales.org): https://estatesales.org/estate-sales/az/chandler
+ /85249/3-day-chandler-grasons-estate-2476421\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/31cfbf7369573b6e/\nConfirm the ad
+ dress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/31cfbf7369573b6e/
 END:VEVENT
 END:VCALENDAR

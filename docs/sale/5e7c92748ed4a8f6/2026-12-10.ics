@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e7c92748ed4a8f6-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261210T150000Z
+DTEND:20261210T210000Z
+SUMMARY:Pflugerville Sale! Tons of Christmas Village\, Peanuts\, Tom Clark
+  Gnomes\, and more!
+LOCATION:Pflugerville\, TX 78660 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: 9 
+ AM – 3 PM (Thursday\, December 10\, local to Austin).\nRun by Aloe Vera
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Pflugerville/78660/5184015\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/5e7c92748ed4a8f6/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5e7c92748ed4a8f6/
+END:VEVENT
+END:VCALENDAR

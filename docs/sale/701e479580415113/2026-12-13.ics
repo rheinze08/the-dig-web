@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:701e479580415113-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:50+ Year Owners Abundant Vintage and Antique Estate Sale
+LOCATION:Plano\, TX 75075 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 10 AM – 4 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Plano/
+ 75075/5184261\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/701e479580415113/\nConfirm the address and hours on the original
+  listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/701e479580415113/
+END:VEVENT
+END:VCALENDAR

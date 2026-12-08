@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94b5f8674d05f1e0-2026-12-14@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261214T150000Z
+DTEND:20261214T220000Z
+SUMMARY:Bargains & treasures
+LOCATION:2790 w. Jett rd\, San Antonio\, TX 78264
+DESCRIPTION:Two dressers have tall mirrors. The beds have paneled and turn
+ ed-post frames\, and an oval tub is pictured outside.\nHours: 9 AM – 4 
+ PM (Monday\, December 14\, local to San Antonio).\nRun by Bargains & Trea
+ sure.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /San-Antonio/78264/5181711\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/94b5f8674d05f1e0/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/94b5f8674d05f1e0/
+END:VEVENT
+END:VCALENDAR

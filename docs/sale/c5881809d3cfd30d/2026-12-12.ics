@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c5881809d3cfd30d-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:Modern Meyerland Estate Sale | Contemporary Furniture\, Bold Art\,
   Sonos & Tools
 LOCATION:Houston\, TX 77096 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, art and electronics.\nHours: 9 AM – 2 PM
-  (Saturday\, December 12\, local to Houston).\nRun by Wildflower Lane Est
- ate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
- et/TX/Houston/77096/5183745\nSale page on The Dig: https://rheinze08.gith
- ub.io/the-dig-web/sale/c5881809d3cfd30d/\nConfirm the address and hours o
- n the original listing before you travel.
+DESCRIPTION:Candlesticks and a pedestal bowl sit on a dining table. The ki
+ tchen counter holds two coffee machines.\nHours: 9 AM – 2 PM (Saturday\
+ , December 12\, local to Houston).\nRun by Wildflower Lane Estate Sales.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Houst
+ on/77096/5183745\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/c5881809d3cfd30d/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c5881809d3cfd30d/
 END:VEVENT
 END:VCALENDAR

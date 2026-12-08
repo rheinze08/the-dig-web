@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5770e2c1002af972-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:HUGE Quilting Fabric & Pattern Estate Sale – Saturday\, Dec. 12
+LOCATION:5804 S. Terrace Rd. near Rural & Guadalupe\, Tempe\, AZ
+DESCRIPTION:Furniture.\nHours: Opens 8 AM (Saturday\, December 12\, local 
+ to Phoenix).\nOriginal listing (Craigslist Phoenix): https://www.craigsli
+ st.org/view/d/tempe-estate-sale-furniture-household/nxMQCJS7WUVfwtK1dsGDK
+ B\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/577
+ 0e2c1002af972/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5770e2c1002af972/
+END:VEVENT
+END:VCALENDAR

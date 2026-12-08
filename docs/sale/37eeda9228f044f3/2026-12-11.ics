@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37eeda9228f044f3-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261211T160000Z
+DTEND:20261211T230000Z
+SUMMARY:COLLECTORS' DREAM IN COLUMBINE | A Collector's Christmas Estate Sa
+ le | DECEMBER 11-12
+LOCATION:Littleton\, CO 80123 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Boxed Star Trek dolls and Snow White PEZ dispensers fill shelv
+ es. Other tables hold puzzles\, quilts and power tools.\nHours: 9 AM – 
+ 4 PM (Friday\, December 11\, local to Denver).\nRun by Next Chapter Estat
+ e Sales LLC.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/CO/Littleton/80123/5177646\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/37eeda9228f044f3/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/37eeda9228f044f3/
+END:VEVENT
+END:VCALENDAR

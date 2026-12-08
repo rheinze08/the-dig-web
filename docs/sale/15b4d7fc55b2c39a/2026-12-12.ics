@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15b4d7fc55b2c39a-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T140000Z
+DTEND:20261212T210000Z
+SUMMARY:Super jewelry sale in Jonesboro Georgia
+LOCATION:118 north McDonough\, Jonesboro\, GA 30236
+DESCRIPTION:Jewelry.\nHours: 9 AM – 4 PM (Saturday\, December 12\, local
+  to Atlanta).\nRun by 278 Fleamarket.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/GA/Jonesboro/30236/5185071\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/15b4d7fc55b2c39a/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/15b4d7fc55b2c39a/
+END:VEVENT
+END:VCALENDAR

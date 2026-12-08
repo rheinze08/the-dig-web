@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8908f974e2c43159-2026-12-11@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
-SUMMARY:Last wknd
+SUMMARY:FINAL WEEKEND –Estate Sale | Newly Unpacked Treasures & Sports M
+ emorabilia Auction!
 LOCATION:Houston\, TX 77074 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Friday\, December 11\, local to Houston
- ).\nRun by Soussan Estates.\nOriginal listing (EstateSales.net): https://
- www.estatesales.net/TX/Houston/77074/5183799\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/8908f974e2c43159/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:Collectibles\, clothing\, crystal and christmas decor.\nHours:
+  10 AM – 4 PM (Friday\, December 11\, local to Houston).\nRun by Soussa
+ n Estates.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/Houston/77074/5183799\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/8908f974e2c43159/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8908f974e2c43159/
 END:VEVENT
 END:VCALENDAR

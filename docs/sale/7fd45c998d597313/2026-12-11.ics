@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fd45c998d597313-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261211T161500Z
+DTEND:20261211T224500Z
+SUMMARY:Recliner\, Dresser and a few more
+LOCATION:Sandy Springs\, GA 30328 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Furniture\, electronics\, crystal\, antiques and mid-century.\
+ nHours: 11:15 AM – 5:45 PM (Friday\, December 11\, local to Atlanta).\n
+ Run by Dunwoody Estate Treasures.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/GA/Atlanta/30328/5176569\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/
+END:VEVENT
+END:VCALENDAR

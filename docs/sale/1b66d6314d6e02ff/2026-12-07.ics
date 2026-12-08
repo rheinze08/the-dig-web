@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b66d6314d6e02ff-2026-12-07@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261207T170000Z
+DTEND:20261207T123000Z
+SUMMARY:♡Faith and Jacob's estate sell ♡
+LOCATION:4301 Weber St\, Fort Worth\, TX 76106
+DESCRIPTION:Hours: 11 AM – 6:30 AM (Monday\, December 7\, local to Dalla
+ s–Fort Worth).\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tx/fort-worth/76106/faith-and-jacobs-estate-sell-247721
+ 2\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/1b6
+ 6d6314d6e02ff/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1b66d6314d6e02ff/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ca76c80f86849d42-2026-12-17@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261217T160000Z
 DTEND:20261217T210000Z
 SUMMARY:Helping Hands in Carrollton
 LOCATION:Carrollton\, TX 75007 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 3 PM (Thursday\, December 17\, local to Dalla
- s–Fort Worth).\nRun by Helping Hands By Ms.kay.\nOriginal listing (Esta
- teSales.net): https://www.estatesales.net/TX/Carrollton/75007/5182647\nSa
- le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ca76c80f
- 86849d42/\nConfirm the address and hours on the original listing before y
- ou travel.
+DESCRIPTION:Books.\nHours: 10 AM – 3 PM (Thursday\, December 17\, local 
+ to Dallas–Fort Worth).\nRun by Helping Hands By Ms.kay.\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/TX/Carrollton/75007/518
+ 2647\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ ca76c80f86849d42/\nConfirm the address and hours on the original listing 
+ before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ca76c80f86849d42/
 END:VEVENT
 END:VCALENDAR

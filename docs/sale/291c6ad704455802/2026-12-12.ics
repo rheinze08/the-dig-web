@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:291c6ad704455802-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:Llardo's \, Dickens Village\, Sewing and More Estate Sale
+LOCATION:La Vernia\, TX 78121 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 3 PM (Saturday\, December 12\, local to San Antonio).\nRun 
+ by Texas Treasure Estate Sales.\nOriginal listing (EstateSales.net): http
+ s://www.estatesales.net/TX/La-Vernia/78121/5185152\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/291c6ad704455802/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/291c6ad704455802/
+END:VEVENT
+END:VCALENDAR

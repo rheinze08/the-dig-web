@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cd3402be452bbd16-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261210T153000Z
+DTEND:20261210T203000Z
+SUMMARY:The Williams Estate by Emily Styles
+LOCATION:League City\, TX 77573 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and kitchen.\nHo
+ urs: 9:30 AM – 2:30 PM (Thursday\, December 10\, local to Houston).\nRu
+ n by Emily Styles.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/League-City/77573/5185347\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/cd3402be452bbd16/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/cd3402be452bbd16/
+END:VEVENT
+END:VCALENDAR

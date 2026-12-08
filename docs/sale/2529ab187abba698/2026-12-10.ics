@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2529ab187abba698-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261210T150000Z
+DTEND:20261210T200000Z
+SUMMARY:Timeless Elegance in Old Preston Hollow – Antiques\, Henredon & 
+ Beautiful Treasures
+LOCATION:Dallas\, TX 75225 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and art.\nHours: 9 
+ AM – 2 PM (Thursday\, December 10\, local to Dallas–Fort Worth).\nRun
+  by Bits And Pieces Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Dallas/75225/5184393\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/2529ab187abba698/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2529ab187abba698/
+END:VEVENT
+END:VCALENDAR

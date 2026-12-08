@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac1d598384d4f436-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T170000Z
+DTEND:20261213T210000Z
+SUMMARY:A GOLDEN TICKET ESTATE SALE: HIDDEN TREASURE\, JEEP\, COLLECTIBLES
+  & MORE!
+LOCATION:Austin\, TX 78759 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Collectibles\, vehicles\, books\, electronics and cameras.\nHo
+ urs: 11 AM – 3 PM (Sunday\, December 13\, local to Austin).\nRun by Gol
+ den Ticket Estate Sales.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/TX/Austin/78759/5184387\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/ac1d598384d4f436/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ac1d598384d4f436/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66ff7d3560127b19-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T160000Z
+DTEND:20261213T200000Z
+SUMMARY:GALVESTON ESTATE SALE
+LOCATION:Galveston\, TX 77554 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and books.\nHours: 10
+  AM – 2 PM (Sunday\, December 13\, local to Houston).\nRun by K & D Est
+ ate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/Galveston/77554/5184723\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/66ff7d3560127b19/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/66ff7d3560127b19/
+END:VEVENT
+END:VCALENDAR

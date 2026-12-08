@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b11beb00a27aaf79-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:Dashing Through The Hills - Last Sale of the Year!
+LOCATION:Austin\, TX 78738 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 12\, local to Austi
+ n).\nRun by Remember When Estate Sales.\nOriginal listing (EstateSales.ne
+ t): https://www.estatesales.net/TX/Austin/78738/5184792\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/b11beb00a27aaf79/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b11beb00a27aaf79/
+END:VEVENT
+END:VCALENDAR

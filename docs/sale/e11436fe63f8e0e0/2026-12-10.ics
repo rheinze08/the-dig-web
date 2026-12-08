@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e11436fe63f8e0e0-2026-12-10@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261210T170000Z
 DTEND:20261211T000000Z
 SUMMARY:Slippery Slope Emporium’s Holiday Blowout
 LOCATION:Phoenix\, AZ 85021 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Jewelry\, clothing\, electronics and christmas decor.\nHours: 
- 10 AM – 5 PM (Thursday\, December 10\, local to Phoenix).\nRun by A-lot
-  Sales And Auctions.\nOriginal listing (EstateSales.net): https://www.est
- atesales.net/AZ/Phoenix/85021/5183865\nSale page on The Dig: https://rhei
- nze08.github.io/the-dig-web/sale/e11436fe63f8e0e0/\nConfirm the address a
- nd hours on the original listing before you travel.
+DESCRIPTION:The cases hold beaded necklaces\, a black purse with a white s
+ wan\, perfume bottles and orange-and-black sneakers.\nHours: 10 AM – 5 
+ PM (Thursday\, December 10\, local to Phoenix).\nRun by A-lot Sales And A
+ uctions.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /AZ/Phoenix/85021/5183865\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/e11436fe63f8e0e0/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e11436fe63f8e0e0/
 END:VEVENT
 END:VCALENDAR

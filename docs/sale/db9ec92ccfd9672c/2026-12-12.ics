@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:db9ec92ccfd9672c-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
-SUMMARY:ANOTHER GREAT SALE IN SNELLVILLE BY KICKIN' & PICKIN'! STAY TUNED
+SUMMARY:PICTURES ON DEC 8TH FOR ANOTHER GREAT SALE IN SNELLVILLE BY KICKIN
+ ' & PICKIN'! STAY TUNED
 LOCATION:Snellville\, GA 30078 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 12\, local to Atlan
- ta).\nRun by A Kickin' & Pickin' Estate Sales.\nOriginal listing (EstateS
- ales.net): https://www.estatesales.net/GA/Snellville/30078/5105694\nSale 
- page on The Dig: https://rheinze08.github.io/the-dig-web/sale/db9ec92ccfd
- 9672c/\nConfirm the address and hours on the original listing before you 
- travel.
+DESCRIPTION:Tools\, furniture\, toys & games and patio furniture.\nHours: 
+ 10 AM – 3 PM (Saturday\, December 12\, local to Atlanta).\nRun by A Kic
+ kin' & Pickin' Estate Sales.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/GA/Snellville/30078/5105694\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/db9ec92ccfd9672c/\nConfirm th
+ e address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/db9ec92ccfd9672c/
 END:VEVENT
 END:VCALENDAR

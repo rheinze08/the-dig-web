@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:26613e4915169891-2026-12-19@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261219T153000Z
 DTEND:20261219T223000Z
-SUMMARY:Best sale ever! ONE DAY ONLY!
+SUMMARY:Best sale ever! Pre-sale Tuesday 12/8. 11-2pm
 LOCATION:Southlake\, TX 76092 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
- urs: 9:30 AM – 4:30 PM (Saturday\, December 19\, local to Dallas–Fort
-  Worth).\nRun by Sarah Sells It.\nOriginal listing (EstateSales.net): htt
- ps://www.estatesales.net/TX/Southlake/76092/5167911\nSale page on The Dig
- : https://rheinze08.github.io/the-dig-web/sale/26613e4915169891/\nConfirm
-  the address and hours on the original listing before you travel.
+DESCRIPTION:Model cars and Super Bowl footballs appear alongside a helmet\
+ , upholstered stools and a round glass-top table.\nHours: 9:30 AM – 4:3
+ 0 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun by Sar
+ ah Sells It.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/TX/Southlake/76092/5167911\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/26613e4915169891/\nConfirm the address and hou
+ rs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/26613e4915169891/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57a387c126baf0dc-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
+SUMMARY:Christmas time in Historic Fairmount District - Ft Worth
+LOCATION:2112 Lipscomb St\, Fort Worth\, TX 76110
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and art.\nHours: 10
+  AM – 5 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRu
+ n by Millchell Inc..\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/Fort-Worth/76110/5184813\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/57a387c126baf0dc/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/57a387c126baf0dc/
+END:VEVENT
+END:VCALENDAR

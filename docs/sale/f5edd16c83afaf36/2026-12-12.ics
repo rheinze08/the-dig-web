@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f5edd16c83afaf36-2026-12-12@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Estate Sale at A-Rocket Moving & Storage
 LOCATION:Houston\, TX 77021 (Address releases Friday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, December 12\, local to Housto
- n).\nRun by Ambassador Estate Sales By D&W.\nOriginal listing (EstateSale
- s.net): https://www.estatesales.net/TX/Houston/77021/5183595\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/f5edd16c83afaf36/
- \nConfirm the address and hours on the original listing before you travel
- .
+DESCRIPTION:Two Kenmore sewing machines\, four Coca-Cola bottles\, a slat-
+ back chair\, a side table and pink ornaments are shown.\nHours: 9 AM – 
+ 4 PM (Saturday\, December 12\, local to Houston).\nRun by Ambassador Esta
+ te Sales By D&W.\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/TX/Houston/77021/5183595\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/f5edd16c83afaf36/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f5edd16c83afaf36/
 END:VEVENT
 END:VCALENDAR

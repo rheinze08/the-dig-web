@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:120d9b451d2342f8-2026-12-18@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261218T160000Z
 DTEND:20261218T200000Z
 SUMMARY:Scottsdale (StoneGate) Estate Sale
 LOCATION:Scottsdale\, AZ 85259 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 1 PM (Friday\, December 18\, local to Phoenix)
- .\nRun by Fresh Start Estate Sales.\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/AZ/Scottsdale/85259/5161464\nSale page on The
-  Dig: https://rheinze08.github.io/the-dig-web/sale/120d9b451d2342f8/\nCon
- firm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and electronics.\nHours: 
+ 9 AM – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Fresh St
+ art Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/AZ/Scottsdale/85259/5161464\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/120d9b451d2342f8/\nConfirm the address a
+ nd hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/120d9b451d2342f8/
 END:VEVENT
 END:VCALENDAR

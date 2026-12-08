@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bf63cf0830ee5bb-2026-12-09@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Large Online Estate Sale with TONS of Unique Antiques & Vintage It
+ ems
+LOCATION:38th Ave near Wadsworth\, Wheat Ridge\, CO
+DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and art.\nHours:
+  Opens 10 AM (Wednesday\, December 9\, local to Denver).\nOriginal listin
+ g (Craigslist Denver): https://www.craigslist.org/view/d/wheat-ridge-larg
+ e-online-estate-sale/gTiwYX4GAa8Zhq3qKxzGFN\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/5bf63cf0830ee5bb/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5bf63cf0830ee5bb/
+END:VEVENT
+END:VCALENDAR

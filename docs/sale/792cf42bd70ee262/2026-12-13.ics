@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:792cf42bd70ee262-2026-12-13@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261213T150000Z
 DTEND:20261213T190000Z
 SUMMARY:Paradise Valley Gem! Featuring Excellent Quality Furniture\, Decor
  \, Antiques\, Garage\, Patio & More!
 LOCATION:Paradise Valley\, AZ 85253 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, collectibles\, books and antique
- s.\nHours: 8 AM – 12 PM (Sunday\, December 13\, local to Phoenix).\nRun
-  by Full House Estate Sales.\nOriginal listing (EstateSales.net): https:/
- /www.estatesales.net/AZ/Paradise-Valley/85253/5157996\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/792cf42bd70ee262/\nConfi
- rm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, books and toys & 
+ games.\nHours: 8 AM – 12 PM (Sunday\, December 13\, local to Phoenix).\
+ nRun by Full House Estate Sales.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/AZ/Paradise-Valley/85253/5157996\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/792cf42bd70ee262/\nC
+ onfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/792cf42bd70ee262/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa0ffe29a392cddd-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261213T160000Z
+DTEND:20261213T200000Z
+SUMMARY:Estate Sale In Dallas
+LOCATION:Dallas\, TX 75216 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 2 PM (Sunday\, December 13\, local to Dallas
+ –Fort Worth).\nRun by The Blue Door Estate Sales Of Texas.\nOriginal li
+ sting (EstateSales.org): https://estatesales.org/estate-sales/tx/dallas/7
+ 5216/estate-sale-in-dallas-2477127\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/fa0ffe29a392cddd/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/fa0ffe29a392cddd/
+END:VEVENT
+END:VCALENDAR

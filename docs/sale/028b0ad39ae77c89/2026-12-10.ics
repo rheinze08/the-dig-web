@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:028b0ad39ae77c89-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T004620Z
+DTSTART:20261210T150000Z
+DTEND:20261210T210000Z
+SUMMARY:Mike’s Estate Sale Again!
+LOCATION:Pasadena\, TX 77505 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and toys & games.\n
+ Hours: 9 AM – 3 PM (Thursday\, December 10\, local to Houston).\nRun by
+  Mike's Antiques and Estates.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/Pasadena/77505/5184549\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/028b0ad39ae77c89/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/028b0ad39ae77c89/
+END:VEVENT
+END:VCALENDAR

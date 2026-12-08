@@ -5,18 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5483dd77efcb022d-2026-12-10@rheinze08.github.io
-DTSTAMP:20261206T193413Z
+DTSTAMP:20261208T004620Z
 DTSTART:20261210T160000Z
 DTEND:20261210T210000Z
 SUMMARY:ESTATE IN TIME® -The Extraordinary\, the Unexpected & the Downrig
  ht Fabulous! An Eclectic Estate Sale
 LOCATION:Scottsdale\, AZ 85255 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 2 PM (Thursday\, December 10\, local to Phoeni
- x).\nRun by Estate In Time.\nOriginal listing (EstateSales.org): https://
- estatesales.org/estate-sales/az/scottsdale/85255/estate-in-time-the-extra
- ordinary-2476770\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/5483dd77efcb022d/\nConfirm the address and hours on the origi
- nal listing before you travel.
+DESCRIPTION:A bison sculpture stands on a base\, and a glass-front cabinet
+  holds animal figurines beside a carved chest.\nHours: 9 AM – 2 PM (Thu
+ rsday\, December 10\, local to Phoenix).\nRun by An Estate In Time\, LLC.
+ \nOriginal listing (EstateSales.org): https://estatesales.org/estate-sale
+ s/az/scottsdale/85255/estate-in-time-the-extraordinary-2476770\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/5483dd77efcb022
+ d/\nConfirm the address and hours on the original listing before you trav
+ el.
 URL:https://rheinze08.github.io/the-dig-web/sale/5483dd77efcb022d/
 END:VEVENT
 END:VCALENDAR
