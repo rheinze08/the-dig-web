@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9b14876890f6308-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:ELS Estate Sales ... 2nd DBL Header in Another Full House Dallas!
+LOCATION:Dallas\, TX 75248 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 12\, local to Dalla
+ s–Fort Worth).\nRun by ELS Estate Sales.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/TX/Dallas/75248/5185578\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/e9b14876890f6308/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e9b14876890f6308/
+END:VEVENT
+END:VCALENDAR

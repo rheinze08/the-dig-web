@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42552e4f174bbdfc-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:A Woodworker’s Paradise & a Book Lover’s Dream | Round Rock Es
+ tate Sale
+LOCATION:4182 Kingsley Ave\, Round Rock\, TX
+DESCRIPTION:Tools\, furniture and books.\nHours: Opens 1 PM (Thursday\, De
+ cember 10\, local to Austin).\nOriginal listing (Craigslist Austin): http
+ s://www.craigslist.org/view/d/round-rock-woodworkers-paradise-book/ay1qbP
+ KKd43izRNHr3Y9ew\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/42552e4f174bbdfc/\nConfirm the address and hours on the origi
+ nal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/42552e4f174bbdfc/
+END:VEVENT
+END:VCALENDAR

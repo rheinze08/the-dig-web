@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee5dc3f21e101d24-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:South Ft Worth by Lisa’s Liquidations
+LOCATION:Fort Worth\, TX 76134 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 10 AM – 1 PM (Saturday\, December 12\, local to Dallas–Fort Worth)
+ .\nRun by Lisa’s Liquidations.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/Fort-Worth/76134/5186058\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/ee5dc3f21e101d24/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ee5dc3f21e101d24/
+END:VEVENT
+END:VCALENDAR

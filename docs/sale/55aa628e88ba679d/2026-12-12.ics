@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55aa628e88ba679d-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ESTATE SALE IN MARIETTA! 12/11-12/12
+LOCATION:Marietta\, GA (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: Hours not listed (Saturday\, December 12\, local to Atl
+ anta).\nOriginal listing (Craigslist Atlanta): https://www.craigslist.org
+ /view/d/marietta-estate-sale-in-marietta/jhcrUJC9os59KPHRbakzmM\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/55aa628e88ba67
+ 9d/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/55aa628e88ba679d/
+END:VEVENT
+END:VCALENDAR

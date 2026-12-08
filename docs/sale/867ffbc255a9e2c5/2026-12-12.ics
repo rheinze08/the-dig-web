@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:867ffbc255a9e2c5-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T140000Z
+DTEND:20261212T200000Z
+SUMMARY:Lawrenceville Estate Sale in Heritage Commons | Our Last Sale of 2
+ 026!
+LOCATION:Lawrenceville\, GA 30044 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, kitchen\, clothing and lamps.\nHours: 9
+  AM – 3 PM (Saturday\, December 12\, local to Atlanta).\nRun by Top She
+ lf & Co Realty & Estate Sales.\nOriginal listing (EstateSales.net): https
+ ://www.estatesales.net/GA/Lawrenceville/30044/5185776\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/867ffbc255a9e2c5/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/867ffbc255a9e2c5/
+END:VEVENT
+END:VCALENDAR

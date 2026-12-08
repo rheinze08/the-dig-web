@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad4cb2783172cd98-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Dallas sale has Silver\, Lenox\, Spode\, Appliances\, etc
+LOCATION:Dallas\, TX 75244 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 4 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nR
+ un by Mansfield Estate Sales.\nOriginal listing (EstateSales.org): https:
+ //estatesales.org/estate-sales/tx/dallas-/75244/dallas-sale-has-silver-le
+ nox-2477482\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/ad4cb2783172cd98/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ad4cb2783172cd98/
+END:VEVENT
+END:VCALENDAR

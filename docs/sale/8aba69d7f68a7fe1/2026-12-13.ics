@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8aba69d7f68a7fe1-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:MOVING ON ESTATE SALES ~ EMBRY HILLS ~ ATLANTA ~ 3 DAY BLOW OUT SA
+ LE!!!!
+LOCATION:Atlanta\, GA 30341 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 10 AM – 4 PM (Sunday\, December 13\, local to Atlanta).\nRun by Mary
+  Monroe Ltd (moving On Estate Sale).\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/GA/Atlanta/30341/5186760\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/8aba69d7f68a7fe1/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8aba69d7f68a7fe1/
+END:VEVENT
+END:VCALENDAR

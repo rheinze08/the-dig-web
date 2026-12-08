@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a127b05fe073e6ae-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T004620Z
+DTSTAMP:20261208T223722Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Vintage West University Estate Treasures for All just in time for 
  Christmas!
-LOCATION:Houston\, TX 77005 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, antiques and christmas decor.\nHours: 9 
- AM – 4 PM (Saturday\, December 12\, local to Houston).\nRun by Margie B
- eegle Sales.\nOriginal listing (EstateSales.net): https://www.estatesales
- .net/TX/Houston/77005/5176308\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/a127b05fe073e6ae/\nConfirm the address and hours
-  on the original listing before you travel.
+LOCATION:Houston\, TX 77005 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, kitchen\, clothing and books.\nH
+ ours: 9 AM – 4 PM (Saturday\, December 12\, local to Houston).\nRun by 
+ Margie Beegle Sales.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/Houston/77005/5176308\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/a127b05fe073e6ae/\nConfirm the address a
+ nd hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a127b05fe073e6ae/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:903a99c7cf3e5de2-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261211T160000Z
+DTEND:20261211T230000Z
+SUMMARY:Estate
+LOCATION:Glendale\, AZ 85302 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, art and electronics.\nHours: 9 A
+ M – 4 PM (Friday\, December 11\, local to Phoenix).\nOriginal listing (
+ EstateSales.net): https://www.estatesales.net/AZ/Glendale/85302/5186487\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/903a99
+ c7cf3e5de2/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/903a99c7cf3e5de2/
+END:VEVENT
+END:VCALENDAR

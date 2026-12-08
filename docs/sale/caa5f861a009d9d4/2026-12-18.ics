@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caa5f861a009d9d4-2026-12-18@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261218T153000Z
+DTEND:20261218T193000Z
+SUMMARY:Designer Furniture + Brand New Kitchenaid Mixer + Sleep Number Bed
+ s + Patio Decor & more.....
+LOCATION:Sun Lakes\, AZ 85248 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture and kitchen.\nHours: 8:30 AM – 12:30 PM (Friday\, 
+ December 18\, local to Phoenix).\nRun by The Selling Sisters Estate Exper
+ ts.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/C
+ handler/85248/5186421\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/caa5f861a009d9d4/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/caa5f861a009d9d4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0e9ddbc9e189764-2026-12-10@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261210T140000Z
+DTEND:20261210T230000Z
+SUMMARY:Hunter's Creek Lane Estate Sale
+LOCATION:6719 Hunter's Creek Lane\, Baytown\, TX 77521
+DESCRIPTION:Furniture\, antiques and lamps.\nHours: 8 AM – 5 PM (Thursda
+ y\, December 10\, local to Houston).\nRun by K. Hester Estate Sales.\nOri
+ ginal listing (EstateSales.org): https://estatesales.org/estate-sales/tx/
+ baytown/77521/very-large-4-day-estate-2476569\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/f0e9ddbc9e189764/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f0e9ddbc9e189764/
+END:VEVENT
+END:VCALENDAR

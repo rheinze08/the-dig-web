@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53972b44b33c536a-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261211T210000Z
+DTEND:20261212T000000Z
+SUMMARY:An Estate Sale With a Little Different Approach!
+LOCATION:Phoenix\, AZ 85004 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, electronics\, crystal and lamps.\nHours:
+  2 PM – 5 PM (Friday\, December 11\, local to Phoenix).\nRun by Milton 
+ Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/AZ/Phoenix/85004/5185941\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/53972b44b33c536a/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/53972b44b33c536a/
+END:VEVENT
+END:VCALENDAR

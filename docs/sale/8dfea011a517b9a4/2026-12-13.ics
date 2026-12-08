@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8dfea011a517b9a4-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:Mount Paran Estate Sale
+LOCATION:Atlanta\, GA 30327 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Sunday\, December 13\, local to Atlanta
+ ).\nRun by Bennett And Sudderth LLC.\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/GA/Atlanta/30327/5186256\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/8dfea011a517b9a4/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8dfea011a517b9a4/
+END:VEVENT
+END:VCALENDAR

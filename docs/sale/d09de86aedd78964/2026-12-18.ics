@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d09de86aedd78964-2026-12-18@rheinze08.github.io
-DTSTAMP:20261208T004620Z
+DTSTAMP:20261208T223722Z
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
 SUMMARY:Estate Sale by Family Tree Estates
 LOCATION:La Porte\, TX 77571 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Friday\, December 18\, local to Houston
- ).\nRun by Family Tree Estate Sales.\nOriginal listing (EstateSales.net):
-  https://www.estatesales.net/TX/La-Porte/77571/5181267\nSale page on The 
- Dig: https://rheinze08.github.io/the-dig-web/sale/d09de86aedd78964/\nConf
- irm the address and hours on the original listing before you travel.
+DESCRIPTION:Jewelry\, collectibles and coins.\nHours: 10 AM – 4 PM (Frid
+ ay\, December 18\, local to Houston).\nRun by Family Tree Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/La-Por
+ te/77571/5181267\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/d09de86aedd78964/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d09de86aedd78964/
 END:VEVENT
 END:VCALENDAR

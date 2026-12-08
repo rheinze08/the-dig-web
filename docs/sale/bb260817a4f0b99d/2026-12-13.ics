@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb260817a4f0b99d-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261213T160000Z
+DTEND:20261213T210000Z
+SUMMARY:Diva & Dude—Fondren SW Estate Sale–50% off most items!
+LOCATION:Houston\, TX 77096 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, kitchen\, clothing and books.\nH
+ ours: 10 AM – 3 PM (Sunday\, December 13\, local to Houston).\nRun by D
+ iva & Dude.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Houston/77096/5186493\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/bb260817a4f0b99d/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/bb260817a4f0b99d/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:13c762e2ccc45e3d-2026-12-09@rheinze08.github.io
-DTSTAMP:20261208T004620Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+DTSTAMP:20261208T223722Z
+DTSTART:20261209T150000Z
+DTEND:20261209T210000Z
 SUMMARY:Furniture\, Antiques\, Swatch Collections and More!
-LOCATION:Peachtree Corners\, GA 30092 (Address releases Monday 9:00 AM)
+LOCATION:Peachtree Corners\, GA 30092 (Address releases Tuesday 9:00 AM)
 DESCRIPTION:A dark sectional and armchair have pale piping and patterned p
- illows. A black TV stand has sliding doors.\nHours: Opens 10 AM (Wednesda
- y\, December 9\, local to Atlanta).\nRun by Dunwoody Estate Treasures.\nO
- riginal listing (EstateSales.net): https://www.estatesales.net/GA/Peachtr
- ee-Corners/30092/5150499\nSale page on The Dig: https://rheinze08.github.
- io/the-dig-web/sale/13c762e2ccc45e3d/\nConfirm the address and hours on t
- he original listing before you travel.
+ illows. A black TV stand has sliding doors.\nHours: 10 AM – 4 PM (Wedne
+ sday\, December 9\, local to Atlanta).\nRun by Dunwoody Estate Treasures.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Peac
+ htree-Corners/30092/5150499\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/13c762e2ccc45e3d/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/13c762e2ccc45e3d/
 END:VEVENT
 END:VCALENDAR

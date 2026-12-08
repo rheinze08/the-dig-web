@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5983891713e49b10-2026-12-18@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261218T160000Z
+DTEND:20261218T220000Z
+SUMMARY:ELS Estate Sales ... Final Sale of the Year. Going Out Big
+LOCATION:Dallas\, TX 75238 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Pianos.\nHours: 10 AM – 4 PM (Friday\, December 18\, local t
+ o Dallas–Fort Worth).\nRun by ELS Estate Sales.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Dallas/75238/5185650\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/5983891713e4
+ 9b10/\nConfirm the address and hours on the original listing before you t
+ ravel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5983891713e49b10/
+END:VEVENT
+END:VCALENDAR

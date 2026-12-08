@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f866420d1b570616-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T004620Z
-DTSTART:20261212T160000Z
-DTEND:20261212T200000Z
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
 SUMMARY:OPEN DOOR ESTATE SALES IS IN CHANDLER 12/11-12/12
-LOCATION:Chandler\, AZ 85225 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 1 PM (Saturday\, December 12\, local to Phoeni
+LOCATION:Chandler\, AZ 85225 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 8 AM – 2 PM (Saturday\, December 12\, local to Phoeni
  x).\nRun by Open Door Estate Sales.\nOriginal listing (EstateSales.net): 
  https://www.estatesales.net/AZ/Chandler/85225/5179932\nSale page on The D
  ig: https://rheinze08.github.io/the-dig-web/sale/f866420d1b570616/\nConfi

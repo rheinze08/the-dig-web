@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:729289c8108ba78f-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T004620Z
+DTSTAMP:20261208T223722Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
 SUMMARY:Santa Arrived Early with Comfy Cozy in Marietta!!!
 LOCATION:Marietta\, GA 30068 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, books and art.\nHours: 10 A
- M – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by Comfy Cozy 
- Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/GA/Marietta/30068/5184552\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/729289c8108ba78f/\nConfirm the address and hou
- rs on the original listing before you travel.
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 10 AM – 4 PM (Friday\, December 11\, local to Atlanta).\nRun by Comf
+ y Cozy Estate Sales.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/GA/Marietta/30068/5184552\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/729289c8108ba78f/\nConfirm the address 
+ and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/729289c8108ba78f/
 END:VEVENT
 END:VCALENDAR

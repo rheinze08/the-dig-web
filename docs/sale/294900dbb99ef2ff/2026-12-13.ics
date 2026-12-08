@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:294900dbb99ef2ff-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:Curated Finds
+LOCATION:Arlington\, TX 76012 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools.\nHours: 9 AM – 3 PM (Sunday\, December 13\, local to 
+ Dallas–Fort Worth).\nRun by Millo Estate Sales.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Arlington/76012/5185824\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/294900dbb
+ 99ef2ff/\nConfirm the address and hours on the original listing before yo
+ u travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/294900dbb99ef2ff/
+END:VEVENT
+END:VCALENDAR

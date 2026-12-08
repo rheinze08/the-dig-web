@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:251949b0f6baf302-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:ELS Estate Sales ... Dbl Header Weekend Starting in Great Richards
+ on Home!
+LOCATION:Richardson\, TX 75081 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 12\, local to Dalla
+ s–Fort Worth).\nRun by ELS Estate Sales.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/TX/Richardson/75081/5183190\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/251949b0f6baf30
+ 2/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/251949b0f6baf302/
+END:VEVENT
+END:VCALENDAR

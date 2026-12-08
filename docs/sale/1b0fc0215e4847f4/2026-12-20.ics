@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b0fc0215e4847f4-2026-12-20@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Southeast Denver Estate Sale | Dec. 12–13 | 9 AM–2 PM both day
+ s
+LOCATION:Denver\, CO (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry and art.\nHours: Opens 9 AM (Sunda
+ y\, December 20\, local to Denver).\nOriginal listing (Craigslist Denver)
+ : https://www.craigslist.org/view/d/denver-southeast-denver-estate-sale-d
+ ec/oAHtt2ujqR3w8kUxzmt1ir\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/1b0fc0215e4847f4/\nConfirm the address and hours on 
+ the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1b0fc0215e4847f4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:19df1414d111e83b-2026-12-13@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261213T160000Z
+DTEND:20261213T230000Z
+SUMMARY:Santa’s Secret Stash
+LOCATION:San Antonio\, TX 78260 (Address releases Friday 9:00 AM)
+DESCRIPTION:Jewelry\, silver and christmas decor.\nHours: 10 AM – 5 PM (
+ Sunday\, December 13\, local to San Antonio).\nRun by Carousel of Life Es
+ tate Sales and Service.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TX/San-Antonio/78260/5185311\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/19df1414d111e83b/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/19df1414d111e83b/
+END:VEVENT
+END:VCALENDAR

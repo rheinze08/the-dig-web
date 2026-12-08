@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2c8a574f13a08f83-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T150000Z
+DTEND:20261212T230000Z
+SUMMARY:Packed Estate Sale!
+LOCATION:Southlake\, TX 76092 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, collectibles\, vehicles and kitchen.\nHours:
+  9 AM – 5 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\n
+ Run by Triguytreasures.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TX/Southlake/76092/5186523\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/2c8a574f13a08f83/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2c8a574f13a08f83/
+END:VEVENT
+END:VCALENDAR

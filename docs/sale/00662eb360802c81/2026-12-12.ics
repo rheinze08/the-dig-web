@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00662eb360802c81-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T150000Z
+DTEND:20261212T200000Z
+SUMMARY:A Lifetime of Love\, Travel & Treasured Memories – San Antonio E
+ state Sale
+LOCATION:San Antonio\, TX 78213 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles and kitchen.\nHours: 9 AM – 2 PM (S
+ aturday\, December 12\, local to San Antonio).\nRun by Caring Transitions
+  Of San Antonio Central.\nOriginal listing (EstateSales.org): https://est
+ atesales.org/estate-sales/tx/san-antonio/78213/a-lifetime-of-love-travel-
+ 2477477\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/00662eb360802c81/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/00662eb360802c81/
+END:VEVENT
+END:VCALENDAR

@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:891eafbf4012c7dd-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T004620Z
+DTSTAMP:20261208T223722Z
 DTSTART:20261212T170000Z
 DTEND:20261212T210000Z
 SUMMARY:AMERICAN ESTATE SALES @ WYNDHAM PARK
 LOCATION:Arvada\, CO 80004 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 2 PM (Saturday\, December 12\, local to Denve
- r).\nRun by American Estate Sales.\nOriginal listing (EstateSales.net): h
- ttps://www.estatesales.net/CO/Arvada/80004/5175744\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/891eafbf4012c7dd/\nConfirm 
- the address and hours on the original listing before you travel.
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 10 A
+ M – 2 PM (Saturday\, December 12\, local to Denver).\nRun by American E
+ state Sales.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/CO/Arvada/80004/5175744\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/891eafbf4012c7dd/\nConfirm the address and hours 
+ on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/891eafbf4012c7dd/
 END:VEVENT
 END:VCALENDAR

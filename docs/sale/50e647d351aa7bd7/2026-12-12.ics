@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50e647d351aa7bd7-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T150000Z
+DTEND:20261212T203000Z
+SUMMARY:Sale by Cyndi
+LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and crystal.\nHours: 
+ 8 AM – 1:30 PM (Saturday\, December 12\, local to Phoenix).\nOriginal l
+ isting (EstateSales.org): https://estatesales.org/estate-sales/az/sun-cit
+ y-west/85375/sale-by-cyndi-2477436\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/50e647d351aa7bd7/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/50e647d351aa7bd7/
+END:VEVENT
+END:VCALENDAR

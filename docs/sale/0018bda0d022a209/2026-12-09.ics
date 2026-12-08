@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0018bda0d022a209-2026-12-09@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261209T110000Z
+DTEND:20261209T163000Z
+SUMMARY:FLASH WHOLE HOME SALE Restoration Hardware\,Kitchen/Bathroom\,Orig
+ inal Artwork\,Mens Designer clothes
+LOCATION:14610 Ryder Gray Dr\, Austin\, TX 78738
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and art.\nHours:
+  5 AM – 10:30 AM (Wednesday\, December 9\, local to Austin).\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/TX/Austin/78738/51
+ 86448\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /0018bda0d022a209/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0018bda0d022a209/
+END:VEVENT
+END:VCALENDAR

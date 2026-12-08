@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24fe3fcba44f1d90-2026-12-11@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261211T160000Z
+DTEND:20261211T210000Z
+SUMMARY:Original Art Sale in Surprise: Estate Sales by J and J
+LOCATION:Surprise\, AZ 85374 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, clothing\, art and mid-century.\nHo
+ urs: 9 AM – 2 PM (Friday\, December 11\, local to Phoenix).\nRun by Est
+ ate Sales By J And J.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/AZ/Surprise/85374/5185557\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/24fe3fcba44f1d90/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/24fe3fcba44f1d90/
+END:VEVENT
+END:VCALENDAR

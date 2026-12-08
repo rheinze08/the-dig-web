@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5e7c92748ed4a8f6-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T004620Z
+DTSTAMP:20261208T223722Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Pflugerville Sale! Tons of Christmas Village\, Peanuts\, Tom Clark
   Gnomes\, and more!
-LOCATION:Pflugerville\, TX 78660 (Address releases Tuesday 9:00 AM)
+LOCATION:19624 Sangremon Way\, Pflugerville\, TX 78660
 DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and art.\nHours: Op
  ens 9 AM (Saturday\, December 12\, local to Austin).\nRun by Aloe Vera Es
  tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.

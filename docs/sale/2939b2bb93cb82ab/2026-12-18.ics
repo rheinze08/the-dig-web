@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2939b2bb93cb82ab-2026-12-18@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261218T150000Z
+DTEND:20261218T220000Z
+SUMMARY:Estate Sale hosted by Forever Treasures
+LOCATION:Mansfield\, TX 76063 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, December 18\, local to Dallas
+ –Fort Worth).\nRun by Forever Treasures Estate Liquidators LLC.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TX/Mansfield/76
+ 063/5186430\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/2939b2bb93cb82ab/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2939b2bb93cb82ab/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1a7588237ca4dc96-2026-12-12@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261212T140000Z
+DTEND:20261212T230000Z
+SUMMARY:SPLENDID SMYRNA ESTATE SALE!!
+LOCATION:Smyrna\, TN 37167 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, art\, china and crystal.\nHours: 8 AM – 
+ 5 PM (Saturday\, December 12\, local to Nashville).\nRun by Estate Sales 
+ By Sheila.\nOriginal listing (EstateSales.org): https://estatesales.org/e
+ state-sales/tn/smyrna/37167/splendid-smyrna-estate-sale-2472919\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/1a7588237ca4dc
+ 96/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1a7588237ca4dc96/
+END:VEVENT
+END:VCALENDAR

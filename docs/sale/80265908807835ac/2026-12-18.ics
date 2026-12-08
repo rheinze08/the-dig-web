@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80265908807835ac-2026-12-18@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261218T160000Z
+DTEND:20261218T210000Z
+SUMMARY:Annabelle’s Treasures
+LOCATION:Keller\, TX 76244 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Antiques.\nHours: 10 AM – 3 PM (Friday\, December 18\, local
+  to Dallas–Fort Worth).\nRun by Annabelle's Treasures.\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/TX/Keller/76244/5186307\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/80265
+ 908807835ac/\nConfirm the address and hours on the original listing befor
+ e you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/80265908807835ac/
+END:VEVENT
+END:VCALENDAR

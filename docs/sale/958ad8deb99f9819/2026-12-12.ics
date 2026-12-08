@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:958ad8deb99f9819-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T004620Z
+DTSTAMP:20261208T223722Z
 DTSTART:20261212T143000Z
 DTEND:20261212T210000Z
 SUMMARY:Franklin River Rest Sale
 LOCATION:Franklin\, TN 37069 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, books\, toys & games and china.\nHours: 
- 8:30 AM – 3 PM (Saturday\, December 12\, local to Nashville).\nRun by D
- ogwood Estate Sales.\nOriginal listing (EstateSales.net): https://www.est
- atesales.net/TN/Franklin/37069/5166318\nSale page on The Dig: https://rhe
- inze08.github.io/the-dig-web/sale/958ad8deb99f9819/\nConfirm the address 
- and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, kitchen\, clothing\, books and toys & games.\nHour
+ s: 8:30 AM – 3 PM (Saturday\, December 12\, local to Nashville).\nRun b
+ y Dogwood Estate Sales.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TN/Franklin/37069/5166318\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/958ad8deb99f9819/\nConfirm the addre
+ ss and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/958ad8deb99f9819/
 END:VEVENT
 END:VCALENDAR

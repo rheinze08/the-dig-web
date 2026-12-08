@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a23e80bbd83194b7-2026-12-20@rheinze08.github.io
+DTSTAMP:20261208T223722Z
+DTSTART:20261220T160000Z
+DTEND:20261220T230000Z
+SUMMARY:FINAL Eclectic 50% Plus THURSDAY 10th by APPT beat CROWD SEE BELOW
+LOCATION:Houston\, TX 77005 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, kitchen\, toys & games and china.\nHour
+ s: 10 AM – 5 PM (Sunday\, December 20\, local to Houston).\nRun by By R
+ onnalynn.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/Houston/77005/5185317\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/a23e80bbd83194b7/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a23e80bbd83194b7/
+END:VEVENT
+END:VCALENDAR
