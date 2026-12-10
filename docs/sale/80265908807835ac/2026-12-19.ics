@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:80265908807835ac-2026-12-19@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261219T160000Z
 DTEND:20261219T210000Z
 SUMMARY:Annabelle’s Treasures
 LOCATION:Keller\, TX 76244 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Antiques.\nHours: 10 AM – 3 PM (Saturday\, December 19\, loc
- al to Dallas–Fort Worth).\nRun by Annabelle's Treasures.\nOriginal list
- ing (EstateSales.net): https://www.estatesales.net/TX/Keller/76244/518630
- 7\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/802
- 65908807835ac/\nConfirm the address and hours on the original listing bef
- ore you travel.
+DESCRIPTION:Decorated Christmas trees flank a round mirror. A tall gold-co
+ lored vase stands in front of floral throw pillows.\nHours: 10 AM – 3 P
+ M (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun by Annabe
+ lle's Treasures.\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/TX/Keller/76244/5186307\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/80265908807835ac/\nConfirm the address and ho
+ urs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/80265908807835ac/
 END:VEVENT
 END:VCALENDAR

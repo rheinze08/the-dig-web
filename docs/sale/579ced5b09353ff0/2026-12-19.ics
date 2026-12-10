@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:579ced5b09353ff0-2026-12-19@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261219T160000Z
 DTEND:20261219T230000Z
 SUMMARY:Shavano Highlands Estate Sale
 LOCATION:San Antonio\, TX 78257 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, art and toys & games.\nHours:
-  10 AM – 5 PM (Saturday\, December 19\, local to San Antonio).\nOrigina
- l listing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/7
- 8257/5186400\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
- eb/sale/579ced5b09353ff0/\nConfirm the address and hours on the original 
- listing before you travel.
+DESCRIPTION:Photos show floral heels\, a chain-strap handbag\, framed hors
+ e artwork and a round coffee table in front of an armchair.\nHours: 10 AM
+  – 5 PM (Saturday\, December 19\, local to San Antonio).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78257/5
+ 186400\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/579ced5b09353ff0/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/579ced5b09353ff0/
 END:VEVENT
 END:VCALENDAR

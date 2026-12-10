@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3f1bf178a3c1690-2026-12-11@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261211T133000Z
+DTEND:20261211T200000Z
+SUMMARY:Excellent Pasadena Estate Sale!!!!!
+LOCATION:1323 Chippawa Lane Pasadena TX 77504\, Pasadena\, TX 77504
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 7:30
+  AM – 2 PM (Friday\, December 11\, local to Houston).\nOriginal listing
+  (EstateSales.net): https://www.estatesales.net/TX/Pasadena/77504/5188191
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f3f1
+ bf178a3c1690/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f3f1bf178a3c1690/
+END:VEVENT
+END:VCALENDAR

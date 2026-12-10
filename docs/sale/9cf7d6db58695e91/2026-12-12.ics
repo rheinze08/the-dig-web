@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9cf7d6db58695e91-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T130000Z
+DTEND:20261212T210000Z
+SUMMARY:Man Cave Merry Christmas
+LOCATION:Roswell\, GA 30076 (Address releases Friday 9:00 AM)
+DESCRIPTION:Books\, electronics\, toys & games and christmas decor.\nHours
+ : 8 AM – 4 PM (Saturday\, December 12\, local to Atlanta).\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/GA/Roswell/30076/518
+ 8029\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 9cf7d6db58695e91/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9cf7d6db58695e91/
+END:VEVENT
+END:VCALENDAR

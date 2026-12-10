@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:19df1414d111e83b-2026-12-13@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261213T160000Z
 DTEND:20261213T230000Z
 SUMMARY:Santa’s Secret Stash
 LOCATION:San Antonio\, TX 78260 (Address releases Friday 9:00 AM)
-DESCRIPTION:Jewelry\, silver and christmas decor.\nHours: 10 AM – 5 PM (
- Sunday\, December 13\, local to San Antonio).\nRun by Carousel of Life Es
- tate Sales and Service.\nOriginal listing (EstateSales.net): https://www.
- estatesales.net/TX/San-Antonio/78260/5185311\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/19df1414d111e83b/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:A floral armchair sits by a hat rack. Other photos show a fram
+ ed street scene\, a lidded glass dish and a decorative egg.\nHours: 10 AM
+  – 5 PM (Sunday\, December 13\, local to San Antonio).\nRun by Carousel
+  of Life Estate Sales and Service.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/TX/San-Antonio/78260/5185311\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/19df1414d111e83b/\nCon
+ firm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/19df1414d111e83b/
 END:VEVENT
 END:VCALENDAR

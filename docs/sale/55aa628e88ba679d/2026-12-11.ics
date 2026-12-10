@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:55aa628e88ba679d-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:ESTATE SALE IN MARIETTA! 12/11-12/12
+SUMMARY:CUTE & QUIRKY VINTAGE ESTATE SALE IN MARIETTA 12/11-12/12
 LOCATION:Marietta\, GA (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: Hours not listed (Friday\, December 11\, local to Atlan
- ta).\nOriginal listing (Craigslist Atlanta): https://www.craigslist.org/v
- iew/d/marietta-estate-sale-in-marietta/jhcrUJC9os59KPHRbakzmM\nSale page 
- on The Dig: https://rheinze08.github.io/the-dig-web/sale/55aa628e88ba679d
- /\nConfirm the address and hours on the original listing before you trave
- l.
+DESCRIPTION:Two tall cat figurines and a red owl are pictured alongside ha
+ ndbags\, mirrors\, framed pictures and a blue table lamp.\nHours: Hours n
+ ot listed (Friday\, December 11\, local to Atlanta).\nOriginal listing (C
+ raigslist Atlanta): https://www.craigslist.org/view/d/marietta-cute-quirk
+ y-vintage-estate/jhcrUJC9os59KPHRbakzmM\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/55aa628e88ba679d/\nConfirm the address
+  and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/55aa628e88ba679d/
 END:VEVENT
 END:VCALENDAR

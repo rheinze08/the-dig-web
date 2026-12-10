@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bb260817a4f0b99d-2026-12-13@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261213T160000Z
 DTEND:20261213T210000Z
 SUMMARY:Diva & Dude—Fondren SW Estate Sale–50% off most items!
 LOCATION:Houston\, TX 77096 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, kitchen\, clothing and books.\nH
- ours: 10 AM – 3 PM (Sunday\, December 13\, local to Houston).\nRun by D
- iva & Dude.\nOriginal listing (EstateSales.net): https://www.estatesales.
- net/TX/Houston/77096/5186493\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/bb260817a4f0b99d/\nConfirm the address and hours 
- on the original listing before you travel.
+DESCRIPTION:A French-door refrigerator and drop-bar road bike are pictured
+ \, along with blue barrel chairs and an orange sofa.\nHours: 10 AM – 3 
+ PM (Sunday\, December 13\, local to Houston).\nRun by Diva & Dude.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/TX/Houston/770
+ 96/5186493\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/bb260817a4f0b99d/\nConfirm the address and hours on the original li
+ sting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/bb260817a4f0b99d/
 END:VEVENT
 END:VCALENDAR

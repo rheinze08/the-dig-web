@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f3370050da46707c-2026-12-10@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261210T150000Z
 DTEND:20261210T210000Z
 SUMMARY:ABOUT THE HOUSE in Prestonwood
 LOCATION:Dallas\, TX 75248 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 3 PM (Thursday\, December 10\, local to Dallas
- –Fort Worth).\nRun by About The House.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/TX/Dallas/75248/5180958\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/f3370050da46707c/\nCo
- nfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 3 PM (Thursday\, December 10\, local to Dallas–Fort Worth
+ ).\nRun by About The House.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/TX/Dallas/75248/5180958\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/f3370050da46707c/\nConfirm the add
+ ress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f3370050da46707c/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8298712cba8a021-2026-12-11@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:A Little Nostalgia & A Whole Lot of Charm! Bellevue Area Moving Sa
+ le | Dec 11th–13th
+LOCATION:Nashville\, TN 37221 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and china.\nHours: 9 
+ AM – 3 PM (Friday\, December 11\, local to Nashville).\nRun by Blvd Est
+ ate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TN/Nashville/37221/5186913\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/f8298712cba8a021/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f8298712cba8a021/
+END:VEVENT
+END:VCALENDAR

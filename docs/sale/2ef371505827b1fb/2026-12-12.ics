@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2ef371505827b1fb-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T223722Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T170000Z
+DTEND:20261212T220000Z
 SUMMARY:A Little Something Fun in Lakewood - One Day Only
 LOCATION:Lakewood\, CO 80228 (Address releases Friday 9:00 AM)
 DESCRIPTION:A Dyson upright vacuum\, reindeer and star stocking holders\, 
- framed art and a four-drawer chest are pictured.\nHours: Opens 10 AM (Sat
- urday\, December 12\, local to Denver).\nRun by Aardvark Estate Services 
- And Appraisals.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/CO/Denver/80228/5181516\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/2ef371505827b1fb/\nConfirm the address and hou
- rs on the original listing before you travel.
+ framed art and a four-drawer chest are pictured.\nHours: 10 AM – 3 PM (
+ Saturday\, December 12\, local to Denver).\nRun by Aardvark Estate Servic
+ es And Appraisals.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/CO/Denver/80228/5181516\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/2ef371505827b1fb/\nConfirm the address and 
+ hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2ef371505827b1fb/
 END:VEVENT
 END:VCALENDAR

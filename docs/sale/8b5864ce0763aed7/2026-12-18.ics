@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8b5864ce0763aed7-2026-12-18@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261218T150000Z
+DTEND:20261218T220000Z
+SUMMARY:Prestonwood Estate Sale: Designer Finds\, Fine Jewelry & Hidden Ge
+ ms
+LOCATION:Dallas\, TX 75248 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and books
+ .\nHours: 9 AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Wo
+ rth).\nRun by Donewell Enterprise And Estate Sales LLC.\nOriginal listing
+  (EstateSales.net): https://www.estatesales.net/TX/Dallas/75248/5180784\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8b5864
+ ce0763aed7/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8b5864ce0763aed7/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:34b356e8e50bcf27-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
 SUMMARY:The Great Baytown Estate Sale | Silver\, Sparkle & Surprises
 LOCATION:Baytown\, TX 77521 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and art.\nHours: 9 
- AM – 4 PM (Friday\, December 11\, local to Houston).\nRun by R.f.a. Est
- ate Sales & Liquidations.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/TX/Baytown/77521/5185896\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/34b356e8e50bcf27/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 4 PM (Friday\, December 11\, local to Houston).\nRun by R.f.a.
+  Estate Sales & Liquidations.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/Baytown/77521/5185896\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/34b356e8e50bcf27/\nConfirm the 
+ address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/34b356e8e50bcf27/
 END:VEVENT
 END:VCALENDAR

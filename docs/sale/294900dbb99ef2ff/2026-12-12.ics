@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:294900dbb99ef2ff-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Curated Finds
 LOCATION:Arlington\, TX 76012 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools.\nHours: 9 AM – 4 PM (Saturday\, December 12\, local t
- o Dallas–Fort Worth).\nRun by Millo Estate Sales.\nOriginal listing (Es
- tateSales.net): https://www.estatesales.net/TX/Arlington/76012/5185824\nS
- ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/294900d
- bb99ef2ff/\nConfirm the address and hours on the original listing before 
- you travel.
+DESCRIPTION:Blue\, green and amber glazed bowls share a table with stacked
+  plates\, cups and small bud vases.\nHours: 9 AM – 4 PM (Saturday\, Dec
+ ember 12\, local to Dallas–Fort Worth).\nRun by Millo Estate Sales.\nOr
+ iginal listing (EstateSales.net): https://www.estatesales.net/TX/Arlingto
+ n/76012/5185824\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/294900dbb99ef2ff/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/294900dbb99ef2ff/
 END:VEVENT
 END:VCALENDAR

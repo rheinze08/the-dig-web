@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4904b6738741eec1-2026-12-13@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Greene with Envy!
-LOCATION:Fort Worth\, TX 76109 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Collectibles\, vehicles\, kitchen\, toys & games and crystal.\
- nHours: 1 PM – 3 PM (Sunday\, December 13\, local to Dallas–Fort Wort
- h).\nRun by Red Carpet Estate Services.\nOriginal listing (EstateSales.ne
- t): https://www.estatesales.net/TX/Fort-Worth/76109/5173026\nSale page on
-  The Dig: https://rheinze08.github.io/the-dig-web/sale/4904b6738741eec1/\
- nConfirm the address and hours on the original listing before you travel.
+LOCATION:2610 Greene\, Fort Worth\, TX 76109
+DESCRIPTION:Collectibles\, vehicles\, kitchen\, crystal and antiques.\nHou
+ rs: 1 PM – 3 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\
+ nRun by Red Carpet Estate Services.\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/TX/Fort-Worth/76109/5173026\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/4904b6738741eec1/\nCon
+ firm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4904b6738741eec1/
 END:VEVENT
 END:VCALENDAR

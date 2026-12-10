@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0236b9a8c72ccac6-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261211T150000Z
 DTEND:20261211T200000Z
 SUMMARY:It's a Waterford Christmas. And great treasures.
-LOCATION:Peachtree Corners\, GA 30092 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 10 AM – 3 PM (Friday\, December 11\, local to Atlanta).\nRun by Elite
-  Treasures.\nOriginal listing (EstateSales.net): https://www.estatesales.
- net/GA/Peachtree-Corners/30092/5186040\nSale page on The Dig: https://rhe
- inze08.github.io/the-dig-web/sale/0236b9a8c72ccac6/\nConfirm the address 
- and hours on the original listing before you travel.
+LOCATION:4393 Fitzpatrick way\, Peachtree Corners\, GA 30092
+DESCRIPTION:Patterned stemware\, a boxed Spalding football\, a red stageco
+ ach figurine and a small wicker carriage are pictured.\nHours: 10 AM – 
+ 3 PM (Friday\, December 11\, local to Atlanta).\nRun by Elite Treasures.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Peach
+ tree-Corners/30092/5186040\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/0236b9a8c72ccac6/\nConfirm the address and hours on
+  the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0236b9a8c72ccac6/
 END:VEVENT
 END:VCALENDAR

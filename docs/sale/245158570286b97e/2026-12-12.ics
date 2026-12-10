@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:245158570286b97e-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T160000Z
+DTEND:20261212T200000Z
+SUMMARY:Estate Sale
+LOCATION:4213 E Nisbet Rd\, Phoenix\, AZ 85032
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and art.\nHours: 9 
+ AM – 1 PM (Saturday\, December 12\, local to Phoenix).\nOriginal listin
+ g (EstateSales.org): https://estatesales.org/estate-sales/az/phoenix/8503
+ 2/estate-sale-2476735\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/245158570286b97e/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/245158570286b97e/
+END:VEVENT
+END:VCALENDAR

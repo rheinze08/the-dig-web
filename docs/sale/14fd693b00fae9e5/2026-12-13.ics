@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14fd693b00fae9e5-2026-12-13@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261213T160000Z
+DTEND:20261213T210000Z
+SUMMARY:Glen Heights Drive
+LOCATION:2125 Glen Heights Dr\, Garland\, TX 75044
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and silver.\nHours: 1
+ 0 AM – 3 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/Garland/7
+ 5044/5187507\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/14fd693b00fae9e5/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/14fd693b00fae9e5/
+END:VEVENT
+END:VCALENDAR

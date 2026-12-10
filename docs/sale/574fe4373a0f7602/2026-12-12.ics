@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:574fe4373a0f7602-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Artist collector estate sale studio sale 3 of 3 (FQ Story)
+LOCATION:1522 w. Culver st\, PHOENIX\, AZ
+DESCRIPTION:Furniture\, collectibles\, clothing and art.\nHours: Opens 9 A
+ M (Saturday\, December 12\, local to Phoenix).\nOriginal listing (Craigsl
+ ist Phoenix): https://www.craigslist.org/view/d/phoenix-artist-collector-
+ estate-sale/pKzjfoV778q1B3EZAmEAZc\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/574fe4373a0f7602/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/574fe4373a0f7602/
+END:VEVENT
+END:VCALENDAR

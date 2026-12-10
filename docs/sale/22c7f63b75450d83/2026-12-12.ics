@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22c7f63b75450d83-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T140000Z
+DTEND:20261212T200000Z
+SUMMARY:50% OFF FOR ONE DAY ONLY!!
+LOCATION:Peachtree Corners\, GA 30092 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and art.\nHours: 
+ 9 AM – 3 PM (Saturday\, December 12\, local to Atlanta).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/GA/Peachtree-Corners/3
+ 0092/5187459\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/22c7f63b75450d83/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/22c7f63b75450d83/
+END:VEVENT
+END:VCALENDAR

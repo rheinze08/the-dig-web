@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3929236d7871e878-2026-12-15@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261215T150000Z
+DTEND:20261215T200000Z
+SUMMARY:Eclectic Offerings in East Point - rain or shine 100% indoors
+LOCATION:East Point\, GA 30344 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, clothing and books.\nHou
+ rs: 10 AM – 3 PM (Tuesday\, December 15\, local to Atlanta).\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30344/5
+ 186976\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/3929236d7871e878/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3929236d7871e878/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2331985b607bb400-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T140000Z
+DTEND:20261212T200000Z
+SUMMARY:Timberwood Park Estate Sale
+LOCATION:San Antonio\, TX 78260 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, art and antiques.\nHours: 8 AM 
+ – 2 PM (Saturday\, December 12\, local to San Antonio).\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78260/51
+ 87801\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /2331985b607bb400/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2331985b607bb400/
+END:VEVENT
+END:VCALENDAR

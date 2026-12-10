@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e5c1ae217cfd6cc-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T150000Z
+DTEND:20261212T230000Z
+SUMMARY:Estate sale
+LOCATION:Fort Worth\, TX 76107 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, clothing\, books and art.\nHours: 9 AM 
+ – 5 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by
+  Help Margaret Sale.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/Fort-Worth/76107/5187195\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/8e5c1ae217cfd6cc/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8e5c1ae217cfd6cc/
+END:VEVENT
+END:VCALENDAR

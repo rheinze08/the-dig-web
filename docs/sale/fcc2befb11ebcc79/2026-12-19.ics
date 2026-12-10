@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fcc2befb11ebcc79-2026-12-19@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261219T153000Z
+DTEND:20261219T223000Z
+SUMMARY:ALL IS MERRY AND BRIGHT IN WINDCREST !! READ -AD AMAZING SALE
+LOCATION:San Antonio\, TX 78239 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9:30 AM – 4:30 PM (Saturday\, December 19\, local to San Anto
+ nio).\nRun by Always Remembered.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/San-Antonio/78239/5187498\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/fcc2befb11ebcc79/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/fcc2befb11ebcc79/
+END:VEVENT
+END:VCALENDAR

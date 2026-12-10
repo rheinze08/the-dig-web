@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ce7bb2acc7a00f8-2026-12-13@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261213T170000Z
+DTEND:20261213T200000Z
+SUMMARY:Aurora Estate Sale – HUGE Die-Cast & Hot Wheels Collection\, Ant
+ iques\, Tools & More! MORE PIC COMING
+LOCATION:17542 E Caspian Place\, Aurora\, CO 80013
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and toys & games.\n
+ Hours: 10 AM – 1 PM (Sunday\, December 13\, local to Denver).\nRun by E
+ state Sale\, Professionals Of Colorado LLC.\nOriginal listing (EstateSale
+ s.org): https://estatesales.org/estate-sales/co/aurora-/80013/aurora-esta
+ te-sale-huge-diecast-2477562\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/3ce7bb2acc7a00f8/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3ce7bb2acc7a00f8/
+END:VEVENT
+END:VCALENDAR

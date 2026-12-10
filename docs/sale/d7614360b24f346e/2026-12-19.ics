@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7614360b24f346e-2026-12-19@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:Dallas Estate Sale
+LOCATION:Dallas\, TX 75206 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, December 19\, local to Dallas
+ –Fort Worth).\nRun by Cowtown Liquidation.\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/Dallas/75206/5160654\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e/
+ \nConfirm the address and hours on the original listing before you travel
+ .
+URL:https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e/
+END:VEVENT
+END:VCALENDAR

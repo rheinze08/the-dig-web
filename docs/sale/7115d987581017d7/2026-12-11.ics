@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7115d987581017d7-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261211T140000Z
 DTEND:20261211T191500Z
 SUMMARY:AtoZ Estate Sales - Surprise Estate Sale
 LOCATION:Surprise\, AZ 85388 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, books and toys & games.\n
- Hours: 7 AM – 12:15 PM (Friday\, December 11\, local to Phoenix).\nRun 
- by A to Z Estate Sales.\nOriginal listing (EstateSales.net): https://www.
- estatesales.net/AZ/Surprise/85388/5185689\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/7115d987581017d7/\nConfirm the addre
- ss and hours on the original listing before you travel.
+DESCRIPTION:Cartoon character bookends and framed Animaniacs art with colo
+ rful figures over black-and-white storyboard panels.\nHours: 7 AM – 12:
+ 15 PM (Friday\, December 11\, local to Phoenix).\nRun by A to Z Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/
+ Surprise/85388/5185689\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/7115d987581017d7/\nConfirm the address and hours on the
+  original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7115d987581017d7/
 END:VEVENT
 END:VCALENDAR

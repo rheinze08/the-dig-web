@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7909ec4c249268b1-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:One-Day Gilbert Estate Sale: Furniture\, Glassware & Collectibles
+LOCATION:1401 W Crystal Springs Dr\, Gilbert\, AZ 85233
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and electronics.\nH
+ ours: 8 AM – 3 PM (Saturday\, December 12\, local to Phoenix).\nRun by 
+ Linden Estate Sales.\nOriginal listing (Craigslist Phoenix): https://www.
+ craigslist.org/view/d/gilbert-gilbert-estate-sale-furniture/qiFUZsAQKfha6
+ duVnHV9HY\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/7909ec4c249268b1/\nConfirm the address and hours on the original lis
+ ting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7909ec4c249268b1/
+END:VEVENT
+END:VCALENDAR

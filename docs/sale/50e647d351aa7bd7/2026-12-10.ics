@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:50e647d351aa7bd7-2026-12-10@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261210T150000Z
 DTEND:20261210T190000Z
 SUMMARY:Sale by Cyndi
-LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, art and crystal.\nHours: 
- 8 AM – 12 PM (Thursday\, December 10\, local to Phoenix).\nOriginal lis
- ting (EstateSales.org): https://estatesales.org/estate-sales/az/sun-city-
- west/85375/sale-by-cyndi-2477436\nSale page on The Dig: https://rheinze08
- .github.io/the-dig-web/sale/50e647d351aa7bd7/\nConfirm the address and ho
- urs on the original listing before you travel.
+LOCATION:12827 W Paintbrush Dr\, Sun City West\, AZ 85375
+DESCRIPTION:A framed landscape shows red cliffs. A pedestal fan stands nea
+ r brooms\, coiled extension cords and a red fuel can.\nHours: 8 AM – 12
+  PM (Thursday\, December 10\, local to Phoenix).\nOriginal listing (Estat
+ eSales.org): https://estatesales.org/estate-sales/az/sun-city-west/85375/
+ sale-by-cyndi-2477436\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/50e647d351aa7bd7/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/50e647d351aa7bd7/
 END:VEVENT
 END:VCALENDAR

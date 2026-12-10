@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3ea30770bccfb59-2026-12-10@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261210T160000Z
+DTEND:20261210T220000Z
+SUMMARY:Amazing Estate Sale in Clear Lake!
+LOCATION:3911 Park Circle Way\, Houston\, TX 77059
+DESCRIPTION:Tools\, furniture\, clothing\, electronics and christmas decor
+ .\nHours: 10 AM – 4 PM (Thursday\, December 10\, local to Houston).\nRu
+ n by J&a Findings.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Houston/77059/5188161\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/e3ea30770bccfb59/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e3ea30770bccfb59/
+END:VEVENT
+END:VCALENDAR

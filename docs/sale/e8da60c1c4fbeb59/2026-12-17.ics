@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8da60c1c4fbeb59-2026-12-17@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261217T170000Z
 DTEND:20261217T210000Z
 SUMMARY:Parker Rugs\, Decor\, Asian and more Blue Moon Estate Sale
 LOCATION:Parker\, CO 80134 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
- s: 10 AM – 2 PM (Thursday\, December 17\, local to Denver).\nRun by Blu
- e Moon Estate Sales.\nOriginal listing (EstateSales.net): https://www.est
- atesales.net/CO/Parker/80134/5186172\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/e8da60c1c4fbeb59/\nConfirm the address an
- d hours on the original listing before you travel.
+DESCRIPTION:Photos show a horse racing board game\, a boxed bingo set\, a 
+ framed Christmas poem and stacked patio armchairs.\nHours: 10 AM – 2 PM
+  (Thursday\, December 17\, local to Denver).\nRun by Blue Moon Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/CO/P
+ arker/80134/5186172\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/e8da60c1c4fbeb59/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e8da60c1c4fbeb59/
 END:VEVENT
 END:VCALENDAR

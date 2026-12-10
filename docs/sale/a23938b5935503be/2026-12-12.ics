@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a23938b5935503be-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:Edwards final sale and memorabilia
+LOCATION:2509 big Oaks Drive\, Garland\, TX 75044
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and electro
+ nics.\nHours: 9 AM – 4 PM (Saturday\, December 12\, local to Dallas–F
+ ort Worth).\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Garland/75044/5187723\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/a23938b5935503be/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a23938b5935503be/
+END:VEVENT
+END:VCALENDAR

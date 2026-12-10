@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6f8a52e55015de03-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:Tis The Season For Last Minute Holiday Shopping - 2 DAYS ONLY!
+LOCATION:San Antonio\, TX 78249 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, books and art.\nHours: 9 AM 
+ – 4 PM (Saturday\, December 12\, local to San Antonio).\nRun by Dragonf
+ lies Vintage Items And Estate Sales\, LLC.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/TX/San-Antonio/78249/5186859\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/6f8a52e55015de
+ 03/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6f8a52e55015de03/
+END:VEVENT
+END:VCALENDAR

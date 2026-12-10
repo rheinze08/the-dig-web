@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:727c2308242f00a5-2026-12-13@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261213T140000Z
+DTEND:20261213T220000Z
+SUMMARY:Vintage Drive Estate/Garage Sale
+LOCATION:Round Rock\, TX 78664 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 8 AM – 4 PM (Sunday\, December 13\, local to Austin).\nRun by Bluebon
+ nets & Lace Estate Sales.\nOriginal listing (EstateSales.net): https://ww
+ w.estatesales.net/TX/Round-Rock/78664/5187549\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/727c2308242f00a5/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/727c2308242f00a5/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42ffc816e9551049-2026-12-11@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261211T140000Z
+DTEND:20261211T190000Z
+SUMMARY:Amazing Finds Estate Sales
+LOCATION:18416 N 95th Dr\, Sun City\, AZ 85373
+DESCRIPTION:Hours: 7 AM – 12 PM (Friday\, December 11\, local to Phoenix
+ ).\nRun by Amazing Finds Estate Sales.\nOriginal listing (EstateSales.net
+ ): https://www.estatesales.net/AZ/Sun-City/85373/5178798\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/42ffc816e9551049/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/42ffc816e9551049/
+END:VEVENT
+END:VCALENDAR

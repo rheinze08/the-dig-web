@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6bd82a6b53010277-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Moving and Estate Sale...Everything Priced to Move!
 LOCATION:Friendswood\, TX (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
- s: Opens 8 AM (Friday\, December 11\, local to Houston).\nOriginal listin
- g (Craigslist Houston): https://www.craigslist.org/view/d/friendswood-mov
- ing-and-estate/o7qqdsXdgEidS2wzHDkaX2\nSale page on The Dig: https://rhei
- nze08.github.io/the-dig-web/sale/6bd82a6b53010277/\nConfirm the address a
- nd hours on the original listing before you travel.
+DESCRIPTION:A cream loveseat\, flat-screen TV\, carved drawer chests\, a H
+ awaiian Breeze fan and a car side mirror are pictured.\nHours: Opens 8 AM
+  (Friday\, December 11\, local to Houston).\nOriginal listing (Craigslist
+  Houston): https://www.craigslist.org/view/d/friendswood-moving-and-estat
+ e/o7qqdsXdgEidS2wzHDkaX2\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/6bd82a6b53010277/\nConfirm the address and hours on t
+ he original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6bd82a6b53010277/
 END:VEVENT
 END:VCALENDAR

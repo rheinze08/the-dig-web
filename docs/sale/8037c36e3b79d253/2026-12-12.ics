@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8037c36e3b79d253-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261212T160000Z
 DTEND:20261212T200000Z
 SUMMARY:EAST AUSTIN Garage and Driveway Bonanza!
 LOCATION:Austin\, TX 78702 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, books and christmas decor.\nH
- ours: 10 AM – 2 PM (Saturday\, December 12\, local to Austin).\nOrigina
- l listing (EstateSales.org): https://estatesales.org/estate-sales/tx/aust
- in/78702/east-austin-garage-and-driveway-2477438\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/8037c36e3b79d253/\nConfirm th
- e address and hours on the original listing before you travel.
+DESCRIPTION:Dolls lie beside a lidded crock and rooster pillows. Shelves h
+ old cookbooks\, stemware and serving dishes.\nHours: 10 AM – 2 PM (Satu
+ rday\, December 12\, local to Austin).\nOriginal listing (EstateSales.org
+ ): https://estatesales.org/estate-sales/tx/austin/78702/east-austin-garag
+ e-and-driveway-2477438\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/8037c36e3b79d253/\nConfirm the address and hours on the
+  original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8037c36e3b79d253/
 END:VEVENT
 END:VCALENDAR

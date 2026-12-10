@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06aa760046528031-2026-12-17@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261217T160000Z
+DTEND:20261217T210000Z
+SUMMARY:Grasons of SE Aurora: Estate Sale – Vintage Electronics\, Collec
+ tibles & Treasures in Hampden South
+LOCATION:Denver\, CO 80237 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
+ en.\nHours: 9 AM – 2 PM (Thursday\, December 17\, local to Denver).\nRu
+ n by Grasons Of Southeast Aurora\, CO.\nOriginal listing (EstateSales.net
+ ): https://www.estatesales.net/CO/Denver/80237/5187618\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/06aa760046528031/\nConf
+ irm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/06aa760046528031/
+END:VEVENT
+END:VCALENDAR

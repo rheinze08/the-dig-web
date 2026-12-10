@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44418a7435e29035-2026-12-10@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261210T140000Z
+DTEND:20261210T220000Z
+SUMMARY:Good Buy T&H Estate Sale in Handley
+LOCATION:6817 Jewell Ave\, Fort Worth\, TX 76112
+DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
+ ours: 8 AM – 4 PM (Thursday\, December 10\, local to Dallas–Fort Wort
+ h).\nRun by Good Buy T&h Estate Sales.\nOriginal listing (Craigslist Dall
+ as / Fort Worth): https://www.craigslist.org/view/d/fort-worth-good-buy-t
+ h-estate-sale-in/cYuxZoT3ikqfmQJ2MvhLjk\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/44418a7435e29035/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/44418a7435e29035/
+END:VEVENT
+END:VCALENDAR

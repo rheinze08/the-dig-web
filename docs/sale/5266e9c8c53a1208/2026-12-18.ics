@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5266e9c8c53a1208-2026-12-18@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261218T160000Z
 DTEND:20261218T200000Z
 SUMMARY:Scottsdale (StoneGate) Estate Sale
 LOCATION:Scottsdale\, AZ 85259 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, art and electronics.\nHours: 
- 9 AM – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Fresh St
- art Estate Sales.\nOriginal listing (EstateSales.org): https://estatesale
- s.org/estate-sales/az/scottsdale/85259/scottsdale-stonegate-community-est
- ate-sale-2477325\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/5266e9c8c53a1208/\nConfirm the address and hours on the origi
- nal listing before you travel.
+DESCRIPTION:Striped patio chairs surround a rectangular table. Other photo
+ s show a Danby mini fridge\, bar stools and a TV cabinet.\nHours: 9 AM 
+ – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Fresh Start E
+ state Sales.\nOriginal listing (EstateSales.org): https://estatesales.org
+ /estate-sales/az/scottsdale/85259/scottsdale-stonegate-community-estate-s
+ ale-2477325\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/5266e9c8c53a1208/\nConfirm the address and hours on the original l
+ isting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5266e9c8c53a1208/
 END:VEVENT
 END:VCALENDAR

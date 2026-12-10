@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9b14876890f6308-2026-12-10@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261210T160000Z
+DTEND:20261210T210000Z
+SUMMARY:ELS Estate Sales ... 2nd DBL Header in Another Full House Dallas!
+LOCATION:Dallas\, TX 75248 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A cream sofa has patterned pillows. Other photos show a carved
+  bench\, a mantel clock and a magazine rack.\nHours: 10 AM – 3 PM (Thur
+ sday\, December 10\, local to Dallas–Fort Worth).\nRun by ELS Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Dallas/75248/5185578\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/e9b14876890f6308/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e9b14876890f6308/
+END:VEVENT
+END:VCALENDAR

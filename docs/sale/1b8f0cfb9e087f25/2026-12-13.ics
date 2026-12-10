@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1b8f0cfb9e087f25-2026-12-13@rheinze08.github.io
-DTSTAMP:20261208T223722Z
-DTSTART:20261213T150000Z
+DTSTAMP:20261210T014339Z
+DTSTART:20261213T170000Z
 DTEND:20261213T210000Z
-SUMMARY:Donna Davis LLC - Marietta Square Sale Furniture\, Antiques Vintag
- e Advert
+SUMMARY:Donna Davis LLC\, Marietta Square area sale\, antiques\, furniture
+ \, appliances\, antiques\, more
 LOCATION:Marietta\, GA 30064 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and kitchen.\nHo
- urs: 10 AM – 4 PM (Sunday\, December 13\, local to Atlanta).\nRun by Do
- nna Davis Estate Sales LLC\, Downsizing and Estate Appraisal Services.\nO
- riginal listing (EstateSales.org): https://estatesales.org/estate-sales/g
- a/marietta/30064/donna-davis-llc-marietta-square-2477094\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/1b8f0cfb9e087f25/\nCo
- nfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, kitchen\, electronics\, china and antiques.\nHours
+ : 12 PM – 4 PM (Sunday\, December 13\, local to Atlanta).\nRun by Donna
+  Davis Estate Sales LLC\, Downsizing\, Senior Moves.\nOriginal listing (E
+ stateSales.org): https://estatesales.org/estate-sales/ga/marietta/30064/d
+ onna-davis-llc-marietta-square-2477094\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/1b8f0cfb9e087f25/\nConfirm the address 
+ and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1b8f0cfb9e087f25/
 END:VEVENT
 END:VCALENDAR

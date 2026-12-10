@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4603b84c92f6b1a5-2026-12-11@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261211T150000Z
+DTEND:20261211T200000Z
+SUMMARY:Sun City Sale Estate Sale by Anchor Point Estates
+LOCATION:Sun City\, AZ 85351 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles and art.\nHours: 8 AM – 1
+  PM (Friday\, December 11\, local to Phoenix).\nRun by Anchor Point Estat
+ es.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
+ ales/az/sun-city/85351/sun-city-sale-estate-sale-2477665\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/4603b84c92f6b1a5/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4603b84c92f6b1a5/
+END:VEVENT
+END:VCALENDAR

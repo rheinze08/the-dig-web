@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:784ed796490a60e6-2026-12-19@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261219T150000Z
+DTEND:20261220T000000Z
+SUMMARY:Montrose Estate Sale
+LOCATION:Houston\, TX 77006 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 6 PM (Saturday\, December 19\, local to Housto
+ n).\nRun by Yolanda's Estate Sales.\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/TX/Houston/77006/5187303\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/784ed796490a60e6/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/784ed796490a60e6/
+END:VEVENT
+END:VCALENDAR

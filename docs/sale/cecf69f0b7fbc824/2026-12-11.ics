@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cecf69f0b7fbc824-2026-12-11@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261211T150000Z
+DTEND:20261211T190000Z
+SUMMARY:Everything FREE in Chastain Park!
+LOCATION:128 Lake Forrest Lane\, Atlanta\, GA 30342
+DESCRIPTION:Furniture\, kitchen and mid-century.\nHours: 10 AM – 2 PM (F
+ riday\, December 11\, local to Atlanta).\nRun by Estate Sales By Ventes.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Atlan
+ ta/30342/5188263\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/cecf69f0b7fbc824/\nConfirm the address and hours on the origi
+ nal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/cecf69f0b7fbc824/
+END:VEVENT
+END:VCALENDAR

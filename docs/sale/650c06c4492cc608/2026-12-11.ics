@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:650c06c4492cc608-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261211T140000Z
 DTEND:20261211T230000Z
 SUMMARY:Morningside/VA-Highland Estate Sale – Luxury Home Packed Full\, 
@@ -14,10 +14,10 @@ LOCATION:1301 Lanier Blvd. NE\, Atlanta\, GA 30306
 DESCRIPTION:Wall art shows a horse race\, a hunt\, two horses touching nos
  es and a pink owl with flower eyes.\nHours: 9 AM – 6 PM (Friday\, Decem
  ber 11\, local to Atlanta).\nRun by Melody Estate Sales.\nOriginal listin
- g (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30306/5182950
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/650c
- 06c4492cc608/\nConfirm the address and hours on the original listing befo
- re you travel.
+ g (Craigslist Atlanta): https://www.craigslist.org/view/d/atlanta-huge-mo
+ rningside-virginia/dhrG3xg3yjVZuVQA1JmEbH\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/650c06c4492cc608/\nConfirm the addre
+ ss and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/650c06c4492cc608/
 END:VEVENT
 END:VCALENDAR

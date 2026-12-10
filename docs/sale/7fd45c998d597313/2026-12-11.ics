@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7fd45c998d597313-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
-DTSTART:20261211T161500Z
+DTSTAMP:20261210T014339Z
+DTSTART:20261211T180000Z
 DTEND:20261211T224500Z
-SUMMARY:Recliner\, Dresser and a few more
-LOCATION:Sandy Springs\, GA 30328 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Furniture\, electronics\, crystal\, antiques and mid-century.\
- nHours: 11:15 AM – 5:45 PM (Friday\, December 11\, local to Atlanta).\n
- Run by Dunwoody Estate Treasures.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/GA/Atlanta/30328/5176569\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/\nConfirm 
- the address and hours on the original listing before you travel.
+SUMMARY:50% OFF:Designer Bar Stools\, Recliner\, Dresser and a few more
+LOCATION:Sandy Springs\, GA 30328 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, electronics\, mid-century\, silver and patio furni
+ ture.\nHours: 1 PM – 5:45 PM (Friday\, December 11\, local to Atlanta).
+ \nRun by Dunwoody Estate Treasures.\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/GA/Atlanta/30328/5176569\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/\nConfir
+ m the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7fd45c998d597313/
 END:VEVENT
 END:VCALENDAR

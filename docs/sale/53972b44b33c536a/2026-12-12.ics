@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:53972b44b33c536a-2026-12-12@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261212T160000Z
 DTEND:20261212T200000Z
 SUMMARY:An Estate Sale With a Little Different Approach!
 LOCATION:Phoenix\, AZ 85004 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, electronics\, crystal and lamps.\nHours:
-  9 AM – 1 PM (Saturday\, December 12\, local to Phoenix).\nRun by Milto
- n Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/AZ/Phoenix/85004/5185941\nSale page on The Dig: https://rheinze08
- .github.io/the-dig-web/sale/53972b44b33c536a/\nConfirm the address and ho
- urs on the original listing before you travel.
+DESCRIPTION:A dark gray sectional with patterned throw pillows faces a mat
+ ching square ottoman on a geometric area rug.\nHours: 9 AM – 1 PM (Satu
+ rday\, December 12\, local to Phoenix).\nRun by Milton Estate Sales.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/AZ/Phoenix/8
+ 5004/5185941\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/53972b44b33c536a/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/53972b44b33c536a/
 END:VEVENT
 END:VCALENDAR

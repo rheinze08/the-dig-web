@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:127a5b2a88c9109c-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
-SUMMARY:Franklin Full House | Franklin\, TN Estate Sale
+SUMMARY:Franklin Full House | Franklin\, TN Estate Sale | Vintage Christma
+ s\, Kitchen\, Toys
 LOCATION:Franklin\, TN 37064 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, art\, lamps and mirrors.\nHours: 9 AM 
- – 3 PM (Friday\, December 11\, local to Nashville).\nRun by Estate Grea
- ts.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
- ales/tn/franklin/37064/franklin-full-house-franklin-tn-2474696\nSale page
-  on The Dig: https://rheinze08.github.io/the-dig-web/sale/127a5b2a88c9109
- c/\nConfirm the address and hours on the original listing before you trav
- el.
+DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and vehic
+ les.\nHours: 9 AM – 3 PM (Friday\, December 11\, local to Nashville).\n
+ Run by Estate Greats.\nOriginal listing (EstateSales.org): https://estate
+ sales.org/estate-sales/tn/franklin/37064/franklin-full-house-franklin-tn-
+ 2474696\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/127a5b2a88c9109c/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/127a5b2a88c9109c/
 END:VEVENT
 END:VCALENDAR

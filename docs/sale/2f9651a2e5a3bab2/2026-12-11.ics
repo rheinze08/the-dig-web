@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2f9651a2e5a3bab2-2026-12-11@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
 SUMMARY:irving moving sale
-LOCATION:Irving\, TX 75060 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vehicles\, kitchen and clothing.\nHours: 9
-  AM – 3 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nRun 
- by DIGGER'S PARADISE Estate Sales & Other Services.\nOriginal listing (Es
- tateSales.net): https://www.estatesales.net/TX/Irving/75060/5185875\nSale
-  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/2f9651a2e5
- a3bab2/\nConfirm the address and hours on the original listing before you
-  travel.
+LOCATION:2213 Red oak dr\, Irving\, TX 75060
+DESCRIPTION:Weight plates sit on a rack beside a bench and barbells. Other
+  photos show hex dumbbells and a fan-shaped mirror.\nHours: 9 AM – 3 PM
+  (Friday\, December 11\, local to Dallas–Fort Worth).\nRun by DIGGER'S 
+ PARADISE Estate Sales & Other Services.\nOriginal listing (EstateSales.ne
+ t): https://www.estatesales.net/TX/Irving/75060/5185875\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/2f9651a2e5a3bab2/\nCon
+ firm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2f9651a2e5a3bab2/
 END:VEVENT
 END:VCALENDAR

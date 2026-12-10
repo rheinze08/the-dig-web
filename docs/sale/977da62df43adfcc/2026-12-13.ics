@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:977da62df43adfcc-2026-12-13@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261213T160000Z
+DTEND:20261213T200000Z
+SUMMARY:WOODWORKER'S DREAM! Tools\, Worldly Treasures & Amazing Finds | FI
+ NAL SALE OF 2026!
+LOCATION:3532 Wosley Dr.\, Fort Worth\, TX 76133
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 10 AM – 2 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\
+ nRun by Kitty Wade Estate Sales.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/Fort-Worth/76133/5182530\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/977da62df43adfcc/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/977da62df43adfcc/
+END:VEVENT
+END:VCALENDAR

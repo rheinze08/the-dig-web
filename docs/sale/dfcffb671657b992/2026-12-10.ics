@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfcffb671657b992-2026-12-10@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261210T150000Z
+DTEND:20261210T200000Z
+SUMMARY:Nice things\, good prices
+LOCATION:12447 W Marble Dr\, Sun City West\, AZ 85375
+DESCRIPTION:Hours: 8 AM – 1 PM (Thursday\, December 10\, local to Phoeni
+ x).\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/S
+ un-City-West/85375/5187918\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/dfcffb671657b992/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/dfcffb671657b992/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ad4cb2783172cd98-2026-12-13@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261213T160000Z
 DTEND:20261213T200000Z
 SUMMARY:Dallas sale has Silver\, Lenox\, Spode\, Appliances\, etc
 LOCATION:Dallas\, TX 75244 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 10 AM – 2 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\n
- Run by Mansfield Estate Sales.\nOriginal listing (EstateSales.org): https
- ://estatesales.org/estate-sales/tx/dallas-/75244/dallas-sale-has-silver-l
- enox-2477482\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
- eb/sale/ad4cb2783172cd98/\nConfirm the address and hours on the original 
- listing before you travel.
+DESCRIPTION:Silver-colored platters\, pedestal bowls and spoons share a ta
+ ble with jewelry. A long brown coat hangs nearby.\nHours: 10 AM – 2 PM 
+ (Sunday\, December 13\, local to Dallas–Fort Worth).\nRun by Mansfield 
+ Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales.or
+ g/estate-sales/tx/dallas-/75244/dallas-sale-has-silver-lenox-2477482\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ad4cb2783
+ 172cd98/\nConfirm the address and hours on the original listing before yo
+ u travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ad4cb2783172cd98/
 END:VEVENT
 END:VCALENDAR

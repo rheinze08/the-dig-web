@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a105c1b95ad1f1c4-2026-12-13@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261213T160000Z
+DTEND:20261214T000000Z
+SUMMARY:Santa's Secret Furniture Sale – By Appointment Only
+LOCATION:Kyle\, TX 78640 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, art and antiques.\nHours: 10 AM – 6 PM (Sunday\,
+  December 13\, local to Austin).\nRun by ATX & Beyond Estate Sales.\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/TX/Kyle/78640
+ /5186880\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/a105c1b95ad1f1c4/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a105c1b95ad1f1c4/
+END:VEVENT
+END:VCALENDAR

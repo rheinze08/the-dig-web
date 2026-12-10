@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:055046bbe745c49b-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:Estate Sale
+LOCATION:Houston\, TX 77007 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9 AM – 4 PM (Saturday\, December 12\, local to Houston).\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/Houston/7
+ 7007/5182749\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/055046bbe745c49b/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/055046bbe745c49b/
+END:VEVENT
+END:VCALENDAR

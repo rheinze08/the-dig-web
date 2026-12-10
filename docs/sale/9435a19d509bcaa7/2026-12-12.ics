@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9435a19d509bcaa7-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ECLECTIC FINDS\, UNIQUE TREASURES & SOMETHING FOR EVERYONE!
+LOCATION:2478 Batavia Street\, East Point\, GA
+DESCRIPTION:Furniture\, collectibles\, vehicles\, clothing and art.\nHours
+ : Hours not listed (Saturday\, December 12\, local to Atlanta).\nOriginal
+  listing (Craigslist Atlanta): https://www.craigslist.org/view/d/atlanta-
+ eclectic-finds-unique-treasures/1ce3M7L4nnWBUitK8qoxZi\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/9435a19d509bcaa7/\nConf
+ irm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9435a19d509bcaa7/
+END:VEVENT
+END:VCALENDAR

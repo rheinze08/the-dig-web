@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecf60b48a7250f60-2026-12-12@rheinze08.github.io
+DTSTAMP:20261210T014339Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:Two-Day Tempe Estate Sale: Furniture\, Holiday Décor\, Record Pla
+ yers & More
+LOCATION:1981 E Dava Dr\, Tempe\, AZ 85283
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 8 AM – 2 PM (Saturday\, December 12\, local to Phoenix).\nRun by Lind
+ en Estate Sales.\nOriginal listing (Craigslist Phoenix): https://www.crai
+ gslist.org/view/d/tempe-tempe-estate-sale-furniture/mkazCq3u7Xm2Ymiec3cDw
+ 6\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ecf
+ 60b48a7250f60/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ecf60b48a7250f60/
+END:VEVENT
+END:VCALENDAR

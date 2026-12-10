@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2939b2bb93cb82ab-2026-12-19@rheinze08.github.io
-DTSTAMP:20261208T223722Z
+DTSTAMP:20261210T014339Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Estate Sale hosted by Forever Treasures
 LOCATION:Mansfield\, TX 76063 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, December 19\, local to Dallas
- –Fort Worth).\nRun by Forever Treasures Estate Liquidators LLC.\nOrigin
- al listing (EstateSales.net): https://www.estatesales.net/TX/Mansfield/76
- 063/5186430\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
- b/sale/2939b2bb93cb82ab/\nConfirm the address and hours on the original l
- isting before you travel.
+DESCRIPTION:Floral dishes include plates\, teacups and a creamer. Other ph
+ otos show a kitchen hutch\, red armchair and rocking chair.\nHours: 9 AM 
+ – 4 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun by
+  Forever Treasures Estate Liquidators LLC.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/TX/Mansfield/76063/5186430\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/2939b2bb93cb82ab
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
 URL:https://rheinze08.github.io/the-dig-web/sale/2939b2bb93cb82ab/
 END:VEVENT
 END:VCALENDAR
