@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3ce7bb2acc7a00f8-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T180000Z
 DTEND:20261211T230000Z
-SUMMARY:Aurora Estate Sale – HUGE Die-Cast & Hot Wheels Collection\, Ant
- iques\, Tools & More! MORE PIC COMING
-LOCATION:17542 E Caspian Place\, Aurora\, CO 80013
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and toys & games.\n
- Hours: 11 AM – 4 PM (Friday\, December 11\, local to Denver).\nRun by E
- state Sale\, Professionals Of Colorado LLC.\nOriginal listing (EstateSale
- s.org): https://estatesales.org/estate-sales/co/aurora-/80013/aurora-esta
- te-sale-huge-diecast-2477562\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/3ce7bb2acc7a00f8/\nConfirm the address and hours 
- on the original listing before you travel.
+SUMMARY:Aurora 3-Day Estate Sale – Huge Die-Cast & Hot Wheels Collection
+ \, Antiques & More!
+LOCATION:Aurora\, CO 80013 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Bull and matador wall hangings\, three nesting tables with pic
+ ture tops\, and a painted birdhouse on a floral sofa.\nHours: 11 AM – 4
+  PM (Friday\, December 11\, local to Denver).\nRun by Estate Sale\, Profe
+ ssionals Of Colorado LLC.\nOriginal listing (EstateSales.org): https://es
+ tatesales.org/estate-sales/co/aurora/80013/huge-aurora-3day-estate-sale-2
+ 477562\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/3ce7bb2acc7a00f8/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3ce7bb2acc7a00f8/
 END:VEVENT
 END:VCALENDAR

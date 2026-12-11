@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c261b0777d2c321c-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
-SUMMARY:DELIGHTFUL DUNWOODY ESTATE
+SUMMARY:DELIGHTFUL DUNWOODY ESTATE WITH MID-CENTURY FURNITURE
 LOCATION:303 Dunbar Dr\, Dunwoody\, GA 30338
-DESCRIPTION:Hours: 10 AM – 3 PM (Saturday\, December 12\, local to Atlan
- ta).\nRun by B&B Estate Sales and Appraisals.\nOriginal listing (EstateSa
- les.org): https://estatesales.org/estate-sales/ga/dunwoody-/30338/delight
- ful-dunwoody-estate-2476912\nSale page on The Dig: https://rheinze08.gith
- ub.io/the-dig-web/sale/c261b0777d2c321c/\nConfirm the address and hours o
- n the original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and mid-century.\nHou
+ rs: 10 AM – 3 PM (Saturday\, December 12\, local to Atlanta).\nRun by B
+ &B Estate Sales and Appraisals.\nOriginal listing (EstateSales.org): http
+ s://estatesales.org/estate-sales/ga/dunwoody/30338/delightful-dunwoody-es
+ tate-with-midcentury-2476912\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/c261b0777d2c321c/\nConfirm the address and hours 
+ on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c261b0777d2c321c/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2331985b607bb400-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T140000Z
 DTEND:20261211T210000Z
 SUMMARY:Timberwood Park Estate Sale
-LOCATION:San Antonio\, TX 78260 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, art and antiques.\nHours: 8 AM 
- – 3 PM (Friday\, December 11\, local to San Antonio).\nOriginal listing
-  (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78260/5187
- 801\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/2
- 331985b607bb400/\nConfirm the address and hours on the original listing b
- efore you travel.
+LOCATION:26410 Adonis Dr\, San Antonio\, TX 78260
+DESCRIPTION:Stacks of novels cover two tables. Packaged Rudolph figures an
+ d holiday gift bags share a blue bin.\nHours: 8 AM – 3 PM (Friday\, Dec
+ ember 11\, local to San Antonio).\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/San-Antonio/78260/5187801\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/2331985b607bb400/\nConf
+ irm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2331985b607bb400/
 END:VEVENT
 END:VCALENDAR

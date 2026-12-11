@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8e5c1ae217cfd6cc-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T150000Z
 DTEND:20261211T230000Z
 SUMMARY:Estate sale
 LOCATION:Fort Worth\, TX 76107 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, clothing\, books and art.\nHours: 9 AM 
- – 5 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nRun by H
- elp Margaret Sale.\nOriginal listing (EstateSales.net): https://www.estat
- esales.net/TX/Fort-Worth/76107/5187195\nSale page on The Dig: https://rhe
- inze08.github.io/the-dig-web/sale/8e5c1ae217cfd6cc/\nConfirm the address 
- and hours on the original listing before you travel.
+DESCRIPTION:A religious icon\, two framed portraits and a landscape are sh
+ own with a bookcase and a white vase.\nHours: 9 AM – 5 PM (Friday\, Dec
+ ember 11\, local to Dallas–Fort Worth).\nRun by Help Margaret Sale.\nOr
+ iginal listing (EstateSales.net): https://www.estatesales.net/TX/Fort-Wor
+ th/76107/5187195\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/8e5c1ae217cfd6cc/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8e5c1ae217cfd6cc/
 END:VEVENT
 END:VCALENDAR

@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ad4cb2783172cd98-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
-DTSTART:20261212T160000Z
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T150000Z
 DTEND:20261212T210000Z
-SUMMARY:Dallas sale has Silver\, Lenox\, Spode\, Appliances\, etc
-LOCATION:Dallas\, TX 75244 (Address releases Thursday 9:00 AM)
+SUMMARY:North Dallas Estate Sale\, Antique Furniture\, Jewelry\, Silver\, 
+ Clocks & Workshop Tools
+LOCATION:4048 echo glen dr\, Dallas\, TX 75244
 DESCRIPTION:Silver-colored platters\, pedestal bowls and spoons share a ta
- ble with jewelry. A long brown coat hangs nearby.\nHours: 10 AM – 3 PM 
- (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by Mansfiel
- d Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales.
- org/estate-sales/tx/dallas-/75244/dallas-sale-has-silver-lenox-2477482\nS
- ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ad4cb27
- 83172cd98/\nConfirm the address and hours on the original listing before 
- you travel.
+ ble with jewelry. A long brown coat hangs nearby.\nHours: 9 AM – 3 PM (
+ Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by Mansfield
+  Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales.o
+ rg/estate-sales/tx/dallas-/75244/dallas-sale-has-silver-lenox-2477482\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/ad4cb278
+ 3172cd98/\nConfirm the address and hours on the original listing before y
+ ou travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ad4cb2783172cd98/
 END:VEVENT
 END:VCALENDAR

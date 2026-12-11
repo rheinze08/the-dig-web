@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:251949b0f6baf302-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
 SUMMARY:ELS Estate Sales ... Dbl Header Weekend Starting in Great Richards
  on Home!
 LOCATION:Richardson\, TX 75081 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Friday\, December 11\, local to Dallas
- –Fort Worth).\nRun by ELS Estate Sales.\nOriginal listing (EstateSales.
- net): https://www.estatesales.net/TX/Richardson/75081/5183190\nSale page 
- on The Dig: https://rheinze08.github.io/the-dig-web/sale/251949b0f6baf302
- /\nConfirm the address and hours on the original listing before you trave
- l.
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 10 A
+ M – 4 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nRun by
+  ELS Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Richardson/75081/5183190\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/251949b0f6baf302/\nConfirm the address 
+ and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/251949b0f6baf302/
 END:VEVENT
 END:VCALENDAR

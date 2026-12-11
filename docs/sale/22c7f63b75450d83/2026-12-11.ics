@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22c7f63b75450d83-2026-12-11@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261211T140000Z
+DTEND:20261211T200000Z
+SUMMARY:50% OFF FOR ONE DAY ONLY!!
+LOCATION:5249 Amhurst Drive\, Peachtree Corners\, GA 30092
+DESCRIPTION:Golf clubs stand in bags\, serving bowls cover a chest of draw
+ ers\, and two matching bookcases stand side by side.\nHours: 9 AM – 3 P
+ M (Friday\, December 11\, local to Atlanta).\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/GA/Peachtree-Corners/30092/5187459\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/22c7f6
+ 3b75450d83/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/22c7f63b75450d83/
+END:VEVENT
+END:VCALENDAR

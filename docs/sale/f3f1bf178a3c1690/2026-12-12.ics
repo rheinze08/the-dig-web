@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f3f1bf178a3c1690-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T133000Z
 DTEND:20261212T200000Z
 SUMMARY:Excellent Pasadena Estate Sale!!!!!
-LOCATION:1323 Chippawa Lane Pasadena TX 77504\, Pasadena\, TX 77504
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 7:30
-  AM – 2 PM (Saturday\, December 12\, local to Houston).\nOriginal listi
- ng (EstateSales.net): https://www.estatesales.net/TX/Pasadena/77504/51881
- 91\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f3
- f1bf178a3c1690/\nConfirm the address and hours on the original listing be
- fore you travel.
+LOCATION:1323 Chippawa Lane\, Pasadena\, TX 77504
+DESCRIPTION:A Kennedy-cover Saturday Evening Post\, LIFE publications\, tw
+ o Newsweek issues and a Lewis and Clark brochure are shown.\nHours: 7:30 
+ AM – 2 PM (Saturday\, December 12\, local to Houston).\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/TX/Pasadena/77504/518819
+ 1\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f3f
+ 1bf178a3c1690/\nConfirm the address and hours on the original listing bef
+ ore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f3f1bf178a3c1690/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:634619a6f4ddd418-2026-12-11@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Estate Sale Friday & Saturday
+LOCATION:827 N 86th Pl Scottsdale\, AZ 85257 United States near Roosevelt 
+ Cir & 86th Pl\, Scottsdale\, AZ
+DESCRIPTION:Hours: Opens 10 AM (Friday\, December 11\, local to Phoenix).\
+ nOriginal listing (Craigslist Phoenix): https://www.craigslist.org/view/d
+ /scottsdale-estate-sale-friday-saturday/8sUvRhn3fnoEUug2SSEJsk\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/634619a6f4ddd41
+ 8/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/634619a6f4ddd418/
+END:VEVENT
+END:VCALENDAR

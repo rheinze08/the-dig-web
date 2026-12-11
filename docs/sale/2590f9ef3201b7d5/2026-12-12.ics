@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2590f9ef3201b7d5-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T150000Z
+DTEND:20261212T190000Z
+SUMMARY:Final Warehouse Blowout Everything Under $100 It All Has to Go
+LOCATION:2014 Engelmohr st\, Houston\, TX 77054
+DESCRIPTION:Furniture\, vehicles\, kitchen\, clothing and art.\nHours: 9 A
+ M – 1 PM (Saturday\, December 12\, local to Houston).\nRun by Sharp Fam
+ ily Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/TX/Houston/77054/5188422\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/2590f9ef3201b7d5/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2590f9ef3201b7d5/
+END:VEVENT
+END:VCALENDAR

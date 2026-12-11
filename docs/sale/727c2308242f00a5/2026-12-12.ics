@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:727c2308242f00a5-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T140000Z
 DTEND:20261212T220000Z
 SUMMARY:Vintage Drive Estate/Garage Sale
 LOCATION:Round Rock\, TX 78664 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 8 AM – 4 PM (Saturday\, December 12\, local to Austin).\nRun by Blueb
- onnets & Lace Estate Sales.\nOriginal listing (EstateSales.net): https://
- www.estatesales.net/TX/Round-Rock/78664/5187549\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/727c2308242f00a5/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:A floral sectional faces a coffee table on a round rug. Other 
+ rooms hold suitcases\, handbags\, shoes and stacked towels.\nHours: 8 AM 
+ – 4 PM (Saturday\, December 12\, local to Austin).\nRun by Bluebonnets 
+ & Lace Estate Sales.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/Round-Rock/78664/5187549\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/727c2308242f00a5/\nConfirm the addres
+ s and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/727c2308242f00a5/
 END:VEVENT
 END:VCALENDAR

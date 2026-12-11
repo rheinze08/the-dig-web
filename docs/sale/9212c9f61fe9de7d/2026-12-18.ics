@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9212c9f61fe9de7d-2026-12-18@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:GILDED NEST IN BROOKHAVEN WITH FURNITURE\, HOUSEHOLDS\, DESIGNER S
+ HOES\, CLOTHES AND GYM EQUIPMENT!
+LOCATION:Atlanta\, GA 30319 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture and clothing.\nHours: 10 AM – 4 PM (Friday\, Decem
+ ber 18\, local to Atlanta).\nRun by Gilded Nest Estate Sales.\nOriginal l
+ isting (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30319/51
+ 88737\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /9212c9f61fe9de7d/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9212c9f61fe9de7d/
+END:VEVENT
+END:VCALENDAR

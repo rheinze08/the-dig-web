@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cf7aae66ba3515ad-2026-12-19@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Boerne
 LOCATION:Boerne\, TX 78015 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 3 PM (Saturday\, December 19\, local to San An
- tonio).\nRun by Southern Charm Estate Sales.\nOriginal listing (EstateSal
- es.net): https://www.estatesales.net/TX/Boerne/78015/5186841\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/cf7aae66ba3515ad/
- \nConfirm the address and hours on the original listing before you travel
- .
+DESCRIPTION:A storage chest sits at the foot of the bed. A framed seascape
+  hangs above a tall chest of drawers.\nHours: 9 AM – 3 PM (Saturday\, D
+ ecember 19\, local to San Antonio).\nRun by Southern Charm Estate Sales.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Boern
+ e/78015/5186841\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/cf7aae66ba3515ad/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cf7aae66ba3515ad/
 END:VEVENT
 END:VCALENDAR

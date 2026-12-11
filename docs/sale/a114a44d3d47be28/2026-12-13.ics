@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a114a44d3d47be28-2026-12-13@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:Missouri City Estate Sale
+LOCATION:Missouri City\, TX 77459 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vehicles and antiques.\nHours: 9 AM – 4 
+ PM (Sunday\, December 13\, local to Houston).\nRun by Exclusive Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Missouri-City/77459/5189040\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/a114a44d3d47be28/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a114a44d3d47be28/
+END:VEVENT
+END:VCALENDAR

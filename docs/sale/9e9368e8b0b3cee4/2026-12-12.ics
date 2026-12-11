@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9e9368e8b0b3cee4-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:75% OFF EVERYTHING ~MASSIVE Garland Estate Sale! FINAL DAY IS THIS
   SATURDAY FROM 9AM TO 4PM!
-LOCATION:Garland\, TX 75041 (Address releases Friday 9:00 AM)
+LOCATION:2316 English Cir\, Garland\, TX 75041
 DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
  s: 9 AM – 4 PM (Saturday\, December 12\, local to Dallas–Fort Worth).
- \nRun by DFW Estate Liquidators.\nOriginal listing (EstateSales.net): htt
- ps://www.estatesales.net/TX/Garland/75041/5184240\nSale page on The Dig: 
- https://rheinze08.github.io/the-dig-web/sale/9e9368e8b0b3cee4/\nConfirm t
- he address and hours on the original listing before you travel.
+ \nRun by DFW ESTATE LIQUIDATORS.\nOriginal listing (EstateSales.org): htt
+ ps://estatesales.org/estate-sales/tx/garland/75041/75-off-everything-mass
+ ive-garland-2477138\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/9e9368e8b0b3cee4/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/9e9368e8b0b3cee4/
 END:VEVENT
 END:VCALENDAR

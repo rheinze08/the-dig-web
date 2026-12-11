@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:275c60e8bb27bb2d-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T160000Z
 DTEND:20261212T220000Z
 SUMMARY:The Estate Sale of the Year — Lago Vista’s Hidden Treasures Un
  locked!
-LOCATION:Lago Vista\, TX 78645 (Address releases Thursday 9:00 AM)
+LOCATION:4008 Rockwood Dr\, Lago Vista\, TX 78645
 DESCRIPTION:Collectibles and vehicles.\nHours: 10 AM – 4 PM (Saturday\, 
  December 12\, local to Austin).\nRun by My Estate To Liquidate.\nOriginal
-  listing (EstateSales.net): https://www.estatesales.net/TX/Leander/78645/
- 5182818\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
- le/275c60e8bb27bb2d/\nConfirm the address and hours on the original listi
- ng before you travel.
+  listing (Craigslist Austin): https://www.craigslist.org/view/d/leander-h
+ uge-estate-sale-man-cave-jet/uLCVmvXdnmidMtHrHpWqbX\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/275c60e8bb27bb2d/\nConfirm
+  the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/275c60e8bb27bb2d/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f0e9ddbc9e189764-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T140000Z
 DTEND:20261211T230000Z
 SUMMARY:Hunter's Creek Lane Estate Sale
 LOCATION:6719 Hunter's Creek Lane\, Baytown\, TX 77521
-DESCRIPTION:Furniture\, antiques and lamps.\nHours: 8 AM – 5 PM (Friday\
- , December 11\, local to Houston).\nRun by K. Hester Estate Sales.\nOrigi
- nal listing (EstateSales.org): https://estatesales.org/estate-sales/tx/ba
- ytown/77521/very-large-4-day-estate-2476569\nSale page on The Dig: https:
- //rheinze08.github.io/the-dig-web/sale/f0e9ddbc9e189764/\nConfirm the add
- ress and hours on the original listing before you travel.
+DESCRIPTION:Hours: 8 AM – 5 PM (Friday\, December 11\, local to Houston)
+ .\nRun by K. Hester Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Baytown/77521/5180571\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/f0e9ddbc9e189764/\nConfirm 
+ the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f0e9ddbc9e189764/
 END:VEVENT
 END:VCALENDAR

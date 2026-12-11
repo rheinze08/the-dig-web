@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74cd7760c1160543-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
+SUMMARY:SAGE PATINA Presents: Southwestern Splendor at Robson Ranch: An Ar
+ tful Blend of Timeless Finds
+LOCATION:10205 Soriano St\, Denton\, TX 76207
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and clothing.\nHour
+ s: 10 AM – 4 PM (Saturday\, December 12\, local to Dallas–Fort Worth)
+ .\nRun by Sage Patina Estate Sales.\nOriginal listing (EstateSales.org): 
+ https://estatesales.org/estate-sales/tx/denton/76207/sage-patina-presents
+ -southwestern-splendor-2475027\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/74cd7760c1160543/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/74cd7760c1160543/
+END:VEVENT
+END:VCALENDAR

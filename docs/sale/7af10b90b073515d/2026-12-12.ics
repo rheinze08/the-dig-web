@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7af10b90b073515d-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
+SUMMARY:TOYS 4 TOTS & Treasures 4 XMAS
+LOCATION:Conyers\, GA 30013 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, books and toys & games.\nHours: 11 AM 
+ – 6 PM (Saturday\, December 12\, local to Atlanta).\nRun by Stitches an
+ d Riches.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/GA/Conyers/30013/5188899\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/7af10b90b073515d/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7af10b90b073515d/
+END:VEVENT
+END:VCALENDAR

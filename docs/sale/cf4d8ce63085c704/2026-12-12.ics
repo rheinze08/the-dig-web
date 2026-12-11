@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf4d8ce63085c704-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate Sale
+LOCATION:4221 Longleaf Ln\, Fort Worth\, TX
+DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and clothing.\nH
+ ours: Opens 9 AM (Saturday\, December 12\, local to Dallas–Fort Worth).
+ \nOriginal listing (Craigslist Dallas / Fort Worth): https://www.craigsli
+ st.org/view/d/fort-worth-estate-sale/sz1rewF9ue8CSKvyAfG1jT\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/cf4d8ce63085c704/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/cf4d8ce63085c704/
+END:VEVENT
+END:VCALENDAR

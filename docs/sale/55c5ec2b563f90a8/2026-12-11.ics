@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:55c5ec2b563f90a8-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T180000Z
 DTEND:20261211T230000Z
 SUMMARY:All mile high estates
 LOCATION:Littleton\, CO 80127 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Collectibles\, clothing\, electronics and christmas decor.\nHo
- urs: 11 AM – 4 PM (Friday\, December 11\, local to Denver).\nRun by All
-  Mile High Estates.\nOriginal listing (EstateSales.org): https://estatesa
- les.org/estate-sales/co/littleton-/80127/all-mile-high-estates-2477703\nS
- ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/55c5ec2
- b563f90a8/\nConfirm the address and hours on the original listing before 
- you travel.
+DESCRIPTION:An upholstered footstool sits in front of a patterned rug. A c
+ lothes iron shares a shelf with carpet foam and cleaners.\nHours: 11 AM 
+ – 4 PM (Friday\, December 11\, local to Denver).\nRun by All Mile High 
+ Estates LLC.\nOriginal listing (EstateSales.org): https://estatesales.org
+ /estate-sales/co/littleton-/80127/all-mile-high-estates-2477703\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/55c5ec2b563f90
+ a8/\nConfirm the address and hours on the original listing before you tra
+ vel.
 URL:https://rheinze08.github.io/the-dig-web/sale/55c5ec2b563f90a8/
 END:VEVENT
 END:VCALENDAR

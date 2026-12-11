@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fcab5abd81940871-2026-12-20@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261220T150000Z
 DTEND:20261220T190000Z
 SUMMARY:McCormick Ranch- Shop Till You Drop
 LOCATION:Scottsdale\, AZ 85258 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 8 AM – 12 PM (Sunday\, December 20\, local to Phoenix
- ).\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sc
- ottsdale/85258/5183952\nSale page on The Dig: https://rheinze08.github.io
- /the-dig-web/sale/fcab5abd81940871/\nConfirm the address and hours on the
-  original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and lamps.\nHours
+ : 8 AM – 12 PM (Sunday\, December 20\, local to Phoenix).\nOriginal lis
+ ting (EstateSales.net): https://www.estatesales.net/AZ/Scottsdale/85258/5
+ 183952\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/fcab5abd81940871/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/fcab5abd81940871/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c92eac651cc13b62-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T150000Z
 DTEND:20261212T210000Z
 SUMMARY:NYM in Arlington
-LOCATION:Arlington\, TX 76006 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen and clothing.\nHours: 9 AM – 3 PM (Satur
- day\, December 12\, local to Dallas–Fort Worth).\nRun by Not Your Mama'
- s Estate Liquidators L.l.c..\nOriginal listing (EstateSales.net): https:/
- /www.estatesales.net/TX/Arlington/76006/5184600\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/c92eac651cc13b62/\nConfirm the
-  address and hours on the original listing before you travel.
+LOCATION:2705 Crystal Circle\, Arlington\, TX 76006
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 9 AM
+  – 3 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun b
+ y Not Your Mama's Estate Liquidators L.l.c..\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/Arlington/76006/5184600\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/c92eac651cc13b
+ 62/\nConfirm the address and hours on the original listing before you tra
+ vel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c92eac651cc13b62/
 END:VEVENT
 END:VCALENDAR

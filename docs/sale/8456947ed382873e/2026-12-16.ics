@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8456947ed382873e-2026-12-16@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261216T140000Z
 DTEND:20261216T220000Z
 SUMMARY:Huge sale in The Colony
 LOCATION:The Colony\, TX 75056 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, art and lamps.\nHours: 8 AM – 4 P
- M (Wednesday\, December 16\, local to Dallas–Fort Worth).\nRun by Mike'
- s Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/TX/The-Colony/75056/5178264\nSale page on The Dig: https://rheinz
- e08.github.io/the-dig-web/sale/8456947ed382873e/\nConfirm the address and
-  hours on the original listing before you travel.
+DESCRIPTION:Framed pictures show a barn among green hills\, a bridge\, ora
+ nge fields and a road curving past trees.\nHours: 8 AM – 4 PM (Wednesda
+ y\, December 16\, local to Dallas–Fort Worth).\nRun by Mike's Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ The-Colony/75056/5178264\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/8456947ed382873e/\nConfirm the address and hours on t
+ he original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8456947ed382873e/
 END:VEVENT
 END:VCALENDAR

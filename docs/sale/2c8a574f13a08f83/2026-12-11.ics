@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2c8a574f13a08f83-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T150000Z
 DTEND:20261211T230000Z
 SUMMARY:Packed Estate Sale!
-LOCATION:Southlake\, TX 76092 (Address releases Thursday 9:00 AM)
+LOCATION:2401 Crooked Ln\, Southlake\, TX 76092
 DESCRIPTION:An Atari console\, joysticks and game cartridges are on displa
  y\, along with boxed Star Wars figures and stuffed animals.\nHours: 9 AM 
  – 5 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nRun by T
- riguytreasures.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/TX/Southlake/76092/5186523\nSale page on The Dig: https://rheinze
- 08.github.io/the-dig-web/sale/2c8a574f13a08f83/\nConfirm the address and 
- hours on the original listing before you travel.
+ riguytreasures.\nOriginal listing (EstateSales.org): https://estatesales.
+ org/estate-sales/tx/southlake-/76092/packed-estate-sale-everything-must-2
+ 477886\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/2c8a574f13a08f83/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2c8a574f13a08f83/
 END:VEVENT
 END:VCALENDAR

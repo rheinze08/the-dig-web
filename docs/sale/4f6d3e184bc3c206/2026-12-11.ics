@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4f6d3e184bc3c206-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
 SUMMARY:One-Day Sun City Estate Sale | Furniture\, Kitchen Appliances & To
  ols
 LOCATION:9715 W Spanish Moss Ln\, Sun City\, AZ 85373
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 8 AM
-  – 2 PM (Friday\, December 11\, local to Phoenix).\nRun by Linden Estat
- e Sales.\nOriginal listing (Craigslist Phoenix): https://www.craigslist.o
- rg/view/d/peoria-sun-city-estate-sale-furniture/4du9HpS98zhM4s4hHuo3tG\nS
- ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/4f6d3e1
- 84bc3c206/\nConfirm the address and hours on the original listing before 
- you travel.
+DESCRIPTION:Photos show a striped loveseat\, blue armchair\, stand mixer\,
+  saucepans\, sneakers and rolling luggage.\nHours: 8 AM – 2 PM (Friday\
+ , December 11\, local to Phoenix).\nRun by Linden Estate Sales.\nOriginal
+  listing (Craigslist Phoenix): https://www.craigslist.org/view/d/peoria-s
+ un-city-estate-sale-furniture/4du9HpS98zhM4s4hHuo3tG\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/4f6d3e184bc3c206/\nConfir
+ m the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4f6d3e184bc3c206/
 END:VEVENT
 END:VCALENDAR

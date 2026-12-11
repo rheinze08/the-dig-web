@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d86748e64216922f-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T150000Z
+DTEND:20261212T180000Z
+SUMMARY:Joan and Marty’s Estate Sale
+LOCATION:19831 N Alta Loma\, Sun City West\, AZ 85375
+DESCRIPTION:Teal dishes and glasses fill a counter. Tables hold painted pl
+ atters\, vases\, nesting bowls and a fluted baking dish.\nHours: 8 AM –
+  11 AM (Saturday\, December 12\, local to Phoenix).\nRun by Joan and Mart
+ y's Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/AZ/Sun-City-West/85375/5179785\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/d86748e64216922f/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d86748e64216922f/
+END:VEVENT
+END:VCALENDAR

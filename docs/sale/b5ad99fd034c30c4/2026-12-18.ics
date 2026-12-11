@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5ad99fd034c30c4-2026-12-18@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:EstateHound in Southlake: Vintage Electronics\, Medical\, Powered 
+ Wheelchair\, Watch Parts
+LOCATION:Southlake\, TX 76092 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, electronics and toys & games.\nHours: 9 AM – 3 P
+ M (Friday\, December 18\, local to Dallas–Fort Worth).\nRun by EstateHo
+ und LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /TX/Southlake/76092/5189463\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/b5ad99fd034c30c4/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b5ad99fd034c30c4/
+END:VEVENT
+END:VCALENDAR

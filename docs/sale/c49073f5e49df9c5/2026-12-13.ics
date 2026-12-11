@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c49073f5e49df9c5-2026-12-13@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:GRANDMA'S ATTIC & MORE
+LOCATION:27107 AUTUMN SPRING\, Boerne\, TX 78006
+DESCRIPTION:Hours: 9 AM – 4 PM (Sunday\, December 13\, local to San Anto
+ nio).\nRun by From Trash To Treasure.\nOriginal listing (EstateSales.net)
+ : https://www.estatesales.net/TX/Boerne/78006/5189226\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/c49073f5e49df9c5/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c49073f5e49df9c5/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:786c4a282e6aa377-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T140000Z
+DTEND:20261212T100000Z
+SUMMARY:Huge Offer-Only Estate Sale: Antiques\, British Pub Signs\, Art\, 
+ Furniture
+LOCATION:4714 Shavano Oak\, San Antonio\, TX 78249
+DESCRIPTION:Furniture\, art and antiques.\nHours: 8 AM – 4 AM (Saturday\
+ , December 12\, local to San Antonio).\nOriginal listing (EstateSales.org
+ ): https://estatesales.org/estate-sales/tx/san-antonio/78249/huge-offeron
+ ly-estate-sale-antiques-2477855\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/786c4a282e6aa377/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/786c4a282e6aa377/
+END:VEVENT
+END:VCALENDAR

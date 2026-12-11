@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:055046bbe745c49b-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Estate Sale
-LOCATION:Houston\, TX 77007 (Address releases Thursday 9:00 AM)
+LOCATION:815 Yale St\, Houston\, TX 77007
 DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
  .\nHours: 9 AM – 4 PM (Saturday\, December 12\, local to Houston).\nOri
  ginal listing (EstateSales.net): https://www.estatesales.net/TX/Houston/7

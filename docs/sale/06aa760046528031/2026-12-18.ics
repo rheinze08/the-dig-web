@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:06aa760046528031-2026-12-18@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261218T160000Z
 DTEND:20261218T210000Z
 SUMMARY:Grasons of SE Aurora: Estate Sale – Vintage Electronics\, Collec
@@ -13,10 +13,11 @@ SUMMARY:Grasons of SE Aurora: Estate Sale – Vintage Electronics\, Collec
 LOCATION:Denver\, CO 80237 (Address releases Wednesday 9:00 AM)
 DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
  en.\nHours: 9 AM – 2 PM (Friday\, December 18\, local to Denver).\nRun 
- by Grasons Of Southeast Aurora\, CO.\nOriginal listing (EstateSales.net):
-  https://www.estatesales.net/CO/Denver/80237/5187618\nSale page on The Di
- g: https://rheinze08.github.io/the-dig-web/sale/06aa760046528031/\nConfir
- m the address and hours on the original listing before you travel.
+ by Grasons Of Southeast Aurora\, CO.\nOriginal listing (EstateSales.org):
+  https://estatesales.org/estate-sales/co/denver/80237/grasons-of-se-auror
+ a-last-2477604\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/06aa760046528031/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/06aa760046528031/
 END:VEVENT
 END:VCALENDAR

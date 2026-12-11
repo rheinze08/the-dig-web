@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3cd1e08300fe3a61-2026-12-11@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261211T140000Z
+DTEND:20261211T090000Z
+SUMMARY:Living Estate Sale -Lots of Antique furniture & Collectibles
+LOCATION:1911 Galahad Ln\, Arlington\, TX 76014
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and antiques.\nHour
+ s: 8 AM – 3 AM (Friday\, December 11\, local to Dallas–Fort Worth).\n
+ Original listing (EstateSales.org): https://estatesales.org/estate-sales/
+ tx/arlington/76014/living-estate-sale-lots-of-2477872\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/3cd1e08300fe3a61/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3cd1e08300fe3a61/
+END:VEVENT
+END:VCALENDAR

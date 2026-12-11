@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d62f021aa9b0d8a-2026-12-13@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Moving Estate Sale! Everything has to go!
+LOCATION:1544 E Weldona Way\, Superior\, CO
+DESCRIPTION:Furniture\, clothing\, art\, rugs and lamps.\nHours: Opens 9 A
+ M (Sunday\, December 13\, local to Denver).\nOriginal listing (Craigslist
+  Denver): https://www.craigslist.org/view/d/louisville-moving-estate-sale
+ /i7N4dGBZXRLxubr1EyXrRb\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/7d62f021aa9b0d8a/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7d62f021aa9b0d8a/
+END:VEVENT
+END:VCALENDAR

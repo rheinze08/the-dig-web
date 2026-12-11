@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5649f6783bab979-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate Sale Sat 8 AM\, Shavano Park: Antiques\, Breweriana\, Art\,
+  Furniture
+LOCATION:4714 shavano oak\, Shavano Park\, TX
+DESCRIPTION:Furniture\, collectibles\, art and antiques.\nHours: Opens 8 A
+ M (Saturday\, December 12\, local to San Antonio).\nOriginal listing (Cra
+ igslist San Antonio): https://www.craigslist.org/view/d/san-antonio-estat
+ e-sale-sat-am-shavano/xsPRz83nKAPRr8Gm6A5tzU\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/c5649f6783bab979/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c5649f6783bab979/
+END:VEVENT
+END:VCALENDAR

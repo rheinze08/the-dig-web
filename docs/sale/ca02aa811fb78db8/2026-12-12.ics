@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca02aa811fb78db8-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
+SUMMARY:C2 Estate Sales
+LOCATION:3717 Legendary Lane\, Plano\, TX 75023
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, December 12\, local to Dalla
+ s–Fort Worth).\nRun by C2 Estate Sales.\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/TX/Plano/75023/5189385\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/ca02aa811fb78db8/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ca02aa811fb78db8/
+END:VEVENT
+END:VCALENDAR

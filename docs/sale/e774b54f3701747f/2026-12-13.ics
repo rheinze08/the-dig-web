@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e774b54f3701747f-2026-12-13@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261213T180000Z
 DTEND:20261213T220000Z
 SUMMARY:Help Me Ronda Finishes the Year in North Dallas with a BANG!
 LOCATION:Dallas\, TX 75230 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 12 PM – 4 PM (Sunday\, December 13\, local to Dallas
- –Fort Worth).\nRun by Help Me Ronda.\nOriginal listing (EstateSales.net
- ): https://www.estatesales.net/TX/Dallas/75230/5184612\nSale page on The 
- Dig: https://rheinze08.github.io/the-dig-web/sale/e774b54f3701747f/\nConf
- irm the address and hours on the original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and books.\nHours: 12
+  PM – 4 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\nRun 
+ by Help Me Ronda.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/TX/Dallas/75230/5184612\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/e774b54f3701747f/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e774b54f3701747f/
 END:VEVENT
 END:VCALENDAR

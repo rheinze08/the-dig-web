@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a8275f0f9fa3e389-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Yesterday's treasures
-LOCATION:Universal City\, TX 78148 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and christmas decor.\nH
- ours: 9 AM – 4 PM (Saturday\, December 12\, local to San Antonio).\nRun
-  by The Southern Lady.\nOriginal listing (EstateSales.net): https://www.e
- statesales.net/TX/Universal-City/78148/5187171\nSale page on The Dig: htt
- ps://rheinze08.github.io/the-dig-web/sale/a8275f0f9fa3e389/\nConfirm the 
- address and hours on the original listing before you travel.
+LOCATION:122 Wayne dr\, Universal City\, TX 78148
+DESCRIPTION:Photos show a blue E. Smith 22 Cowboys jersey\, an ornate mirr
+ or\, remote controls\, stemware\, mugs and plates.\nHours: 9 AM – 4 PM 
+ (Saturday\, December 12\, local to San Antonio).\nRun by The Southern Lad
+ y.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Un
+ iversal-City/78148/5187171\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/a8275f0f9fa3e389/\nConfirm the address and hours on
+  the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a8275f0f9fa3e389/
 END:VEVENT
 END:VCALENDAR

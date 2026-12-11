@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b0f14a3ab4c11bc8-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
-DTSTART:20261212T150000Z
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T151500Z
 DTEND:20261212T210000Z
 SUMMARY:San Antonio Home for the Holidays Estate Sale- Christmas\, Clothes
  \, Collectibles & More!
 LOCATION:San Antonio\, TX 78253 (Address releases Thursday 9:00 AM)
 DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
- s: 9 AM – 3 PM (Saturday\, December 12\, local to San Antonio).\nRun by
-  Odell Estate Sales & Liquidation.\nOriginal listing (EstateSales.org): h
- ttps://estatesales.org/estate-sales/tx/san-antonio/78253/san-antonio-home
- -for-the-2477095\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/b0f14a3ab4c11bc8/\nConfirm the address and hours on the origi
- nal listing before you travel.
+ s: 9:15 AM – 3 PM (Saturday\, December 12\, local to San Antonio).\nRun
+  by Odell Estate Sales & Liquidation.\nOriginal listing (EstateSales.org)
+ : https://estatesales.org/estate-sales/tx/san-antonio/78253/san-antonio-h
+ ome-for-the-2477095\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/b0f14a3ab4c11bc8/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b0f14a3ab4c11bc8/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0e6acbd182dab91f-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
 SUMMARY:Southern Charm in Alpharetta!
-LOCATION:Alpharetta\, GA 30022 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture and electronics.\nHours: 10 AM – 5 PM (Friday\, De
- cember 11\, local to Atlanta).\nRun by Southern Charm Estate Sales.\nOrig
- inal listing (EstateSales.net): https://www.estatesales.net/GA/Alpharetta
- /30022/5184375\nSale page on The Dig: https://rheinze08.github.io/the-dig
- -web/sale/0e6acbd182dab91f/\nConfirm the address and hours on the origina
- l listing before you travel.
+LOCATION:350 Jenny Lind Lane\, Alpharetta\, GA 30022
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 10 AM – 5 PM (Friday\, December 11\, local to Atlanta).\nRun by Sout
+ hern Charm Estate Sales.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/GA/Alpharetta/30022/5184375\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/0e6acbd182dab91f/\nConfirm the ad
+ dress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0e6acbd182dab91f/
 END:VEVENT
 END:VCALENDAR

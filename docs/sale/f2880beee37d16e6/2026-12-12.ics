@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f2880beee37d16e6-2026-12-12@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:Mid-Century Chandler Estate Sale
-LOCATION:Chandler\, AZ 85224 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
- en.\nHours: 8 AM – 1 PM (Saturday\, December 12\, local to Phoenix).\nR
- un by Blue Barn Estate Sales.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/AZ/Chandler/85224/5142696\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/\nConfirm the
-  address and hours on the original listing before you travel.
+LOCATION:1207 W. Tulsa St.\, Chandler\, AZ 85224
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 8 AM – 1 PM (Saturday\, December 12\, local to Phoenix).\nRun
+  by Blue Barn Estate Sales.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/AZ/Chandler/85224/5142696\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/\nConfirm the a
+ ddress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/
 END:VEVENT
 END:VCALENDAR

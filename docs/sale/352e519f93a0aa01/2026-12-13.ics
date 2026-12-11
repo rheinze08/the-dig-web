@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:352e519f93a0aa01-2026-12-13@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261213T160000Z
+DTEND:20261213T210000Z
+SUMMARY:Something for Everyone
+LOCATION:10939 Moline Street\, Commerce City\, CO 80640
+DESCRIPTION:Furniture\, clothing\, art\, antiques and christmas decor.\nHo
+ urs: 9 AM – 2 PM (Sunday\, December 13\, local to Denver).\nRun by Vint
+ age Vixens Estate Services.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/CO/Commerce-City/80640/5189511\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/352e519f93a0aa01/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/352e519f93a0aa01/
+END:VEVENT
+END:VCALENDAR

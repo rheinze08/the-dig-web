@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:72f473d42d745ec1-2026-12-13@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261213T150000Z
 DTEND:20261213T200000Z
 SUMMARY:Kessler Park Estate Sale
-LOCATION:Dallas\, TX 75208 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture and rugs.\nHours: 9 AM – 2 PM (Sunday\, De
- cember 13\, local to Dallas–Fort Worth).\nRun by Pranton Estate Sales.\
- nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Dalla
- s/75208/5187030\nSale page on The Dig: https://rheinze08.github.io/the-di
- g-web/sale/72f473d42d745ec1/\nConfirm the address and hours on the origin
- al listing before you travel.
+LOCATION:Dallas\, TX 75208 (Address releases Friday 9:00 AM)
+DESCRIPTION:A dining table with green placemats\, cross-back chairs and a 
+ padded bench sits on a patterned rug.\nHours: 9 AM – 2 PM (Sunday\, Dec
+ ember 13\, local to Dallas–Fort Worth).\nRun by Pranton Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Dallas
+ /75208/5187030\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/72f473d42d745ec1/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/72f473d42d745ec1/
 END:VEVENT
 END:VCALENDAR

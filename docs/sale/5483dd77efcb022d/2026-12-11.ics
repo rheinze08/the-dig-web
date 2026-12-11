@@ -5,20 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5483dd77efcb022d-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T160000Z
 DTEND:20261211T200000Z
-SUMMARY:ESTATE IN TIME® -The Extraordinary\, the Unexpected & the Downrig
- ht Fabulous! An Eclectic Estate Sale
-LOCATION:Scottsdale\, AZ 85255 (Address releases Wednesday 9:00 AM)
+SUMMARY:ESTATE IN TIME® -25% OFF * FRI-The Extraordinary\, the Unexpected
+  & the Downright Fabulous!
+LOCATION:23818 N. 74th Place\, Scottsdale\, AZ 85255
 DESCRIPTION:A bison sculpture stands on a base\, and a glass-front cabinet
   holds animal figurines beside a carved chest.\nHours: 9 AM – 1 PM (Fri
  day\, December 11\, local to Phoenix).\nRun by An Estate In Time\, LLC.\n
  Original listing (EstateSales.org): https://estatesales.org/estate-sales/
- az/scottsdale/85255/estate-in-time-the-extraordinary-2476770\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/5483dd77efcb022d/
- \nConfirm the address and hours on the original listing before you travel
- .
+ az/scottsdale/85255/estate-in-time-25-off-2476770\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/5483dd77efcb022d/\nConfirm t
+ he address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5483dd77efcb022d/
 END:VEVENT
 END:VCALENDAR

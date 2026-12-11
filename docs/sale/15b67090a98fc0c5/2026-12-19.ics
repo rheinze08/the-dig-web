@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15b67090a98fc0c5-2026-12-19@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261219T140000Z
+DTEND:20261219T220000Z
+SUMMARY:Estate Sale ...Collectibles\, Antiques \,Vintage\, Tools & MUCH Mo
+ re by Get Rid of It.. Estate Services
+LOCATION:Friendswood\, TX 77546 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 8 AM – 4 PM (Saturday\, December 19\, local to Houston).\nRun
+  by Get Rid Of It.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Friendswood/77546/5188587\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/15b67090a98fc0c5/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/15b67090a98fc0c5/
+END:VEVENT
+END:VCALENDAR

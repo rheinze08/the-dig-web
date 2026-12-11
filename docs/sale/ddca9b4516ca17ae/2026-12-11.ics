@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddca9b4516ca17ae-2026-12-11@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:Garland Liquidation and 7 other Estate Sales - Everything Must Go!
+LOCATION:1301 Custer #706 (Directly behind the Tee Time Bar\, Plano\, TX 7
+ 5075
+DESCRIPTION:Jewelry and clothing.\nHours: 9 AM – 3 PM (Friday\, December
+  11\, local to Dallas–Fort Worth).\nRun by Consignment Crush Estate Sal
+ es.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
+ ales/tx/plano/75075/garland-liquidation-and-7-other-2471471\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/ddca9b4516ca17ae/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ddca9b4516ca17ae/
+END:VEVENT
+END:VCALENDAR

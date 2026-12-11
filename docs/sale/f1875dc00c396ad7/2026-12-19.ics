@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1875dc00c396ad7-2026-12-19@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hidden Gem Estate Sale
+LOCATION:2208 Buttercup\, Richardson\, TX
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and art.\nHours: 
+ Opens 9 AM (Saturday\, December 19\, local to Dallas–Fort Worth).\nOrig
+ inal listing (Craigslist Dallas / Fort Worth): https://www.craigslist.org
+ /view/d/richardson-hidden-gem-estate-sale/wqKGXa8hzMpNT3Wpv5qaWG\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/f1875dc00c396
+ ad7/\nConfirm the address and hours on the original listing before you tr
+ avel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f1875dc00c396ad7/
+END:VEVENT
+END:VCALENDAR

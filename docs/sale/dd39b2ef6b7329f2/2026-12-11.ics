@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dd39b2ef6b7329f2-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T150000Z
 DTEND:20261211T200000Z
 SUMMARY:12 Clarendon - Avondale Estate Sale
-LOCATION:Avondale Estates\, GA 30002 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, antiques and lamps.\nHours: 10 AM – 3 PM
-  (Friday\, December 11\, local to Atlanta).\nOriginal listing (EstateSale
- s.net): https://www.estatesales.net/GA/Avondale-Estates/30002/5186790\nSa
- le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/dd39b2ef
- 6b7329f2/\nConfirm the address and hours on the original listing before y
- ou travel.
+LOCATION:12 Clarendon Avenue\, Avondale Estates\, GA 30002
+DESCRIPTION:A hat with a black bow sits on a striped hatbox. Other photos 
+ show a floral pitcher\, rose vase\, bowl and decanter.\nHours: 10 AM – 
+ 3 PM (Friday\, December 11\, local to Atlanta).\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/GA/Avondale-Estates/30002/5186790
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/dd39
+ b2ef6b7329f2/\nConfirm the address and hours on the original listing befo
+ re you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/dd39b2ef6b7329f2/
 END:VEVENT
 END:VCALENDAR

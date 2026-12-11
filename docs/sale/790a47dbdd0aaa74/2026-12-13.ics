@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:790a47dbdd0aaa74-2026-12-13@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261213T180000Z
 DTEND:20261213T220000Z
 SUMMARY:Just in Time for the Holidays-Yamaha Baby Grand\, Stunning Home & 
  Patio Furnishings & Fine Jewelry!
-LOCATION:Dallas\, TX 75230 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture and jewelry.\nHours: 12 PM – 4 PM (Sunday\, Decemb
- er 13\, local to Dallas–Fort Worth).\nRun by Highland Park Market - Fin
- e Estate Sales and Pre-Demolition Sales.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/TX/Dallas/75230/5184330\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/790a47dbdd0aaa74/\nCo
- nfirm the address and hours on the original listing before you travel.
+LOCATION:6931 Azalea Lane\, Dallas\, TX 75230
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 12 PM – 4 PM (Sunday\, December 13\, local to Dallas–Fort Worth)
+ .\nRun by Highland Park Market - Fine Estate Sales and Pre-Demolition Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/D
+ allas/75230/5184330\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/790a47dbdd0aaa74/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/790a47dbdd0aaa74/
 END:VEVENT
 END:VCALENDAR

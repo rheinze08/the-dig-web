@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13c762e2ccc45e3d-2026-12-14@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261214T153000Z
+DTEND:20261214T220000Z
+SUMMARY:Furniture\, Antiques\, Swatch Collections and More!
+LOCATION:Peachtree Corners\, GA 30092 (Address releases Friday 9:00 AM)
+DESCRIPTION:A dark sectional and armchair have pale piping and patterned p
+ illows. A black TV stand has sliding doors.\nHours: 10:30 AM – 5 PM (Mo
+ nday\, December 14\, local to Atlanta).\nRun by Dunwoody Estate Treasures
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Pea
+ chtree-Corners/30092/5150499\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/13c762e2ccc45e3d/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/13c762e2ccc45e3d/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3870f94f6fe3db9c-2026-12-18@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261218T160000Z
 DTEND:20261218T200000Z
 SUMMARY:The Collectors Estate Sale Round 2! Packed with new treasures!
 LOCATION:Richardson\, TX 75080 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Collectibles and clothing.\nHours: 10 AM – 2 PM (Friday\, De
- cember 18\, local to Dallas–Fort Worth).\nRun by Estate Sales Dfw.\nOri
- ginal listing (EstateSales.net): https://www.estatesales.net/TX/Richardso
- n/75080/5185263\nSale page on The Dig: https://rheinze08.github.io/the-di
- g-web/sale/3870f94f6fe3db9c/\nConfirm the address and hours on the origin
- al listing before you travel.
+DESCRIPTION:Collectibles\, kitchen\, clothing\, china and antiques.\nHours
+ : 10 AM – 2 PM (Friday\, December 18\, local to Dallas–Fort Worth).\n
+ Run by Estate Sales Dfw.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/TX/Richardson/75080/5185263\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/3870f94f6fe3db9c/\nConfirm the ad
+ dress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3870f94f6fe3db9c/
 END:VEVENT
 END:VCALENDAR

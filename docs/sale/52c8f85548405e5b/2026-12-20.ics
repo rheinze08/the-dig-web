@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:52c8f85548405e5b-2026-12-20@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261220T170000Z
+DTEND:20261220T220000Z
+SUMMARY:T & A ( Tools and Accessories)
+LOCATION:Fort Worth\, TX 76111 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Golf clubs stand in bags beside garden rakes. Other photos sho
+ w a leaf blower\, a red air compressor and a chalkboard.\nHours: 11 AM 
+ – 4 PM (Sunday\, December 20\, local to Dallas–Fort Worth).\nRun by E
+ azy Breezy Estate Liquidators.\nOriginal listing (EstateSales.net): https
+ ://www.estatesales.net/TX/Fort-Worth/76111/5186355\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/52c8f85548405e5b/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/52c8f85548405e5b/
+END:VEVENT
+END:VCALENDAR

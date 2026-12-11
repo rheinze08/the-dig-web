@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3230b87f2318354a-2026-12-12@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART:20261212T150000Z
+DTEND:20261212T200000Z
+SUMMARY:Huge Luxurious Estate Sale
+LOCATION:12499 W Bajada rd\, Peoria\, AZ 85383
+DESCRIPTION:Furniture.\nHours: 8 AM – 1 PM (Saturday\, December 12\, loc
+ al to Phoenix).\nRun by Lily's Treasure Estate Sales.\nOriginal listing (
+ EstateSales.net): https://www.estatesales.net/AZ/Peoria/85383/5188971\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/3230b87f
+ 2318354a/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3230b87f2318354a/
+END:VEVENT
+END:VCALENDAR

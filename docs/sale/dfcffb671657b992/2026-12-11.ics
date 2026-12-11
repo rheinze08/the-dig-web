@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dfcffb671657b992-2026-12-11@rheinze08.github.io
-DTSTAMP:20261210T014339Z
+DTSTAMP:20261211T044436Z
 DTSTART:20261211T150000Z
 DTEND:20261211T200000Z
 SUMMARY:Nice things\, good prices
 LOCATION:12447 W Marble Dr\, Sun City West\, AZ 85375
-DESCRIPTION:Hours: 8 AM – 1 PM (Friday\, December 11\, local to Phoenix)
- .\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun
- -City-West/85375/5187918\nSale page on The Dig: https://rheinze08.github.
- io/the-dig-web/sale/dfcffb671657b992/\nConfirm the address and hours on t
- he original listing before you travel.
+DESCRIPTION:Four white patio armchairs have blue cushions. A display hutch
+ \, a chest of drawers and a table of figurines are shown.\nHours: 8 AM 
+ – 1 PM (Friday\, December 11\, local to Phoenix).\nOriginal listing (Es
+ tateSales.net): https://www.estatesales.net/AZ/Sun-City-West/85375/518791
+ 8\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/dfc
+ ffb671657b992/\nConfirm the address and hours on the original listing bef
+ ore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/dfcffb671657b992/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2338fe6a6a8da03-2026-12-11@rheinze08.github.io
+DTSTAMP:20261211T044436Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Estate Sale 2125 Glen Heights Dr in Garland 12/10-12/13
+LOCATION:Garland\, TX (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and silver.\nHours: H
+ ours not listed (Friday\, December 11\, local to Dallas–Fort Worth).\nO
+ riginal listing (Craigslist Dallas / Fort Worth): https://www.craigslist.
+ org/view/d/garland-estate-sale-2125-glen-heights/ciD7z9C7iZMLbXpdEL3Pyq\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a2338f
+ e6a6a8da03/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a2338fe6a6a8da03/
+END:VEVENT
+END:VCALENDAR
