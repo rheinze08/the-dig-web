@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eaae1f78d6c8864d-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
+SUMMARY:ESTATE SALE EXCEPTIONAL!!
+LOCATION:1017 berkshire\, South Lake\, TX 76092
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and books.\nHours: 10
+  AM – 5 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nOr
+ iginal listing (Craigslist Dallas / Fort Worth): https://www.craigslist.o
+ rg/view/d/southlake-estate-sale-exceptional-south/9iAxvxCSLs7N1ZYNexHs4A\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/eaae1
+ f78d6c8864d/\nConfirm the address and hours on the original listing befor
+ e you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/eaae1f78d6c8864d/
+END:VEVENT
+END:VCALENDAR

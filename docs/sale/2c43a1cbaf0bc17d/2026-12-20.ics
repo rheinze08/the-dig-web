@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2c43a1cbaf0bc17d-2026-12-20@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261220T140000Z
 DTEND:20261220T230000Z
 SUMMARY:COLLECTORS SOUTH NASHVILLE ESTATE SALE!!!
 LOCATION:Antioch\, TN 37013 (Address releases Friday 9:00 AM)
 DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
  : 8 AM – 5 PM (Sunday\, December 20\, local to Nashville).\nRun by Esta
- te Sales By Sheila.\nOriginal listing (EstateSales.net): https://www.esta
- tesales.net/TN/Antioch/37013/5178882\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/2c43a1cbaf0bc17d/\nConfirm the address an
- d hours on the original listing before you travel.
+ te Sales By Sheila.\nOriginal listing (EstateSales.org): https://estatesa
+ les.org/estate-sales/tn/nashville/37013/collectors-south-nashville-estate
+ -sale-2476308\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/2c43a1cbaf0bc17d/\nConfirm the address and hours on the original
+  listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2c43a1cbaf0bc17d/
 END:VEVENT
 END:VCALENDAR

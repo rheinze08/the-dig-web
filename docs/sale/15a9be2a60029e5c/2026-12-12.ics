@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15a9be2a60029e5c-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
+SUMMARY:Blondeeb’s Digger Last Minute Sale!! Music\, Books\, Guy Stuff
+LOCATION:Westminster\, CO 80031 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, vinyl & records\, jewelry\, clothing and books.\nHours
+ : 9 AM – 3 PM (Saturday\, December 12\, local to Denver).\nRun by Blond
+ eeb Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/CO/Westminster/80031/5190171\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/15a9be2a60029e5c/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/15a9be2a60029e5c/
+END:VEVENT
+END:VCALENDAR

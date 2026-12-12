@@ -5,18 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e2ee06fbf6b9d3be-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T150000Z
 DTEND:20261211T210000Z
 SUMMARY:“Deck the Halls with Luxury” Nashville Estate Sale!
-LOCATION:Nashville\, TN 37205 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Clothing\, electronics\, mid-century and cameras.\nHours: 9 AM
-  – 3 PM (Friday\, December 11\, local to Nashville).\nRun by Marigold E
- state Sales - TN.\nOriginal listing (EstateSales.org): https://estatesale
- s.org/estate-sales/tn/nashville/37212/deck-the-halls-with-luxury-2476804\
- nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e2ee0
- 6fbf6b9d3be/\nConfirm the address and hours on the original listing befor
- e you travel.
+LOCATION:2003 Sweetbriar Ave\, Nashville\, TN 37212
+DESCRIPTION:Clothing and mid-century.\nHours: 9 AM – 3 PM (Friday\, Dece
+ mber 11\, local to Nashville).\nRun by Marigold Estate Sales.\nOriginal l
+ isting (EstateSales.org): https://estatesales.org/estate-sales/tn/nashvil
+ le/37212/deck-the-halls-with-luxury-2476804\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/e2ee06fbf6b9d3be/\nConfirm the add
+ ress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e2ee06fbf6b9d3be/
 END:VEVENT
 END:VCALENDAR

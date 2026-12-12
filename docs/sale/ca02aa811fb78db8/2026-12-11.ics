@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ca02aa811fb78db8-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T160000Z
 DTEND:20261211T230000Z
 SUMMARY:C2 Estate Sales
 LOCATION:3717 Legendary Lane\, Plano\, TX 75023
-DESCRIPTION:Hours: 10 AM – 5 PM (Friday\, December 11\, local to Dallas
- –Fort Worth).\nRun by C2 Estate Sales.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/TX/Plano/75023/5189385\nSale page on The
-  Dig: https://rheinze08.github.io/the-dig-web/sale/ca02aa811fb78db8/\nCon
- firm the address and hours on the original listing before you travel.
+DESCRIPTION:Upholstered chairs surround a dining table beside a glass-fron
+ t cabinet displaying floral plates and teacups.\nHours: 10 AM – 5 PM (F
+ riday\, December 11\, local to Dallas–Fort Worth).\nRun by C2 Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Plano/75023/5189385\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/ca02aa811fb78db8/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ca02aa811fb78db8/
 END:VEVENT
 END:VCALENDAR

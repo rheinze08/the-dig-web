@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68b4379d218f5799-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:Estate Sale
+LOCATION:4213 E. Nisbet Rd near 42nd St. and Greenway\, Phoenix\, AZ
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and art.\nHours: 9 
+ AM – 2 PM (Saturday\, December 12\, local to Phoenix).\nOriginal listin
+ g (Craigslist Phoenix): https://www.craigslist.org/view/d/phoenix-estate-
+ sale/2tH1wd4rUFiFy5pDwKUV2a\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/68b4379d218f5799/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/68b4379d218f5799/
+END:VEVENT
+END:VCALENDAR

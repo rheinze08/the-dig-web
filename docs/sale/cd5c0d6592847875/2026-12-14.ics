@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cd5c0d6592847875-2026-12-14@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261214T160000Z
 DTEND:20261214T220000Z
 SUMMARY:Meadows of Clear Creek.. Lil River Oaks Sale . Part 2
 LOCATION:9907 Ashley Lane\, Houston\, TX 77089
-DESCRIPTION:Hours: 10 AM – 4 PM (Monday\, December 14\, local to Houston
- ).\nRun by 50 50 Resale.\nOriginal listing (EstateSales.net): https://www
- .estatesales.net/TX/Houston/77089/5188446\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/cd5c0d6592847875/\nConfirm the addre
- ss and hours on the original listing before you travel.
+DESCRIPTION:Two pink tufted sofas face a round coffee table. Red goblets a
+ nd patterned plates cover the dining table.\nHours: 10 AM – 4 PM (Monda
+ y\, December 14\, local to Houston).\nRun by 50 50 Resale.\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/Houston/77089/51884
+ 46\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/cd
+ 5c0d6592847875/\nConfirm the address and hours on the original listing be
+ fore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cd5c0d6592847875/
 END:VEVENT
 END:VCALENDAR

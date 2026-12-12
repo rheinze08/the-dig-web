@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fd0552816a419620-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Garage & Estate Sale - North Phoenix
 LOCATION:27230 N 16th Lane\, Phoenix\, AZ
-DESCRIPTION:Furniture\, kitchen\, art\, electronics and patio furniture.\n
- Hours: Hours not listed (Saturday\, December 12\, local to Phoenix).\nOri
- ginal listing (Craigslist Phoenix): https://www.craigslist.org/view/d/pho
- enix-garage-estate-sale-north-phoenix/k817NTa4Uwr9qPSi4GsyNi\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/fd0552816a419620/
- \nConfirm the address and hours on the original listing before you travel
- .
+DESCRIPTION:A flat-screen TV hangs above speakers. Other photos show a tuf
+ ted ottoman\, bar stools and a dresser with a mirror.\nHours: Hours not l
+ isted (Saturday\, December 12\, local to Phoenix).\nOriginal listing (Cra
+ igslist Phoenix): https://www.craigslist.org/view/d/phoenix-garage-estate
+ -sale-north-phoenix/k817NTa4Uwr9qPSi4GsyNi\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/fd0552816a419620/\nConfirm the addr
+ ess and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/fd0552816a419620/
 END:VEVENT
 END:VCALENDAR

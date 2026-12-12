@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0179f52b598faf5a-2026-12-19@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:Liberace - Granny Galore - Bear Signs - Pear l- Jax - Pyrex - Germ
+ an
+LOCATION:San Antonio\, TX 78227 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 9 AM – 4 PM (Saturday\, December 19\, local to San Antonio).\
+ nRun by About Face Estate Sales Service LLC.\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/San-Antonio/78227/5190105\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/0179f52b598f
+ af5a/\nConfirm the address and hours on the original listing before you t
+ ravel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0179f52b598faf5a/
+END:VEVENT
+END:VCALENDAR

@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f6af7eb8620f8488-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ESTATE SALE – NORTH SCOTTSDALE – SATURDAY\, DECEMBER 12 – 7A
  M - 12NOON
 LOCATION:14202 N 68th Pl near Scottsdale Rd & Acoma Drive\, Scottsdale\, A
  Z
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
- urs: Hours not listed (Saturday\, December 12\, local to Phoenix).\nOrigi
- nal listing (Craigslist Phoenix): https://www.craigslist.org/view/d/scott
- sdale-estate-sale-north-scottsdale/r2xwX8UtQk5XCSknUdSbnh\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/f6af7eb8620f8488/\nC
- onfirm the address and hours on the original listing before you travel.
+DESCRIPTION:A hutch displays patterned plates. Other pieces include a dini
+ ng set\, a yellow armchair and a round sunburst mirror.\nHours: Hours not
+  listed (Saturday\, December 12\, local to Phoenix).\nOriginal listing (C
+ raigslist Phoenix): https://www.craigslist.org/view/d/scottsdale-estate-s
+ ale-north-scottsdale/r2xwX8UtQk5XCSknUdSbnh\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/f6af7eb8620f8488/\nConfirm the add
+ ress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f6af7eb8620f8488/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e953deb2ccbbc404-2026-12-18@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261218T070000Z
+DTEND:20261219T020000Z
+SUMMARY:Mid-Century Modern\, Vintage Audio/Camera & Eclectic Home Decor Es
+ tate Auction
+LOCATION:Lakewood\, CO 80232 (Address releases Monday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, art and electronics.\nHo
+ urs: 12 AM – 7 PM (Friday\, December 18\, local to Denver).\nOriginal l
+ isting (EstateSales.net): https://www.estatesales.net/CO/Denver/80232/519
+ 0126\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ e953deb2ccbbc404/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e953deb2ccbbc404/
+END:VEVENT
+END:VCALENDAR

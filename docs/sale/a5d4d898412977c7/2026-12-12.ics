@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a5d4d898412977c7-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:We’re Back!!!!!!!! Final Push!!!! Lago Excavation!
-LOCATION:Lago Vista\, TX 78645 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, books and electronics.\nHours
- : 10 AM – 3 PM (Saturday\, December 12\, local to Austin).\nRun by Brt 
- Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/TX/Leander/78645/5189028\nSale page on The Dig: https://rheinze08.g
- ithub.io/the-dig-web/sale/a5d4d898412977c7/\nConfirm the address and hour
- s on the original listing before you travel.
+LOCATION:20631 Highland Lake Loop\, Lago Vista\, TX 78645
+DESCRIPTION:Clothes hang on racks\, books fill wire shelves\, and a golf b
+ ag holds a mix of clubs.\nHours: 10 AM – 3 PM (Saturday\, December 12\,
+  local to Austin).\nRun by Brt Estate Sales.\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/Leander/78645/5189028\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/a5d4d898412977c7
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
 URL:https://rheinze08.github.io/the-dig-web/sale/a5d4d898412977c7/
 END:VEVENT
 END:VCALENDAR

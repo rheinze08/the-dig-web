@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b09e1f104bb3b810-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T160000Z
 DTEND:20261212T220000Z
-SUMMARY:35% Off Friday - A Highlands Ranch Holiday Shopping Extravaganza!!
+SUMMARY:50% Off Saturday - A Highlands Ranch Holiday Shopping Extravaganza
+ !!
 LOCATION:7206 Wiltshire Place\, Highlands Ranch\, CO 80130
 DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
  : 9 AM – 3 PM (Saturday\, December 12\, local to Denver).\nRun by Ameth
  yst Estate Services LLC.\nOriginal listing (EstateSales.org): https://est
- atesales.org/estate-sales/co/littleton/80130/25-off-thursday-a-highlands-
- 2476899\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
- le/b09e1f104bb3b810/\nConfirm the address and hours on the original listi
- ng before you travel.
+ atesales.org/estate-sales/co/littleton/80130/35-off-friday-a-highlands-24
+ 76899\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /b09e1f104bb3b810/\nConfirm the address and hours on the original listing
+  before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b09e1f104bb3b810/
 END:VEVENT
 END:VCALENDAR

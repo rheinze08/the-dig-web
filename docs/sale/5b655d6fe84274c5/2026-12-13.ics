@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5b655d6fe84274c5-2026-12-13@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Estate Sale 2355 S Lowell Blvd
+LOCATION:2355 S Lowell\, Denver\, CO
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and antiques.\nHours: Hou
+ rs not listed (Sunday\, December 13\, local to Denver).\nOriginal listing
+  (Craigslist Denver): https://www.craigslist.org/view/d/denver-estate-sal
+ e-2355-lowell-blvd/6AUvJUgbhaP52gzza114LR\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/5b655d6fe84274c5/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5b655d6fe84274c5/
+END:VEVENT
+END:VCALENDAR

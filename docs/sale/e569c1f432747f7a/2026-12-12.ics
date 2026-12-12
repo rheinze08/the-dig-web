@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e569c1f432747f7a-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T140000Z
 DTEND:20261212T200000Z
 SUMMARY:Estate Sale Parker Oaks Dr.
-LOCATION:Arlington\, TX 76016 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, collectibles\, clothing and book
- s.\nHours: 8 AM – 2 PM (Saturday\, December 12\, local to Dallas–Fort
-  Worth).\nOriginal listing (EstateSales.net): https://www.estatesales.net
- /TX/Arlington/76016/5189439\nSale page on The Dig: https://rheinze08.gith
- ub.io/the-dig-web/sale/e569c1f432747f7a/\nConfirm the address and hours o
- n the original listing before you travel.
+LOCATION:3909 Parker Oaks Dr.\, Arlington\, TX 76016
+DESCRIPTION:A blue-green sofa sits beside a patterned rug. Framed portrait
+ s and books stand by the fireplace.\nHours: 8 AM – 2 PM (Saturday\, Dec
+ ember 12\, local to Dallas–Fort Worth).\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/TX/Arlington/76016/5189439\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/e569c1f432747f7a/
+ \nConfirm the address and hours on the original listing before you travel
+ .
 URL:https://rheinze08.github.io/the-dig-web/sale/e569c1f432747f7a/
 END:VEVENT
 END:VCALENDAR

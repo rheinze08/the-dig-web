@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6394f4fd77a0aa63-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T150000Z
 DTEND:20261211T200000Z
-SUMMARY:Sun City 2 Day Sale
+SUMMARY:Sun City 2-Day Sale
 LOCATION:9811 W Mockingbird Dr\, Sun City\, AZ 85373
-DESCRIPTION:Furniture and kitchen.\nHours: 8 AM – 1 PM (Friday\, Decembe
- r 11\, local to Phoenix).\nRun by Magnolia Estate Sales LLC..\nOriginal l
- isting (EstateSales.net): https://www.estatesales.net/AZ/Sun-City/85373/5
- 188158\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
- e/6394f4fd77a0aa63/\nConfirm the address and hours on the original listin
- g before you travel.
+DESCRIPTION:Pink-rimmed teacups sit on saucers beside rose-shaped plates a
+ nd a three-section serving dish.\nHours: 8 AM – 1 PM (Friday\, December
+  11\, local to Phoenix).\nRun by Magnolia Estate Sales LLC..\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/AZ/Sun-City/85373/51
+ 88158\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /6394f4fd77a0aa63/\nConfirm the address and hours on the original listing
+  before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6394f4fd77a0aa63/
 END:VEVENT
 END:VCALENDAR

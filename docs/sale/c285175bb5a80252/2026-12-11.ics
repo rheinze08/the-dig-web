@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c285175bb5a80252-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
-SUMMARY:25%OFFUPSCALE ELEGANCE GEORGIAN FURNITURE & APPLIANCE ESTATE SALE 
+SUMMARY:50%OFFUPSCALE ELEGANCE GEORGIAN FURNITURE & APPLIANCE ESTATE SALE 
  BY ALAMO AZTEK ESTATE SALES DFW
 LOCATION:5723 Waterview Drive\, Irving\, TX 75039
 DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
  s: 9 AM – 4 PM (Friday\, December 11\, local to Dallas–Fort Worth).\n
  Run by Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): htt
- ps://estatesales.org/estate-sales/tx/irving/75039/upscale-elegance-americ
- an-colonial-georgian-2473748\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/c285175bb5a80252/\nConfirm the address and hours 
- on the original listing before you travel.
+ ps://estatesales.org/estate-sales/tx/irving/75039/25-offupscale-elegance-
+ american-colonial-2473748\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/c285175bb5a80252/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c285175bb5a80252/
 END:VEVENT
 END:VCALENDAR

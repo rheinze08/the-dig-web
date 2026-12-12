@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6bd82a6b53010277-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Moving and Estate Sale...Everything Priced to Move!
+LOCATION:Friendswood\, TX (Address releases Friday 9:00 AM)
+DESCRIPTION:A cream loveseat\, flat-screen TV\, carved drawer chests\, a H
+ awaiian Breeze fan and a car side mirror are pictured.\nHours: Opens 8 AM
+  (Saturday\, December 12\, local to Houston).\nOriginal listing (Craigsli
+ st Houston): https://www.craigslist.org/view/d/friendswood-moving-and-est
+ ate/o7qqdsXdgEidS2wzHDkaX2\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/6bd82a6b53010277/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6bd82a6b53010277/
+END:VEVENT
+END:VCALENDAR

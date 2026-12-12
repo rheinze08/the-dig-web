@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:76008e8b9fa779b5-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Garage and Estate Sale with High-end Stuff!
+LOCATION:Austin\, TX (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and kitchen.\nHo
+ urs: Opens 8 AM (Saturday\, December 12\, local to Austin).\nOriginal lis
+ ting (Craigslist Austin): https://www.craigslist.org/view/d/austin-garage
+ -and-estate-sale-with-high/6nBKpZbRDPCnvx5C44M5cB\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/76008e8b9fa779b5/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/76008e8b9fa779b5/
+END:VEVENT
+END:VCALENDAR

@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:55c5ec2b563f90a8-2026-12-13@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261213T170000Z
 DTEND:20261213T220000Z
-SUMMARY:All mile high estates
-LOCATION:Littleton\, CO 80127 (Address releases Thursday 9:00 AM)
+SUMMARY:All mile high estates sat 25% off
+LOCATION:4336 s quail st\, Littleton\, CO 80127
 DESCRIPTION:An upholstered footstool sits in front of a patterned rug. A c
  lothes iron shares a shelf with carpet foam and cleaners.\nHours: 10 AM 
  – 3 PM (Sunday\, December 13\, local to Denver).\nRun by All Mile High 
  Estates LLC.\nOriginal listing (EstateSales.org): https://estatesales.org
- /estate-sales/co/littleton-/80127/all-mile-high-estates-2477703\nSale pag
- e on The Dig: https://rheinze08.github.io/the-dig-web/sale/55c5ec2b563f90
- a8/\nConfirm the address and hours on the original listing before you tra
- vel.
+ /estate-sales/co/littleton/80127/all-mile-high-estates-sat-2477703\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/55c5ec2b563
+ f90a8/\nConfirm the address and hours on the original listing before you 
+ travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/55c5ec2b563f90a8/
 END:VEVENT
 END:VCALENDAR

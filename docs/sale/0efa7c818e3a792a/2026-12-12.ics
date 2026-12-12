@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0efa7c818e3a792a-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T150000Z
 DTEND:20261212T190000Z
 SUMMARY:Vintage Furniture / Trade Tools / Hunting / Fishing
 LOCATION:11514 Sagehollow Ln\, Houston\, TX 77089
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and electronics.\nHours
- : 9 AM – 1 PM (Saturday\, December 12\, local to Houston).\nOriginal li
- sting (EstateSales.net): https://www.estatesales.net/TX/Houston/77089/518
- 9217\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
- 0efa7c818e3a792a/\nConfirm the address and hours on the original listing 
- before you travel.
+DESCRIPTION:The garage holds rolling tool chests\, a hand truck and a step
+ ladder. Armchairs sit near a glass-front china cabinet.\nHours: 9 AM – 
+ 1 PM (Saturday\, December 12\, local to Houston).\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Houston/77089/5189217\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0efa7c818e3
+ a792a/\nConfirm the address and hours on the original listing before you 
+ travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0efa7c818e3a792a/
 END:VEVENT
 END:VCALENDAR

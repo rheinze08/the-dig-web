@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1ef989d603e39a95-2026-12-19@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261219T140000Z
 DTEND:20261219T190000Z
 SUMMARY:Amazing Finds Estate Sales
 LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 7 AM – 12 PM (Saturday\, December 19\, local to Phoen
- ix).\nRun by Amazing Finds Estate Sales.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/AZ/Sun-City-West/85375/5169498\nSale pag
- e on The Dig: https://rheinze08.github.io/the-dig-web/sale/1ef989d603e39a
- 95/\nConfirm the address and hours on the original listing before you tra
- vel.
+DESCRIPTION:Floral throw pillows sit on a red sofa between end tables with
+  lamps. Tall glass-front cabinets have rows of shelves.\nHours: 7 AM – 
+ 12 PM (Saturday\, December 19\, local to Phoenix).\nRun by Amazing Finds 
+ Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/AZ/Sun-City-West/85375/5169498\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/1ef989d603e39a95/\nConfirm the address an
+ d hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1ef989d603e39a95/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a5e7c5a3cbdc453-2026-12-18@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261218T140000Z
+DTEND:20261218T190000Z
+SUMMARY:HUGE Craft\, Organizing \, HSN Trilogy Sale by Under the Sun
+LOCATION:Peoria\, AZ 85383 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, clothing\, books and china.\nHours: 7 AM
+  – 12 PM (Friday\, December 18\, local to Phoenix).\nRun by All Under T
+ he Sun Estate Sales.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/AZ/Peoria/85383/5189643\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/3a5e7c5a3cbdc453/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3a5e7c5a3cbdc453/
+END:VEVENT
+END:VCALENDAR

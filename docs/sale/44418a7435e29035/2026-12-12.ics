@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:44418a7435e29035-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T140000Z
 DTEND:20261212T210000Z
-SUMMARY:Good Buy T&H Estate Sale in Handley
+SUMMARY:Good Buy T&H Estate Sale in Handley - 50% OFF SATURDAY!
 LOCATION:6817 Jewell Ave\, Fort Worth\, TX 76112
-DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
- ours: 8 AM – 3 PM (Saturday\, December 12\, local to Dallas–Fort Wort
- h).\nRun by Good Buy T&h Estate Sales.\nOriginal listing (Craigslist Dall
- as / Fort Worth): https://www.craigslist.org/view/d/fort-worth-good-buy-t
- h-estate-sale-in/cYuxZoT3ikqfmQJ2MvhLjk\nSale page on The Dig: https://rh
- einze08.github.io/the-dig-web/sale/44418a7435e29035/\nConfirm the address
-  and hours on the original listing before you travel.
+DESCRIPTION:Colorful pitchers and teapots cover a kitchen island with two 
+ woven-seat stools. A Santa yard decoration stands outside.\nHours: 8 AM 
+ – 3 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRun by
+  Good Buy T&h Estate Sales.\nOriginal listing (Craigslist Dallas / Fort W
+ orth): https://www.craigslist.org/view/d/fort-worth-good-buy-th-estate-sa
+ le-in/cYuxZoT3ikqfmQJ2MvhLjk\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/44418a7435e29035/\nConfirm the address and hours 
+ on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/44418a7435e29035/
 END:VEVENT
 END:VCALENDAR

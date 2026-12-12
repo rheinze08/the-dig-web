@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:29844992af6863cb-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate sale
+LOCATION:10th ave near Northern\, Phoenix\, AZ
+DESCRIPTION:Hours: Opens 8 AM (Saturday\, December 12\, local to Phoenix).
+ \nOriginal listing (Craigslist Phoenix): https://www.craigslist.org/view/
+ d/phoenix-estate-sale/oYXanMRV32JU4PSLymMYsX\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/29844992af6863cb/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/29844992af6863cb/
+END:VEVENT
+END:VCALENDAR

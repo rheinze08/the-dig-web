@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:211795a86c625590-2026-12-24@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261224T160000Z
 DTEND:20261224T210000Z
 SUMMARY:WAREHOUSE OPEN
 LOCATION:Dickinson\, TX 77539 (Address releases Sunday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, books\, art and electronics.\nHours
- : 10 AM – 3 PM (Thursday\, December 24\, local to Houston).\nRun by Fam
- ily Tree Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
- statesales.net/TX/Dickinson/77539/5189133\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/211795a86c625590/\nConfirm the addre
- ss and hours on the original listing before you travel.
+DESCRIPTION:A plush gnome and reindeer stand beside a framed sign. Other d
+ isplays hold Christmas letter blocks and bear figurines.\nHours: 10 AM 
+ – 3 PM (Thursday\, December 24\, local to Houston).\nRun by Family Tree
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Dickinson/77539/5189133\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/211795a86c625590/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/211795a86c625590/
 END:VEVENT
 END:VCALENDAR

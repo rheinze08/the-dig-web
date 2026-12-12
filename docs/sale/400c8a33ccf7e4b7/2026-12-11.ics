@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:400c8a33ccf7e4b7-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
-SUMMARY:25% OFFFAMILY AFFAIR MODERN FURNITURE & CHILD'S PLAY ESTATE SALE B
+SUMMARY:50% OFFFAMILY AFFAIR MODERN FURNITURE & CHILD'S PLAY ESTATE SALE B
  Y ALAMO AZTEK ESTATE SALES DFW
 LOCATION:1903 Vista Oaks Drive\, Carrollton\, TX 75007
 DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 9 AM
   – 4 PM (Friday\, December 11\, local to Dallas–Fort Worth).\nRun by 
  Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): https://es
- tatesales.org/estate-sales/tx/carrollton/75007/a-family-affair-modern-fur
- niture-2473794\nSale page on The Dig: https://rheinze08.github.io/the-dig
- -web/sale/400c8a33ccf7e4b7/\nConfirm the address and hours on the origina
- l listing before you travel.
+ tatesales.org/estate-sales/tx/carrollton/75007/25-off-family-affair-moder
+ n-2473794\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/400c8a33ccf7e4b7/\nConfirm the address and hours on the original lis
+ ting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/400c8a33ccf7e4b7/
 END:VEVENT
 END:VCALENDAR

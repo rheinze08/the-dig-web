@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b019820b98b03a27-2026-12-18@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261218T190000Z
+DTEND:20261219T010000Z
+SUMMARY:Estate Sale!!
+LOCATION:9377 E. 147th Place\, Brighton\, CO
+DESCRIPTION:Hours: 12 PM – 6 PM (Friday\, December 18\, local to Denver)
+ .\nOriginal listing (Craigslist Denver): https://www.craigslist.org/view/
+ d/brighton-estate-sale/9V2xWAfm9xz9c3iDu99meb\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/b019820b98b03a27/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b019820b98b03a27/
+END:VEVENT
+END:VCALENDAR

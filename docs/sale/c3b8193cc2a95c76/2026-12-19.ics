@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c3b8193cc2a95c76-2026-12-19@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:West University Estate
+LOCATION:West University Place\, TX 77005 (Address releases Thursday 9:00 
+ AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, December 19\, local to Houst
+ on).\nRun by Aloha Estate Sales Of Houston.\nOriginal listing (EstateSale
+ s.net): https://www.estatesales.net/TX/Houston/77005/5190234\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/c3b8193cc2a95c76/
+ \nConfirm the address and hours on the original listing before you travel
+ .
+URL:https://rheinze08.github.io/the-dig-web/sale/c3b8193cc2a95c76/
+END:VEVENT
+END:VCALENDAR

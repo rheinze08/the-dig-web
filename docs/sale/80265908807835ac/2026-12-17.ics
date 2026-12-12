@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80265908807835ac-2026-12-17@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261217T230000Z
+DTEND:20261218T010000Z
+SUMMARY:Annabelle’s Treasures
+LOCATION:Keller\, TX 76244 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Decorated Christmas trees flank a round mirror. A tall gold-co
+ lored vase stands in front of floral throw pillows.\nHours: 5 PM – 7 PM
+  (Thursday\, December 17\, local to Dallas–Fort Worth).\nRun by Annabel
+ le's Treasures.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/TX/Keller/76244/5186307\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/80265908807835ac/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/80265908807835ac/
+END:VEVENT
+END:VCALENDAR

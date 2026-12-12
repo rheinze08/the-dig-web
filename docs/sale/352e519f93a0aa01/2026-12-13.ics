@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:352e519f93a0aa01-2026-12-13@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261213T160000Z
 DTEND:20261213T210000Z
 SUMMARY:Something for Everyone
 LOCATION:10939 Moline Street\, Commerce City\, CO 80640
-DESCRIPTION:Furniture\, clothing\, art\, antiques and christmas decor.\nHo
- urs: 9 AM – 2 PM (Sunday\, December 13\, local to Denver).\nRun by Vint
- age Vixens Estate Services.\nOriginal listing (EstateSales.net): https://
- www.estatesales.net/CO/Commerce-City/80640/5189511\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/352e519f93a0aa01/\nConfirm 
- the address and hours on the original listing before you travel.
+DESCRIPTION:Graphic T-shirts and hooded jerseys are laid out in rows. A va
+ se of flowers sits on the coffee table by a gray sofa.\nHours: 9 AM – 2
+  PM (Sunday\, December 13\, local to Denver).\nRun by Vintage Vixens Esta
+ te Services.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/CO/Henderson/80640/5189511\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/352e519f93a0aa01/\nConfirm the address and hou
+ rs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/352e519f93a0aa01/
 END:VEVENT
 END:VCALENDAR

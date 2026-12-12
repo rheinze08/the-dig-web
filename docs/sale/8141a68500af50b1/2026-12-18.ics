@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8141a68500af50b1-2026-12-18@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261218T160000Z
 DTEND:20261218T190000Z
 SUMMARY:Open Arms is in Fountain Hills
 LOCATION:15240 N Del Ray Dr\, Fountain Hills\, AZ 85268
-DESCRIPTION:Furniture and toys & games.\nHours: 9 AM – 12 PM (Friday\, D
- ecember 18\, local to Phoenix).\nRun by Open Arms Estate Sale And Home Se
- rvices.\nOriginal listing (EstateSales.net): https://www.estatesales.net/
- AZ/Fountain-Hills/85268/5188734\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/8141a68500af50b1/\nConfirm the address and hou
- rs on the original listing before you travel.
+DESCRIPTION:A pool table holds racked balls. Pool cues flank a dartboard a
+ bove a row of black chairs.\nHours: 9 AM – 12 PM (Friday\, December 18\
+ , local to Phoenix).\nRun by Open Arms Estate Sale And Home Services.\nOr
+ iginal listing (EstateSales.net): https://www.estatesales.net/AZ/Fountain
+ -Hills/85268/5188734\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/8141a68500af50b1/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8141a68500af50b1/
 END:VEVENT
 END:VCALENDAR

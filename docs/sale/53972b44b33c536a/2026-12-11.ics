@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:53972b44b33c536a-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
-DTSTART:20261211T210000Z
-DTEND:20261212T000000Z
-SUMMARY:An Estate Sale With a Little Different Approach!
-LOCATION:Phoenix\, AZ 85004 (Address releases Wednesday 9:00 AM)
+DTSTAMP:20261212T043015Z
+DTSTART:20261211T170000Z
+DTEND:20261211T210000Z
+SUMMARY:An Estate Sale downtown Phoenix Everything pictured is available..
+LOCATION:723 S 3rd St\, Phoenix\, AZ 85004
 DESCRIPTION:A dark gray sectional with patterned throw pillows faces a mat
- ching square ottoman on a geometric area rug.\nHours: 2 PM – 5 PM (Frid
- ay\, December 11\, local to Phoenix).\nRun by Milton Estate Sales.\nOrigi
- nal listing (EstateSales.net): https://www.estatesales.net/AZ/Phoenix/850
- 04/5185941\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
- /sale/53972b44b33c536a/\nConfirm the address and hours on the original li
- sting before you travel.
+ ching square ottoman on a geometric area rug.\nHours: 10 AM – 2 PM (Fri
+ day\, December 11\, local to Phoenix).\nRun by Milton Estate Sales.\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/AZ/Phoenix/85
+ 004/5185941\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/53972b44b33c536a/\nConfirm the address and hours on the original l
+ isting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/53972b44b33c536a/
 END:VEVENT
 END:VCALENDAR

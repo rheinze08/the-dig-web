@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:93953c505c028438-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Estate Sale - SW Littleton
 LOCATION:6532 S. Pierson Ct.\, Littleton 80127\, Littleton\, CO
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and books.\nHour
- s: Opens 9 AM (Saturday\, December 12\, local to Denver).\nOriginal listi
- ng (Craigslist Denver): https://www.craigslist.org/view/d/littleton-estat
- e-sale-sw-littleton/cfNGeksjJX4KV5CivhPvrw\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/93953c505c028438/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:A cabinet phonograph holds records below its turntable. Other 
+ photos show china cabinets\, armchairs and an open trunk.\nHours: Opens 9
+  AM (Saturday\, December 12\, local to Denver).\nOriginal listing (Craigs
+ list Denver): https://www.craigslist.org/view/d/littleton-estate-sale-sw-
+ littleton/cfNGeksjJX4KV5CivhPvrw\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/93953c505c028438/\nConfirm the address and ho
+ urs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/93953c505c028438/
 END:VEVENT
 END:VCALENDAR

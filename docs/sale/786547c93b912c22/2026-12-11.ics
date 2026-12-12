@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:786547c93b912c22-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T140000Z
 DTEND:20261211T210000Z
-SUMMARY:A Single Man. Decorators Estate in Dunwoody
-LOCATION:3040 Spalding Dr.\, Atlanta\, GA 30350
+SUMMARY:A New Leaf is 25% OFF Saturday - Semi-Annual Designer Clothing and
+  Gifts Sale in Dunwoody!
+LOCATION:3040 Spalding Drive\, Dunwoody\, GA 30350
 DESCRIPTION:Rows of wine glasses fill glass shelves. A dining table and ch
  airs sit on a red patterned rug beside a sideboard.\nHours: 9 AM – 4 PM
-  (Friday\, December 11\, local to Atlanta).\nRun by Rhett's Estate Sales.
- \nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Atla
- nta/30350/5171064\nSale page on The Dig: https://rheinze08.github.io/the-
- dig-web/sale/786547c93b912c22/\nConfirm the address and hours on the orig
- inal listing before you travel.
+  (Friday\, December 11\, local to Atlanta).\nRun by A New Leaf Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/A
+ tlanta/30350/5171064\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/786547c93b912c22/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/786547c93b912c22/
 END:VEVENT
 END:VCALENDAR

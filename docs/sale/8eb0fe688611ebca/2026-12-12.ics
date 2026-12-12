@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8eb0fe688611ebca-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate Sale\, nice things per below
+LOCATION:2913 Shotgun Lane near Gatling Gun Lane\, Austin\, TX
+DESCRIPTION:Furniture\, vinyl & records\, clothing\, art and electronics.\
+ nHours: Hours not listed (Saturday\, December 12\, local to Austin).\nOri
+ ginal listing (Craigslist Austin): https://www.craigslist.org/view/d/manc
+ haca-estate-sale-nice-things-per/qPsNupmPFoKVD1iep3zX8M\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/8eb0fe688611ebca/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8eb0fe688611ebca/
+END:VEVENT
+END:VCALENDAR

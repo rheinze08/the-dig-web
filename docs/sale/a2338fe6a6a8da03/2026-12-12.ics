@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a2338fe6a6a8da03-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Estate Sale 2125 Glen Heights Dr in Garland 12/10-12/13
-LOCATION:Garland\, TX (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and silver.\nHours: H
- ours not listed (Saturday\, December 12\, local to Dallas–Fort Worth).\
- nOriginal listing (Craigslist Dallas / Fort Worth): https://www.craigslis
- t.org/view/d/garland-estate-sale-2125-glen-heights/ciD7z9C7iZMLbXpdEL3Pyq
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a233
- 8fe6a6a8da03/\nConfirm the address and hours on the original listing befo
- re you travel.
+SUMMARY:Estate Sale 50% OFF! 2125 Glen Heights Dr in Garland 12/12
+LOCATION:Garland\, TX (Address releases Thursday 9:00 AM)
+DESCRIPTION:A violin lies in an open case in front of three guitars. Frame
+ d landscapes hang above a mantel.\nHours: Hours not listed (Saturday\, De
+ cember 12\, local to Dallas–Fort Worth).\nOriginal listing (Craigslist 
+ Dallas / Fort Worth): https://www.craigslist.org/view/d/garland-estate-sa
+ le-50-off-2125-glen/ciD7z9C7iZMLbXpdEL3Pyq\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/a2338fe6a6a8da03/\nConfirm the addr
+ ess and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a2338fe6a6a8da03/
 END:VEVENT
 END:VCALENDAR

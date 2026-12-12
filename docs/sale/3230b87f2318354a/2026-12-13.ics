@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3230b87f2318354a-2026-12-13@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261213T150000Z
 DTEND:20261213T200000Z
-SUMMARY:Huge Luxurious Estate Sale
+SUMMARY:Huge Luxurious Estate Sale From Lily's Treasure
 LOCATION:12499 W Bajada rd\, Peoria\, AZ 85383
-DESCRIPTION:Furniture.\nHours: 8 AM – 1 PM (Sunday\, December 13\, local
-  to Phoenix).\nRun by Lily's Treasure Estate Sales.\nOriginal listing (Es
- tateSales.net): https://www.estatesales.net/AZ/Peoria/85383/5188971\nSale
-  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/3230b87f23
- 18354a/\nConfirm the address and hours on the original listing before you
-  travel.
+DESCRIPTION:A tan recliner and yellow Shop-Vac are pictured. A lamp sits o
+ n a three-drawer nightstand beside a patterned runner.\nHours: 8 AM – 1
+  PM (Sunday\, December 13\, local to Phoenix).\nRun by Lily's Treasure Es
+ tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/AZ/Peoria/85383/5188971\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/3230b87f2318354a/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3230b87f2318354a/
 END:VEVENT
 END:VCALENDAR

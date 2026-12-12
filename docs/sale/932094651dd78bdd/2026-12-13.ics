@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:932094651dd78bdd-2026-12-13@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:Rooster's Run! Your Clucky Day!
+LOCATION:2927 S Country Club Way\, Tempe\, AZ 85282
+DESCRIPTION:Furniture\, collectibles\, kitchen and christmas decor.\nHours
+ : 9 AM – 3 PM (Sunday\, December 13\, local to Phoenix).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/AZ/Tempe/85282/5189961
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/9320
+ 94651dd78bdd/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/932094651dd78bdd/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cf4d8ce63085c704-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Estate Sale
 LOCATION:4221 Longleaf Ln\, Fort Worth\, TX
-DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and clothing.\nH
- ours: Opens 9 AM (Friday\, December 11\, local to Dallas–Fort Worth).\n
- Original listing (Craigslist Dallas / Fort Worth): https://www.craigslist
- .org/view/d/fort-worth-estate-sale/sz1rewF9ue8CSKvyAfG1jT\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/cf4d8ce63085c704/\nC
- onfirm the address and hours on the original listing before you travel.
+DESCRIPTION:White and turquoise-colored necklaces hang on a stand. Tall br
+ own boots and colorful slingbacks sit in boxes.\nHours: Opens 9 AM (Frida
+ y\, December 11\, local to Dallas–Fort Worth).\nOriginal listing (Craig
+ slist Dallas / Fort Worth): https://www.craigslist.org/view/d/fort-worth-
+ estate-sale/sz1rewF9ue8CSKvyAfG1jT\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/cf4d8ce63085c704/\nConfirm the address and 
+ hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cf4d8ce63085c704/
 END:VEVENT
 END:VCALENDAR

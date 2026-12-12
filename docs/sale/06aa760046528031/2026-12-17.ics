@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:06aa760046528031-2026-12-17@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261217T160000Z
 DTEND:20261217T210000Z
 SUMMARY:Grasons of SE Aurora: Estate Sale – Vintage Electronics\, Collec
  tibles & Treasures in Hampden South
 LOCATION:Denver\, CO 80237 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
- en.\nHours: 9 AM – 2 PM (Thursday\, December 17\, local to Denver).\nRu
- n by Grasons Of Southeast Aurora\, CO.\nOriginal listing (EstateSales.org
- ): https://estatesales.org/estate-sales/co/denver/80237/grasons-of-se-aur
- ora-last-2477604\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/06aa760046528031/\nConfirm the address and hours on the origi
- nal listing before you travel.
+DESCRIPTION:Two robed dolls sit in a glass case. A coiled brown belt has a
+  rectangular buckle with a truck on it.\nHours: 9 AM – 2 PM (Thursday\,
+  December 17\, local to Denver).\nRun by Grasons Of Southeast Aurora\, CO
+ .\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sal
+ es/co/denver/80237/grasons-of-se-aurora-last-2477604\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/06aa760046528031/\nConfir
+ m the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/06aa760046528031/
 END:VEVENT
 END:VCALENDAR

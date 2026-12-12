@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:42ffc816e9551049-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T140000Z
 DTEND:20261212T190000Z
 SUMMARY:Amazing Finds Estate Sales
 LOCATION:18416 N 95th Dr\, Sun City\, AZ 85373
-DESCRIPTION:Hours: 7 AM – 12 PM (Saturday\, December 12\, local to Phoen
- ix).\nRun by Amazing Finds Estate Sales.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/AZ/Sun-City/85373/5178798\nSale page on 
- The Dig: https://rheinze08.github.io/the-dig-web/sale/42ffc816e9551049/\n
- Confirm the address and hours on the original listing before you travel.
+DESCRIPTION:Mugs sit beside red ball ornaments\, clear star ornaments and 
+ boxed stocking holders shaped like a deer and tree.\nHours: 7 AM – 12 P
+ M (Saturday\, December 12\, local to Phoenix).\nRun by Amazing Finds Esta
+ te Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/AZ/Sun-City/85373/5178798\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/42ffc816e9551049/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/42ffc816e9551049/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:61df3df9ffbfd175-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T161500Z
 DTEND:20261212T210000Z
 SUMMARY:DENVER COUNTRY CLUB FABULOUS ESTATE
 LOCATION:100 Gaylord Street\, Denver\, CO 80206
-DESCRIPTION:Furniture\, vinyl & records\, clothing\, books and art.\nHours
- : 9:15 AM – 2 PM (Saturday\, December 12\, local to Denver).\nRun by Tr
- ansition Services.\nOriginal listing (EstateSales.net): https://www.estat
- esales.net/CO/Denver/80206/5189271\nSale page on The Dig: https://rheinze
- 08.github.io/the-dig-web/sale/61df3df9ffbfd175/\nConfirm the address and 
- hours on the original listing before you travel.
+DESCRIPTION:Two ornate mirrors hang over a cabinet with matching lamps and
+  a white bust. A figure holds a tray atop a pedestal.\nHours: 9:15 AM –
+  2 PM (Saturday\, December 12\, local to Denver).\nRun by Transition Serv
+ ices.\nOriginal listing (EstateSales.net): https://www.estatesales.net/CO
+ /Denver/80206/5189271\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/61df3df9ffbfd175/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/61df3df9ffbfd175/
 END:VEVENT
 END:VCALENDAR

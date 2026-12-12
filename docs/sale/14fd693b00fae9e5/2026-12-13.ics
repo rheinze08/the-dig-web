@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:14fd693b00fae9e5-2026-12-13@rheinze08.github.io
-DTSTAMP:20261211T044436Z
-DTSTART:20261213T160000Z
+DTSTAMP:20261212T043015Z
+DTSTART:20261213T170000Z
 DTEND:20261213T210000Z
 SUMMARY:Glen Heights Drive
 LOCATION:2125 Glen Heights Dr\, Garland\, TX 75044
-DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and silver.\nHours: 1
- 0 AM – 3 PM (Sunday\, December 13\, local to Dallas–Fort Worth).\nOri
- ginal listing (EstateSales.net): https://www.estatesales.net/TX/Garland/7
- 5044/5187507\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
- eb/sale/14fd693b00fae9e5/\nConfirm the address and hours on the original 
- listing before you travel.
+DESCRIPTION:Four slat-back chairs surround a round table. Floral teacups l
+ ine up beside stacks of square plates.\nHours: 11 AM – 3 PM (Sunday\, D
+ ecember 13\, local to Dallas–Fort Worth).\nOriginal listing (EstateSale
+ s.net): https://www.estatesales.net/TX/Garland/75044/5187507\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/14fd693b00fae9e5/
+ \nConfirm the address and hours on the original listing before you travel
+ .
 URL:https://rheinze08.github.io/the-dig-web/sale/14fd693b00fae9e5/
 END:VEVENT
 END:VCALENDAR

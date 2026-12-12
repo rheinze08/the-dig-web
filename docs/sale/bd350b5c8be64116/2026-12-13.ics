@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bd350b5c8be64116-2026-12-13@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261213T160000Z
 DTEND:20261213T210000Z
 SUMMARY:WE’RE BACK FOR ONE MORE DAY! EVEN MORE TREASURES TO EXPLORE!
 LOCATION:Tempe\, AZ 85282 (Address releases Saturday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and art.\nHours:
-  9 AM – 2 PM (Sunday\, December 13\, local to Phoenix).\nRun by Milton 
- Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/AZ/Tempe/85282/5188926\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/bd350b5c8be64116/\nConfirm the address and hours 
- on the original listing before you travel.
+DESCRIPTION:Blue cups and saucers sit beside white casserole dishes. Other
+  photos show pitchers\, plates and a floral globe lamp.\nHours: 9 AM – 
+ 2 PM (Sunday\, December 13\, local to Phoenix).\nRun by Milton Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/T
+ empe/85282/5188926\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/bd350b5c8be64116/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/bd350b5c8be64116/
 END:VEVENT
 END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:23ccf3dd69ee23d6-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T143000Z
 DTEND:20261212T213000Z
 SUMMARY:Move Sale: Vintage/Antiques\, Unique Treasures\, French/Venetian F
  inds
 LOCATION:402 w clarendon dr\, Dallas\, TX 75208
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and kitchen.\nHo
- urs: 8:30 AM – 3:30 PM (Saturday\, December 12\, local to Dallas–Fort
-  Worth).\nOriginal listing (EstateSales.net): https://www.estatesales.net
- /TX/Dallas/75208/5188578\nSale page on The Dig: https://rheinze08.github.
- io/the-dig-web/sale/23ccf3dd69ee23d6/\nConfirm the address and hours on t
- he original listing before you travel.
+DESCRIPTION:Coupe glasses\, wine glasses and patterned tumblers fill a tab
+ le. Stoppered decanters line a shelf.\nHours: 8:30 AM – 3:30 PM (Saturd
+ ay\, December 12\, local to Dallas–Fort Worth).\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Dallas/75208/5188578\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/23ccf3dd69ee
+ 23d6/\nConfirm the address and hours on the original listing before you t
+ ravel.
 URL:https://rheinze08.github.io/the-dig-web/sale/23ccf3dd69ee23d6/
 END:VEVENT
 END:VCALENDAR

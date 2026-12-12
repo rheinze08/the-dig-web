@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f863fd786dd8413e-2026-12-18@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261218T140000Z
+DTEND:20261218T170000Z
+SUMMARY:MOVING SALE _ EVERYTHING MUST GO
+LOCATION:Dallas\, TX 75218 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and books.\nHours: 8 
+ AM – 11 AM (Friday\, December 18\, local to Dallas–Fort Worth).\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/TX/Dallas/752
+ 18/5185023\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/f863fd786dd8413e/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f863fd786dd8413e/
+END:VEVENT
+END:VCALENDAR

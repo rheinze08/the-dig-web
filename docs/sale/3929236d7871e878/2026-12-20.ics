@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3929236d7871e878-2026-12-20@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Eclectic Offerings in East Point - rain or shine 100% indoors
+LOCATION:2478 Batavia Street\, East Point\, GA 30344
+DESCRIPTION:A silver high-roof van has cabinets inside. Other photos show 
+ framed harbor and canal scenes and a jewelry armoire.\nHours: Hours not l
+ isted (Sunday\, December 20\, local to Atlanta).\nOriginal listing (Craig
+ slist Atlanta): https://www.craigslist.org/view/d/atlanta-eclectic-finds-
+ unique-treasures/1ce3M7L4nnWBUitK8qoxZi\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/3929236d7871e878/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3929236d7871e878/
+END:VEVENT
+END:VCALENDAR

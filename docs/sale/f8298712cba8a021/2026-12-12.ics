@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f8298712cba8a021-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T150000Z
 DTEND:20261212T210000Z
-SUMMARY:A Little Nostalgia & A Whole Lot of Charm! Bellevue Area Moving Sa
- le | Dec 11th–13th
+SUMMARY:50% Off Everything! (Few exceptions) Bellevue Area Moving Sale | D
+ ec 11th–13th
 LOCATION:533 General George Patton Rd\, Nashville\, TN 37221
-DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and china.\nHours: 9 
- AM – 3 PM (Saturday\, December 12\, local to Nashville).\nRun by Blvd E
- state Sales.\nOriginal listing (EstateSales.net): https://www.estatesales
- .net/TN/Nashville/37221/5186913\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/f8298712cba8a021/\nConfirm the address and hou
- rs on the original listing before you travel.
+DESCRIPTION:A grandfather clock stands beside a red patterned rug. Dining 
+ chairs surround a rectangular table.\nHours: 9 AM – 3 PM (Saturday\, De
+ cember 12\, local to Nashville).\nRun by Blvd Estate Sales.\nOriginal lis
+ ting (EstateSales.net): https://www.estatesales.net/TN/Nashville/37221/51
+ 86913\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /f8298712cba8a021/\nConfirm the address and hours on the original listing
+  before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f8298712cba8a021/
 END:VEVENT
 END:VCALENDAR

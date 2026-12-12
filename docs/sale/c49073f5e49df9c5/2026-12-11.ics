@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c49073f5e49df9c5-2026-12-11@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
 SUMMARY:GRANDMA'S ATTIC & MORE
 LOCATION:27107 AUTUMN SPRING\, Boerne\, TX 78006
-DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, December 11\, local to San Anto
- nio).\nRun by From Trash To Treasure.\nOriginal listing (EstateSales.net)
- : https://www.estatesales.net/TX/Boerne/78006/5189226\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/c49073f5e49df9c5/\nConfi
- rm the address and hours on the original listing before you travel.
+DESCRIPTION:Fishing reels lie beside bins of lures. Other tables hold caps
+ \, a blue wristwatch\, a mask and a Motor Trend magazine.\nHours: 9 AM 
+ – 4 PM (Friday\, December 11\, local to San Antonio).\nRun by From Tras
+ h To Treasure.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Boerne/78006/5189226\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/c49073f5e49df9c5/\nConfirm the address and hour
+ s on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c49073f5e49df9c5/
 END:VEVENT
 END:VCALENDAR

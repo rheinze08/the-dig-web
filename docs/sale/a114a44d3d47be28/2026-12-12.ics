@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a114a44d3d47be28-2026-12-12@rheinze08.github.io
-DTSTAMP:20261211T044436Z
+DTSTAMP:20261212T043015Z
 DTSTART:20261212T140000Z
 DTEND:20261212T220000Z
 SUMMARY:Missouri City Estate Sale
-LOCATION:Missouri City\, TX 77459 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vehicles and antiques.\nHours: 8 AM – 4 
- PM (Saturday\, December 12\, local to Houston).\nRun by Exclusive Estate 
- Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/T
- X/Missouri-City/77459/5189040\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/a114a44d3d47be28/\nConfirm the address and hours
-  on the original listing before you travel.
+LOCATION:6211 McKeever Rd.\, Missouri City\, TX 77459
+DESCRIPTION:A Home Comfort cookstove and a wall telephone are pictured\, a
+ long with a sink cabinet and a green sofa with pillows.\nHours: 8 AM – 
+ 4 PM (Saturday\, December 12\, local to Houston).\nRun by Exclusive Estat
+ e Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /TX/Missouri-City/77459/5189040\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/a114a44d3d47be28/\nConfirm the address and hou
+ rs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a114a44d3d47be28/
 END:VEVENT
 END:VCALENDAR

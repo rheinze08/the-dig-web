@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ed4c8ed2f7739a1-2026-12-11@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Estate sale
+LOCATION:12499 w bajada\, SURPRISE\, AZ
+DESCRIPTION:Hours: Hours not listed (Friday\, December 11\, local to Phoen
+ ix).\nOriginal listing (Craigslist Phoenix): https://www.craigslist.org/v
+ iew/d/peoria-estate-sale/1cRwvcoqFbuSV7ayLDvL5Q\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/9ed4c8ed2f7739a1/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9ed4c8ed2f7739a1/
+END:VEVENT
+END:VCALENDAR

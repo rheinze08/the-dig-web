@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33350e8e847cf391-2026-12-12@rheinze08.github.io
+DTSTAMP:20261212T043015Z
+DTSTART:20261212T150000Z
+DTEND:20261213T010000Z
+SUMMARY:Estate Sale - Fri & Sat Dec 11-12 (Converse)
+LOCATION:9538 Lookover Bay\, Converse\, TX
+DESCRIPTION:Tools\, furniture\, vehicles\, kitchen and books.\nHours: 9 AM
+  – 7 PM (Saturday\, December 12\, local to San Antonio).\nOriginal list
+ ing (Craigslist San Antonio): https://www.craigslist.org/view/d/san-anton
+ io-estate-sale-fri-sat-dec/ewKVjezhudjuQnmwGt2Z7e\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/33350e8e847cf391/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/33350e8e847cf391/
+END:VEVENT
+END:VCALENDAR
