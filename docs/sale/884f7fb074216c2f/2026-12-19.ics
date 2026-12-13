@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:884f7fb074216c2f-2026-12-19@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261219T143000Z
+DTEND:20261219T210000Z
+SUMMARY:MERRY CHRISTMAS!!!
+LOCATION:Pearland\, TX 77584 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, kitchen\, clothing and christmas decor.\nHours: 8:30 A
+ M – 3 PM (Saturday\, December 19\, local to Houston).\nRun by Noel's Es
+ tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Pearland/77584/5190741\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/884f7fb074216c2f/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/884f7fb074216c2f/
+END:VEVENT
+END:VCALENDAR

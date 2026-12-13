@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a286e7101cac67d9-2026-12-12@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261212T150000Z
+DTEND:20261212T190000Z
+SUMMARY:Dallas Design District Estate sale!!
+LOCATION:101 manufacturing st.\, Dallas\, TX 75206
+DESCRIPTION:Furniture\, collectibles\, art\, antiques and lamps.\nHours: 9
+  AM – 1 PM (Saturday\, December 12\, local to Dallas–Fort Worth).\nRu
+ n by Jg Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Dallas/75206/5190465\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/a286e7101cac67d9/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a286e7101cac67d9/
+END:VEVENT
+END:VCALENDAR

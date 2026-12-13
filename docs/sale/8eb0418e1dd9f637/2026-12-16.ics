@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8eb0418e1dd9f637-2026-12-16@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261216T160000Z
+DTEND:20261216T210000Z
+SUMMARY:Pretties\, SportsCards\, Massage Chair\, Sauna\, VarietySporting G
+ oods\, Vntg Electronics\, House is Full!
+LOCATION:Arvada\, CO 80004 (Address releases Monday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 2 PM (Wednesday\, December 16\, local to Denver).\nRun by Col
+ orado Estate Sales.\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/CO/Arvada/80004/5190879\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/8eb0418e1dd9f637/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8eb0418e1dd9f637/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f5a1e510cf2eebe-2026-12-12@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🎉 EVAN'S HUGE ESTATE SALE — 50-75% OFF SUNDAY!!! 🎉
+LOCATION:2444 Chestnut Drive\, Little Elm\, TX
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : Opens 7 AM (Saturday\, December 12\, local to Dallas–Fort Worth).\nOr
+ iginal listing (Craigslist Dallas / Fort Worth): https://www.craigslist.o
+ rg/view/d/frisco-evans-huge-estate-sale-off/exnAWS3f1p7G1AzvA1ZNUk\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0f5a1e510cf
+ 2eebe/\nConfirm the address and hours on the original listing before you 
+ travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0f5a1e510cf2eebe/
+END:VEVENT
+END:VCALENDAR

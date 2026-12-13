@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5b0696e16515a8b-2026-12-12@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261212T140000Z
+DTEND:20261212T090000Z
+SUMMARY:Multi-Family Estate sale
+LOCATION:Schertz\, TX 78154 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 8 AM
+  – 3 AM (Saturday\, December 12\, local to San Antonio).\nOriginal list
+ ing (EstateSales.org): https://estatesales.org/estate-sales/tx/schertz/78
+ 154/multifamily-estate-sale-2478061\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/b5b0696e16515a8b/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b5b0696e16515a8b/
+END:VEVENT
+END:VCALENDAR

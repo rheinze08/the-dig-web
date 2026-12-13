@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a46bcae00e1aad0d-2026-12-20@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261220T160000Z
+DTEND:20261220T220000Z
+SUMMARY:Ivy Lane Estate Sale: Quality Finds in Terrell Hills
+LOCATION:San Antonio\, TX 78209 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 10 AM – 4 PM (Sunday\, December 20\, local to San Antonio).\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/7
+ 8209/5190561\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/a46bcae00e1aad0d/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a46bcae00e1aad0d/
+END:VEVENT
+END:VCALENDAR

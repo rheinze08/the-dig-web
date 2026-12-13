@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:272b8a5092755b8f-2026-12-17@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261217T170000Z
+DTEND:20261217T220000Z
+SUMMARY:Bronzes\, Decor and More in Greenwood Village
+LOCATION:Englewood\, CO 80111 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry and art.\nHours: 10 AM – 3 PM (T
+ hursday\, December 17\, local to Denver).\nRun by Ck & Done.\nOriginal li
+ sting (EstateSales.org): https://estatesales.org/estate-sales/co/greenwoo
+ d-village/80111/bronzes-decor-and-more-in-2478092\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/272b8a5092755b8f/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/272b8a5092755b8f/
+END:VEVENT
+END:VCALENDAR

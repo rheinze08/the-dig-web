@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9ed4c8ed2f7739a1-2026-12-14@rheinze08.github.io
-DTSTAMP:20261212T043015Z
+DTSTAMP:20261213T031719Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Estate sale
 LOCATION:12499 w bajada\, SURPRISE\, AZ
-DESCRIPTION:Hours: Hours not listed (Monday\, December 14\, local to Phoen
- ix).\nOriginal listing (Craigslist Phoenix): https://www.craigslist.org/v
- iew/d/peoria-estate-sale/1cRwvcoqFbuSV7ayLDvL5Q\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/9ed4c8ed2f7739a1/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:Lidded beer steins line a shelf above small table lamps\, hang
+ ing wine glasses and a floral bowl.\nHours: Hours not listed (Monday\, De
+ cember 14\, local to Phoenix).\nOriginal listing (Craigslist Phoenix): ht
+ tps://www.craigslist.org/view/d/peoria-estate-sale/1cRwvcoqFbuSV7ayLDvL5Q
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/9ed4
+ c8ed2f7739a1/\nConfirm the address and hours on the original listing befo
+ re you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/9ed4c8ed2f7739a1/
 END:VEVENT
 END:VCALENDAR

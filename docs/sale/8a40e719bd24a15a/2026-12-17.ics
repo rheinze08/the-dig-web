@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8a40e719bd24a15a-2026-12-17@rheinze08.github.io
-DTSTAMP:20261212T043015Z
+DTSTAMP:20261213T031719Z
 DTSTART:20261217T150000Z
 DTEND:20261217T213000Z
 SUMMARY:Moving Out of State Sal
 LOCATION:Helotes\, TX 78023 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles and kitchen.\nHours: 9 AM –
-  3:30 PM (Thursday\, December 17\, local to San Antonio).\nOriginal listi
- ng (EstateSales.net): https://www.estatesales.net/TX/Helotes/78023/519014
- 1\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8a4
- 0e719bd24a15a/\nConfirm the address and hours on the original listing bef
- ore you travel.
+DESCRIPTION:Round dining tables with upholstered chairs\, a beige sofa wit
+ h dark pillows\, floral rugs and a wall mirror.\nHours: 9 AM – 3:30 PM 
+ (Thursday\, December 17\, local to San Antonio).\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TX/Helotes/78023/5190141\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/8a40e719bd24
+ a15a/\nConfirm the address and hours on the original listing before you t
+ ravel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8a40e719bd24a15a/
 END:VEVENT
 END:VCALENDAR

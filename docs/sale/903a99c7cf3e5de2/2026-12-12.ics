@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:903a99c7cf3e5de2-2026-12-12@rheinze08.github.io
-DTSTAMP:20261212T043015Z
+DTSTAMP:20261213T031719Z
 DTSTART:20261212T160000Z
 DTEND:20261212T230000Z
 SUMMARY:Estate
 LOCATION:5827 W Cholla St\, Glendale\, AZ 85302
-DESCRIPTION:Tools\, furniture\, kitchen\, art and electronics.\nHours: 9 A
- M – 4 PM (Saturday\, December 12\, local to Phoenix).\nOriginal listing
-  (EstateSales.net): https://www.estatesales.net/AZ/Glendale/85302/5186487
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/903a
- 99c7cf3e5de2/\nConfirm the address and hours on the original listing befo
- re you travel.
+DESCRIPTION:The photos show a dresser with a mirror\, a dark bed frame and
+  a mobility scooter beside a filing cabinet.\nHours: 9 AM – 4 PM (Satur
+ day\, December 12\, local to Phoenix).\nOriginal listing (EstateSales.net
+ ): https://www.estatesales.net/AZ/Glendale/85302/5186487\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/903a99c7cf3e5de2/\nCo
+ nfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/903a99c7cf3e5de2/
 END:VEVENT
 END:VCALENDAR

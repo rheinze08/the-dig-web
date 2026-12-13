@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38483d52c1ae4693-2026-12-17@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261217T150000Z
+DTEND:20261217T190000Z
+SUMMARY:Happy Holidays from Fab Finds MCM Vintage Bikes Tools Polk Jewelry
+  Furniture
+LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 8 AM – 12 PM (Thursday\, December 17\, local to Phoenix).\nRun by Fab
+  Finds Moving & Estate Sales.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/AZ/Sun-City-West/85375/5183136\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/38483d52c1ae4693/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/38483d52c1ae4693/
+END:VEVENT
+END:VCALENDAR

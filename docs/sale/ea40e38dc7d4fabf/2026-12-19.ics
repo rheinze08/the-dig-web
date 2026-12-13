@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea40e38dc7d4fabf-2026-12-19@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261219T150000Z
+DTEND:20261219T210000Z
+SUMMARY:Country Christmas Extravaganza!
+LOCATION:Shavano Park\, TX 78231 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 9 AM – 3 PM (Saturday\, December 19\, local to San Antonio).\nRun by
+  Caring Transitions Of San Antonio North.\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/TX/San-Antonio/78231/5190717\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/ea40e38dc7d4fab
+ f/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/ea40e38dc7d4fabf/
+END:VEVENT
+END:VCALENDAR

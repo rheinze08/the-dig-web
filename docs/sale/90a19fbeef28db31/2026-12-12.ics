@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90a19fbeef28db31-2026-12-12@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate Sale Dec 12-13th
+LOCATION:126 Ashland Dr\, San Antonio\, TX
+DESCRIPTION:Clothing and christmas decor.\nHours: Opens 9 AM (Saturday\, D
+ ecember 12\, local to San Antonio).\nOriginal listing (Craigslist San Ant
+ onio): https://www.craigslist.org/view/d/san-antonio-estate-sale-dec-12-1
+ 3th/7qHRLbWEVA7NNKtzQhpDYN\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/90a19fbeef28db31/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/90a19fbeef28db31/
+END:VEVENT
+END:VCALENDAR

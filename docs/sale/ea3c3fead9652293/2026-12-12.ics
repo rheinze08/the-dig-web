@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea3c3fead9652293-2026-12-12@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261212T170000Z
+DTEND:20261212T230000Z
+SUMMARY:Electronics Galore! An Audiophile's Paradise & Outdoor Enthusiast'
+ s Dream!
+LOCATION:901 Sage Ct.\, Lafayette\, CO 80026
+DESCRIPTION:Tools\, furniture\, vehicles\, clothing and electronics.\nHour
+ s: 10 AM – 4 PM (Saturday\, December 12\, local to Denver).\nRun by Car
+ ing Transitions of Northwest Denver.\nOriginal listing (EstateSales.org):
+  https://estatesales.org/estate-sales/co/lafayette/80026/electronics-galo
+ re-an-audiophiles-paradise-2478069\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/ea3c3fead9652293/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ea3c3fead9652293/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fb4787cb6fba6c6-2026-12-20@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:Huge Warehouse Sale Collectibles Comics Watches Tools Hobby Items 
+ Kitchen Household
+LOCATION:3903 Eisenhauer\, San Antonio\, TX 78218
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 4 PM (Sunday\, December 20\, local to San Antonio).\nRun by Al
+ amo City Mercantale.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/San-Antonio/78218/5190504\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/7fb4787cb6fba6c6/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7fb4787cb6fba6c6/
+END:VEVENT
+END:VCALENDAR

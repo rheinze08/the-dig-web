@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:697ed0a9dc3a90ce-2026-12-18@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261218T150000Z
+DTEND:20261218T220000Z
+SUMMARY:River Oaks Luxury & Couture Estate Sale
+LOCATION:Houston\, TX 77098 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 4 PM (Friday\, December 18\, local to Houston).\nRun by HTX
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Houston/77098/5147016\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/697ed0a9dc3a90ce/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/697ed0a9dc3a90ce/
+END:VEVENT
+END:VCALENDAR

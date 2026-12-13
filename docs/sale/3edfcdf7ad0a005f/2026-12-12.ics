@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3edfcdf7ad0a005f-2026-12-12@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+SUMMARY:HUGE PRIVATE LEGO SALE
+LOCATION:12343 E Mountain View Rd\, Scottsdale\, AZ 85259
+DESCRIPTION:Collectibles\, vehicles\, toys & games and christmas decor.\nH
+ ours: 9 AM – 12 PM (Saturday\, December 12\, local to Phoenix).\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/AZ/Scottsdale/8
+ 5259/5190558\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/3edfcdf7ad0a005f/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3edfcdf7ad0a005f/
+END:VEVENT
+END:VCALENDAR

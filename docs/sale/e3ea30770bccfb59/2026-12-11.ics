@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e3ea30770bccfb59-2026-12-11@rheinze08.github.io
-DTSTAMP:20261212T043015Z
+DTSTAMP:20261213T031719Z
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
 SUMMARY:Amazing Estate Sale in Clear Lake!
@@ -13,10 +13,10 @@ LOCATION:3911 Park Circle Way\, Houston\, TX 77059
 DESCRIPTION:Kitchen counters hold a red stand mixer\, domed cake stands\, 
  covered casserole dishes\, floral teacups and goblets.\nHours: 10 AM – 
  4 PM (Friday\, December 11\, local to Houston).\nRun by J&a Findings.\nOr
- iginal listing (Craigslist Houston): https://www.craigslist.org/view/d/ho
- uston-estate-sale-in-clear-lake/8sqjaDuUfd89QewY9LZyFq\nSale page on The 
- Dig: https://rheinze08.github.io/the-dig-web/sale/e3ea30770bccfb59/\nConf
- irm the address and hours on the original listing before you travel.
+ iginal listing (EstateSales.net): https://www.estatesales.net/TX/Houston/
+ 77059/5188161\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/e3ea30770bccfb59/\nConfirm the address and hours on the original
+  listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e3ea30770bccfb59/
 END:VEVENT
 END:VCALENDAR

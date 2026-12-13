@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2971a93342d136cf-2026-12-19@rheinze08.github.io
+DTSTAMP:20261213T031719Z
+DTSTART:20261219T150000Z
+DTEND:20261219T210000Z
+SUMMARY:Treasures\, Trinkets & Timeless Style
+LOCATION:Austin\, TX 78758 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Saturday\, December 19\, local to Austin
+ ).\nRun by Timeless Estate Sale.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/Austin/78758/5190612\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/2971a93342d136cf/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2971a93342d136cf/
+END:VEVENT
+END:VCALENDAR
