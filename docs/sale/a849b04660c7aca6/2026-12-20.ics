@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a849b04660c7aca6-2026-12-20@rheinze08.github.io
-DTSTAMP:20261213T031719Z
+DTSTAMP:20261214T023849Z
 DTSTART:20261220T140000Z
 DTEND:20261220T230000Z
 SUMMARY:MAGNIFICENT MT. JULIET ESTATE SALE!!
 LOCATION:Mount Juliet\, TN 37122 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, china\, crystal and christmas decor.\nHour
- s: 8 AM – 5 PM (Sunday\, December 20\, local to Nashville).\nRun by Est
- ate Sales By Sheila.\nOriginal listing (EstateSales.org): https://estates
- ales.org/estate-sales/tn/mt-juliet/37122/marvelous-mt-juliet-estate-sale-
- 2476298\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
- le/a849b04660c7aca6/\nConfirm the address and hours on the original listi
- ng before you travel.
+DESCRIPTION:Photos show two four-poster beds\, a patchwork quilt\, matchin
+ g lamps and wall-mounted deer and pronghorn heads.\nHours: 8 AM – 5 PM 
+ (Sunday\, December 20\, local to Nashville).\nRun by Estate Sales By Shei
+ la.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
+ ales/tn/mt-juliet/37122/marvelous-mt-juliet-estate-sale-2476298\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/a849b04660c7ac
+ a6/\nConfirm the address and hours on the original listing before you tra
+ vel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a849b04660c7aca6/
 END:VEVENT
 END:VCALENDAR

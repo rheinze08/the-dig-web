@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f8cf0078f716f2fd-2026-12-14@rheinze08.github.io
-DTSTAMP:20261213T031719Z
+DTSTAMP:20261214T023849Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Lenox \, Waterford\, D56 and More Final Sale!
 LOCATION:Austin\, TX 78728 (Address releases Friday 9:00 AM)
-DESCRIPTION:Collectibles and christmas decor.\nHours: Opens 9 AM (Monday\,
-  December 14\, local to Austin).\nRun by Southern Eccentrics LLC.\nOrigin
- al listing (EstateSales.net): https://www.estatesales.net/TX/Austin/78728
- /5190651\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
- ale/f8cf0078f716f2fd/\nConfirm the address and hours on the original list
- ing before you travel.
+DESCRIPTION:Photos show Department 56 village boxes\, green ball ornaments
+  and small gold-colored Christmas trees.\nHours: Opens 9 AM (Monday\, Dec
+ ember 14\, local to Austin).\nRun by Southern Eccentrics LLC.\nOriginal l
+ isting (EstateSales.net): https://www.estatesales.net/TX/Austin/78728/519
+ 0651\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ f8cf0078f716f2fd/\nConfirm the address and hours on the original listing 
+ before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f8cf0078f716f2fd/
 END:VEVENT
 END:VCALENDAR

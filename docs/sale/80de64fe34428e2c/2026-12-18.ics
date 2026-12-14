@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80de64fe34428e2c-2026-12-18@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261218T150000Z
+DTEND:20261218T190000Z
+SUMMARY:Joan and Marty’s Estate Sale
+LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and figurines.\n
+ Hours: 8 AM – 12 PM (Friday\, December 18\, local to Phoenix).\nRun by 
+ Joan and Marty's Estate Sales.\nOriginal listing (EstateSales.net): https
+ ://www.estatesales.net/AZ/Sun-City-West/85375/5191329\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/80de64fe34428e2c/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/80de64fe34428e2c/
+END:VEVENT
+END:VCALENDAR

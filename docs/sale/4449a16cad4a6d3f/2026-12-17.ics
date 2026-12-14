@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4449a16cad4a6d3f-2026-12-17@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261217T150000Z
+DTEND:20261217T230000Z
+SUMMARY:Alisha's Southern Living
+LOCATION:Argyle\, TX 76226 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, kitchen\, clothing and antiques.\nHours
+ : 9 AM – 5 PM (Thursday\, December 17\, local to Dallas–Fort Worth).\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Argyl
+ e/76226/5191023\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/4449a16cad4a6d3f/\nConfirm the address and hours on the origin
+ al listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4449a16cad4a6d3f/
+END:VEVENT
+END:VCALENDAR

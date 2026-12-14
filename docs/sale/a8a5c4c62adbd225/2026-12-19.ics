@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a8a5c4c62adbd225-2026-12-19@rheinze08.github.io
-DTSTAMP:20261213T031719Z
+DTSTAMP:20261214T023849Z
 DTSTART:20261219T130000Z
 DTEND:20261219T220000Z
 SUMMARY:Bent Tree Village Estate Sale - North Dallas
 LOCATION:5012 Briar Tree Dr.\, Dallas\, TX 75248
-DESCRIPTION:Furniture and art.\nHours: 7 AM – 4 PM (Saturday\, December 
- 19\, local to Dallas–Fort Worth).\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/TX/Dallas/75248/5190804\nSale page on The Dig
- : https://rheinze08.github.io/the-dig-web/sale/a8a5c4c62adbd225/\nConfirm
-  the address and hours on the original listing before you travel.
+DESCRIPTION:Photos show a white chest of drawers\, a bicycle beside floral
+  dining chairs and two lamps below a round mirror.\nHours: 7 AM – 4 PM 
+ (Saturday\, December 19\, local to Dallas–Fort Worth).\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/TX/Dallas/75248/5190804\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a8a5c
+ 4c62adbd225/\nConfirm the address and hours on the original listing befor
+ e you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a8a5c4c62adbd225/
 END:VEVENT
 END:VCALENDAR

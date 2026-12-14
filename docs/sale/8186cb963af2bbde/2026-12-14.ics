@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8186cb963af2bbde-2026-12-14@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Estate sale new items every hour
+LOCATION:501 e pegasus dr 85283 near Rural Rd/Guadalupe Rd\, Tempe\, AZ
+DESCRIPTION:Kitchen\, clothing\, art\, electronics and toys & games.\nHour
+ s: Hours not listed (Monday\, December 14\, local to Phoenix).\nOriginal 
+ listing (Craigslist Phoenix): https://www.craigslist.org/view/d/tempe-est
+ ate-sale-new-items-every-hour/vsp6ite1red3mJjFGEhCja\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/8186cb963af2bbde/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8186cb963af2bbde/
+END:VEVENT
+END:VCALENDAR

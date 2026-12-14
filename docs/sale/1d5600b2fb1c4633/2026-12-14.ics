@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d5600b2fb1c4633-2026-12-14@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261214T190000Z
+DTEND:20261215T010000Z
+SUMMARY:Furnished Home in Storage Unit
+LOCATION:14500 E CRESTLINE DRIVE\, Aurora\, CO 80015
+DESCRIPTION:Furniture\, kitchen and clothing.\nHours: 12 PM – 6 PM (Mond
+ ay\, December 14\, local to Denver).\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/CO/Aurora/80015/5191149\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/1d5600b2fb1c4633/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1d5600b2fb1c4633/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39b438b8adcbe580-2026-12-14@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261214T160000Z
+DTEND:20261214T220000Z
+SUMMARY:75 % OFF BLOWOUT SALE!!!!!
+LOCATION:3911 Park Circle Way\, Houston\, TX 77059
+DESCRIPTION:Hours: 10 AM – 4 PM (Monday\, December 14\, local to Houston
+ ).\nRun by J&a Findings.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/TX/Houston/77059/5191335\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/39b438b8adcbe580/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/39b438b8adcbe580/
+END:VEVENT
+END:VCALENDAR

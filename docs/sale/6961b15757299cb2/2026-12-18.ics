@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6961b15757299cb2-2026-12-18@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:Scottsdale Estate Sale!! Art Glass\, Antiques\, Full Estate!!
+LOCATION:Scottsdale\, AZ 85257 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: 8 
+ AM – 2 PM (Friday\, December 18\, local to Phoenix).\nRun by Fidelity E
+ state Services - Auctioneers & Appraisers.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/AZ/Scottsdale/85257/5191209\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/6961b15757299cb
+ 2/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/6961b15757299cb2/
+END:VEVENT
+END:VCALENDAR

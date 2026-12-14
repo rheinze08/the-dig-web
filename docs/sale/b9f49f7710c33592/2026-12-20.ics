@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b9f49f7710c33592-2026-12-20@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261220T150000Z
+DTEND:20261220T200000Z
+SUMMARY:Merry Finds & Holiday Treasures – Lewisville Estate Sale!
+LOCATION:Lewisville\, TX 75056 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 9 AM – 2 PM (Sunday\, December 20\, local to Dallas–Fort Wo
+ rth).\nRun by Lonestar Estate Sales &liquidation LLC.\nOriginal listing (
+ EstateSales.net): https://www.estatesales.net/TX/The-Colony/75056/5190900
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/b9f4
+ 9f7710c33592/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b9f49f7710c33592/
+END:VEVENT
+END:VCALENDAR

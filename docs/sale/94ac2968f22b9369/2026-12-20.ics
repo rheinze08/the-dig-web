@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94ac2968f22b9369-2026-12-20@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261220T150000Z
+DTEND:20261220T210000Z
+SUMMARY:Designer Handbag\, Jewelry & Home Decor Sale in Buckhead
+LOCATION:Atlanta\, GA 30324 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and toys & games.\nHo
+ urs: 10 AM – 4 PM (Sunday\, December 20\, local to Atlanta).\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30324/5
+ 191266\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/94ac2968f22b9369/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/94ac2968f22b9369/
+END:VEVENT
+END:VCALENDAR

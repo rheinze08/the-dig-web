@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:757a81fedf7aa376-2026-12-18@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261218T150000Z
+DTEND:20261218T230000Z
+SUMMARY:Awesome Sale in Arlington
+LOCATION:Arlington\, TX 76017 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen and art.\nHours: 9 AM – 5 PM (Friday\, D
+ ecember 18\, local to Dallas–Fort Worth).\nRun by Southern Revival Esta
+ te Sales & Marketplace.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TX/Arlington/76017/5191158\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/757a81fedf7aa376/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/757a81fedf7aa376/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f1f05f32aeba10e-2026-12-27@rheinze08.github.io
+DTSTAMP:20261214T023849Z
+DTSTART:20261227T150000Z
+DTEND:20261227T220000Z
+SUMMARY:~Incredible Collectors Dream Sale in Plano! More info coming soon!
+LOCATION:Plano\, TX 75075 (Address releases Friday 9:00 AM)
+DESCRIPTION:Collectibles.\nHours: 9 AM – 4 PM (Sunday\, December 27\, lo
+ cal to Dallas–Fort Worth).\nRun by DFW Estate Liquidators.\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TX/Plano/75075/51802
+ 47\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8f
+ 1f05f32aeba10e/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8f1f05f32aeba10e/
+END:VEVENT
+END:VCALENDAR
