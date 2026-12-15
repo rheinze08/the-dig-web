@@ -9,16 +9,16 @@
       "status": "live",
       "timeZone": "America/Chicago",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/houston/sales.json",
-      "collectedAt": "2026-12-14T02:17:41.549Z",
-      "sales": 12,
-      "indexCount": 12,
-      "cleanRuns": 10,
-      "weekendSales": 1,
-      "salePages": 12,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:09:13.234Z",
+      "sales": 13,
+      "indexCount": 13,
+      "cleanRuns": 12,
+      "weekendSales": 12,
+      "salePages": 13,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -27,16 +27,16 @@
       "status": "live",
       "timeZone": "America/Chicago",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/dallas-fort-worth/sales.json",
-      "collectedAt": "2026-12-14T02:19:23.545Z",
+      "collectedAt": "2026-12-15T08:12:17.099Z",
       "sales": 40,
       "indexCount": 40,
-      "cleanRuns": 10,
-      "weekendSales": 3,
+      "cleanRuns": 12,
+      "weekendSales": 35,
       "salePages": 40,
-      "builtFor": "2026-12-13",
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -45,16 +45,16 @@
       "status": "live",
       "timeZone": "America/Chicago",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/austin/sales.json",
-      "collectedAt": "2026-12-14T02:19:53.604Z",
-      "sales": 7,
-      "indexCount": 7,
-      "cleanRuns": 10,
-      "weekendSales": 3,
-      "salePages": 7,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:12:52.102Z",
+      "sales": 8,
+      "indexCount": 8,
+      "cleanRuns": 12,
+      "weekendSales": 7,
+      "salePages": 8,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -63,16 +63,16 @@
       "status": "live",
       "timeZone": "America/Chicago",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/san-antonio/sales.json",
-      "collectedAt": "2026-12-14T02:20:39.247Z",
-      "sales": 15,
-      "indexCount": 15,
-      "cleanRuns": 10,
-      "weekendSales": 2,
-      "salePages": 15,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:13:43.514Z",
+      "sales": 18,
+      "indexCount": 18,
+      "cleanRuns": 12,
+      "weekendSales": 15,
+      "salePages": 18,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -81,16 +81,16 @@
       "status": "live",
       "timeZone": "America/Phoenix",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/phoenix/sales.json",
-      "collectedAt": "2026-12-14T02:21:44.464Z",
-      "sales": 19,
-      "indexCount": 19,
-      "cleanRuns": 10,
-      "weekendSales": 2,
-      "salePages": 19,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:14:52.995Z",
+      "sales": 24,
+      "indexCount": 24,
+      "cleanRuns": 12,
+      "weekendSales": 23,
+      "salePages": 24,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -99,16 +99,16 @@
       "status": "live",
       "timeZone": "America/New_York",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/atlanta/sales.json",
-      "collectedAt": "2026-12-14T02:22:48.847Z",
-      "sales": 16,
-      "indexCount": 16,
-      "cleanRuns": 10,
-      "weekendSales": 2,
-      "salePages": 16,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:16:54.794Z",
+      "sales": 23,
+      "indexCount": 23,
+      "cleanRuns": 12,
+      "weekendSales": 18,
+      "salePages": 23,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -117,16 +117,16 @@
       "status": "live",
       "timeZone": "America/Denver",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/denver/sales.json",
-      "collectedAt": "2026-12-14T02:23:19.673Z",
-      "sales": 12,
-      "indexCount": 12,
-      "cleanRuns": 10,
-      "weekendSales": 0,
-      "salePages": 12,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:17:30.342Z",
+      "sales": 18,
+      "indexCount": 18,
+      "cleanRuns": 12,
+      "weekendSales": 16,
+      "salePages": 18,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     {
@@ -135,39 +135,39 @@
       "status": "live",
       "timeZone": "America/Chicago",
       "feedUrl": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/nashville/sales.json",
-      "collectedAt": "2026-12-14T02:23:52.100Z",
-      "sales": 10,
-      "indexCount": 10,
-      "cleanRuns": 10,
-      "weekendSales": 0,
-      "salePages": 10,
-      "builtFor": "2026-12-13",
+      "collectedAt": "2026-12-15T08:18:05.377Z",
+      "sales": 12,
+      "indexCount": 12,
+      "cleanRuns": 12,
+      "weekendSales": 11,
+      "salePages": 12,
+      "builtFor": "2026-12-15",
       "weekend": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-18",
+        "2026-12-20"
       ]
     }
   ],
   "offSite": [],
-  "salePages": 131,
+  "salePages": 156,
   "enriched": {
-    "withRating": 131,
-    "withKeywords": 117,
-    "withContentsLine": 117,
-    "withContact": 113,
-    "withPhotoCount": 124,
-    "calendarFiles": 350
+    "withRating": 156,
+    "withKeywords": 143,
+    "withContentsLine": 143,
+    "withContact": 135,
+    "withPhotoCount": 151,
+    "calendarFiles": 403
   },
   "search": {
     "page": "https://rheinze08.github.io/the-dig-web/search/",
     "dataFile": "https://rheinze08.github.io/the-dig-web/search/data.json",
-    "records": 131,
+    "records": 156,
     "combinedFeed": "https://raw.githubusercontent.com/rheinze08/the-dig-data/main/search.json",
     "combinedFeedPublished": true,
     "combinedFeedProblem": null,
-    "categoriesFromCombinedFeed": 131,
+    "categoriesFromCombinedFeed": 156,
     "categoriesFromTitles": 0,
-    "photoSearchSales": 117
+    "photoSearchSales": 143
   },
   "app": {
     "tag": "v0.7.0",

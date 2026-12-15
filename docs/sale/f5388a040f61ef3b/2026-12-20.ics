@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f5388a040f61ef3b-2026-12-20@rheinze08.github.io
-DTSTAMP:20261214T023849Z
-DTSTART:20261220T160000Z
+DTSTAMP:20261215T085527Z
+DTSTART:20261220T153000Z
 DTEND:20261220T220000Z
 SUMMARY:BELLAIRE ELITE– Fine Art\, Sports Cards\, Jewelry\, Tools\, Ecle
  ctic Treasures & Extraordinary Finds
 LOCATION:Bellaire\, TX 77401 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, jewelry\, collectibles and art.\nHours: 10 AM – 4 PM
-  (Sunday\, December 20\, local to Houston).\nRun by River Oaks Estate Sal
- es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/B
- ellaire/77401/5167158\nSale page on The Dig: https://rheinze08.github.io/
- the-dig-web/sale/f5388a040f61ef3b/\nConfirm the address and hours on the 
- original listing before you travel.
+DESCRIPTION:Framed movie and exhibition posters hang alongside pictures of
+  a surfer and the California Raisins.\nHours: 9:30 AM – 4 PM (Sunday\, 
+ December 20\, local to Houston).\nRun by River Oaks Estate Sales.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TX/Bellaire/774
+ 01/5167158\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/f5388a040f61ef3b/\nConfirm the address and hours on the original li
+ sting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f5388a040f61ef3b/
 END:VEVENT
 END:VCALENDAR

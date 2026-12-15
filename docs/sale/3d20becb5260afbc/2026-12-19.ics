@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d20becb5260afbc-2026-12-19@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:PASADENA FULL HOUSE JUST IN TIME FOR CHRISTMAS
+LOCATION:Pasadena\, TX 77504 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 4 PM (Saturday\, December 19\, local to Houston).\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TX/Pasadena/77504/51
+ 91950\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /3d20becb5260afbc/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3d20becb5260afbc/
+END:VEVENT
+END:VCALENDAR

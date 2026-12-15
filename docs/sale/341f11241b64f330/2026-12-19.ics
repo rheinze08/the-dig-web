@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:341f11241b64f330-2026-12-19@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261219T140000Z
+DTEND:20261219T210000Z
+SUMMARY:Year End Finale at Chastain Park!
+LOCATION:Atlanta\, GA 30342 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, books\, art\, china and crystal.\nHours: 9 AM – 
+ 4 PM (Saturday\, December 19\, local to Atlanta).\nRun by Rhett's Estate 
+ Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/G
+ A/Atlanta/30342/5191947\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/341f11241b64f330/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/341f11241b64f330/
+END:VEVENT
+END:VCALENDAR

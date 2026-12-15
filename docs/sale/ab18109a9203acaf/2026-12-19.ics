@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab18109a9203acaf-2026-12-19@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261219T170000Z
+DTEND:20261219T210000Z
+SUMMARY:This sale is in Tarrytown! This Saturday and Sunday!
+LOCATION:Austin\, TX 78703 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, clothing and electronics.\nHours: 11 AM – 3 PM (
+ Saturday\, December 19\, local to Austin).\nRun by Estate Services of Aus
+ tin.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ Austin/78703/5191797\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/ab18109a9203acaf/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ab18109a9203acaf/
+END:VEVENT
+END:VCALENDAR

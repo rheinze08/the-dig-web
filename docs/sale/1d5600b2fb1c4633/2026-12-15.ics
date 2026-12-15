@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1d5600b2fb1c4633-2026-12-15@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261215T160000Z
 DTEND:20261215T230000Z
 SUMMARY:Furnished Home in Storage Unit
 LOCATION:14500 E CRESTLINE DRIVE\, Aurora\, CO 80015
-DESCRIPTION:Furniture\, kitchen and clothing.\nHours: 9 AM – 4 PM (Tuesd
- ay\, December 15\, local to Denver).\nOriginal listing (EstateSales.net):
-  https://www.estatesales.net/CO/Aurora/80015/5191149\nSale page on The Di
- g: https://rheinze08.github.io/the-dig-web/sale/1d5600b2fb1c4633/\nConfir
- m the address and hours on the original listing before you travel.
+DESCRIPTION:A beige sofa stands on end near a plant stand\, a small two-do
+ or cabinet and a floral chair.\nHours: 9 AM – 4 PM (Tuesday\, December 
+ 15\, local to Denver).\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/CO/Aurora/80015/5191149\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/1d5600b2fb1c4633/\nConfirm the address 
+ and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1d5600b2fb1c4633/
 END:VEVENT
 END:VCALENDAR

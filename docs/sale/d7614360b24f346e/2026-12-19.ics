@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d7614360b24f346e-2026-12-19@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Dallas Estate Sale
-LOCATION:Dallas\, TX 75206 (Address releases Thursday 9:00 AM)
+LOCATION:5914 Vanderbilt Ave\, Dallas\, TX 75206
 DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, December 19\, local to Dallas
  –Fort Worth).\nRun by Cowtown Liquidation.\nOriginal listing (EstateSal
- es.net): https://www.estatesales.net/TX/Dallas/75206/5160654\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e/
- \nConfirm the address and hours on the original listing before you travel
- .
+ es.org): https://estatesales.org/estate-sales/tx/dallas/75206/dallas-esta
+ te-sale-2473845\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/d7614360b24f346e/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e/
 END:VEVENT
 END:VCALENDAR

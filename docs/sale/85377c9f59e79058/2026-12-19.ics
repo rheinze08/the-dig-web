@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:85377c9f59e79058-2026-12-19@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261219T170000Z
+DTEND:20261219T210000Z
+SUMMARY:GIANT ONE DAY ONLY ESTATE SALE\, 25% OFF EVERYTHING! BEDS\, FURNIT
+ URE\, JEWELRY & MORE!
+LOCATION:Aurora\, CO 80018 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, clothing and art.\nHours: 10 AM 
+ – 2 PM (Saturday\, December 19\, local to Denver).\nOriginal listing (E
+ stateSales.net): https://www.estatesales.net/CO/Aurora/80018/5191407\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/85377c9f5
+ 9e79058/\nConfirm the address and hours on the original listing before yo
+ u travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/85377c9f59e79058/
+END:VEVENT
+END:VCALENDAR

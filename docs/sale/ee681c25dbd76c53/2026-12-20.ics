@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee681c25dbd76c53-2026-12-20@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261220T160000Z
+DTEND:20261220T220000Z
+SUMMARY:HEAVY DISCOUNTED TWO DAY SALE: SUNDAY $20 DOLLAR BOX DEAL
+LOCATION:Lago Vista\, TX 78645 (Address releases Friday 9:00 AM)
+DESCRIPTION:Collectibles.\nHours: 10 AM – 4 PM (Sunday\, December 20\, l
+ ocal to Austin).\nRun by My Estate To Liquidate.\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TX/Leander/78645/5191554\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/ee681c25dbd7
+ 6c53/\nConfirm the address and hours on the original listing before you t
+ ravel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ee681c25dbd76c53/
+END:VEVENT
+END:VCALENDAR

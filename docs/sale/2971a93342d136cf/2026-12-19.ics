@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2971a93342d136cf-2026-12-19@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261219T150000Z
 DTEND:20261219T200000Z
 SUMMARY:New photos added daily! Treasures\, Trinkets & Timeless Style
 LOCATION:Austin\, TX 78758 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 2 PM (Saturday\, December 19\, local to Austin
- ).\nRun by Timeless Estate Sale.\nOriginal listing (EstateSales.net): htt
- ps://www.estatesales.net/TX/Austin/78758/5190612\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/2971a93342d136cf/\nConfirm th
- e address and hours on the original listing before you travel.
+DESCRIPTION:A table lamp has a swirled blue shade. One of five decorative 
+ boxes has a gold-colored lion on its lid.\nHours: 9 AM – 2 PM (Saturday
+ \, December 19\, local to Austin).\nRun by Timeless Estate Sale.\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/TX/Austin/78758/
+ 5190612\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/2971a93342d136cf/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2971a93342d136cf/
 END:VEVENT
 END:VCALENDAR

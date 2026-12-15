@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e4f992cf067034f-2026-12-15@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Designer Furniture in Dunwoody
+LOCATION:Atlanta\, GA 30338 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Furniture\, electronics and patio furniture.\nHours: Opens 12:
+ 30 PM (Tuesday\, December 15\, local to Atlanta).\nRun by Dunwoody Estate
+  Treasures.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/GA/Atlanta/30338/5191794\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/0e4f992cf067034f/\nConfirm the address and hours 
+ on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0e4f992cf067034f/
+END:VEVENT
+END:VCALENDAR

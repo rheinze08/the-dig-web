@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:534691e04d0eb33c-2026-12-18@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
 SUMMARY:TNT in Carrollton
 LOCATION:Carrollton\, TX 75007 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, jewelry\, vehicles\, clothing and antiques.\nHours: 10
-  AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Worth).\nRun 
- by TNT Estate Sale Services.\nOriginal listing (EstateSales.net): https:/
- /www.estatesales.net/TX/Carrollton/75007/5181555\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/\nConfirm th
- e address and hours on the original listing before you travel.
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 10 AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Worth).\
+ nRun by TNT Estate Sale Services.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Carrollton/75007/5181555\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/\nConfi
+ rm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/
 END:VEVENT
 END:VCALENDAR

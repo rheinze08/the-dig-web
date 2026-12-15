@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46e6b7eb01b92644-2026-12-30@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261230T150000Z
+DTEND:20261230T210000Z
+SUMMARY:Churchill Estates
+LOCATION:San Antonio\, TX 78248 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Wednesday\, December 30\, local to San A
+ ntonio).\nRun by Southern Charm Estate Sales.\nOriginal listing (EstateSa
+ les.net): https://www.estatesales.net/TX/San-Antonio/78248/5189007\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/46e6b7eb01b
+ 92644/\nConfirm the address and hours on the original listing before you 
+ travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/46e6b7eb01b92644/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bcb5e8934f51fb5e-2026-12-19@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Christmas Estate Sale In Prestonwood
 LOCATION:Dallas\, TX (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and cloth
- ing.\nHours: 9 AM – 4 PM (Saturday\, December 19\, local to Dallas–Fo
- rt Worth).\nOriginal listing (Craigslist Dallas / Fort Worth): https://ww
- w.craigslist.org/view/d/dallas-christmas-estate-sale-in/mN4XZNQoMSc14MyY7
- wHGgF\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
- /bcb5e8934f51fb5e/\nConfirm the address and hours on the original listing
-  before you travel.
+DESCRIPTION:A white patio table has matching chairs and a bench. Other pho
+ tos show wedge sandals\, sneakers and a wire reindeer.\nHours: 9 AM – 4
+  PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nOriginal li
+ sting (Craigslist Dallas / Fort Worth): https://www.craigslist.org/view/d
+ /dallas-christmas-estate-sale-in/mN4XZNQoMSc14MyY7wHGgF\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5e/\nCon
+ firm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5e/
 END:VEVENT
 END:VCALENDAR

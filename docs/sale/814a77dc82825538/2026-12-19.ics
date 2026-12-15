@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:814a77dc82825538-2026-12-19@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:ONE DAY STONE MOUNTAIN ESTATE EVERYTHING IS FREE
+LOCATION:1991 Mountain Creek Dr\, Stone Mountain\, GA 30087
+DESCRIPTION:Hours: 10 AM – 12 PM (Saturday\, December 19\, local to Atla
+ nta).\nRun by B&B Estate Sales and Appraisals.\nOriginal listing (EstateS
+ ales.org): https://estatesales.org/estate-sales/ga/stone-mountain/30087/o
+ ne-day-stone-mountain-estate-2478308\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/814a77dc82825538/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/814a77dc82825538/
+END:VEVENT
+END:VCALENDAR

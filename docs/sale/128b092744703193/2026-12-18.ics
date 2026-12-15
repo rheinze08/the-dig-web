@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:128b092744703193-2026-12-18@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261218T150000Z
-DTEND:20261218T200000Z
+DTEND:20261218T203000Z
 SUMMARY:SUN CITY 2 DAY SALE
 LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
 DESCRIPTION:Swan figures support a round glass tabletop. A floral bench an
- d a matching dresser and nightstand also appear.\nHours: 8 AM – 1 PM (F
- riday\, December 18\, local to Phoenix).\nRun by Imperial Estate Sales LL
- C.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Su
- n-City/85351/5170866\nSale page on The Dig: https://rheinze08.github.io/t
- he-dig-web/sale/128b092744703193/\nConfirm the address and hours on the o
- riginal listing before you travel.
+ d a matching dresser and nightstand also appear.\nHours: 8 AM – 1:30 PM
+  (Friday\, December 18\, local to Phoenix).\nRun by Imperial Estate Sales
+  LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ
+ /Sun-City/85351/5170866\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/128b092744703193/\nConfirm the address and hours on th
+ e original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/128b092744703193/
 END:VEVENT
 END:VCALENDAR

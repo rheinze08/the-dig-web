@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a95ea87f46d6fa41-2026-12-18@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261218T170000Z
+DTEND:20261218T210000Z
+SUMMARY:Gorgeous Pebble Creek sale by Everything4U Estate sales
+LOCATION:Goodyear\, AZ 85395 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and lamps.\nHours: 10 AM 
+ – 2 PM (Friday\, December 18\, local to Phoenix).\nRun by Everything4u.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Good
+ year/85395/5192292\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/a95ea87f46d6fa41/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a95ea87f46d6fa41/
+END:VEVENT
+END:VCALENDAR

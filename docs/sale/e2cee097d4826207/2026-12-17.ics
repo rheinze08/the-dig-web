@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2cee097d4826207-2026-12-17@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261217T140000Z
+DTEND:20261217T210000Z
+SUMMARY:Most everything $1 and Furniture $100 or less
+LOCATION:Lawrenceville\, GA 30044 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry and rugs.\nHours: 9 AM – 4 PM (Thursday\
+ , December 17\, local to Atlanta).\nRun by Better Buy It Now Estate Sales
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Law
+ renceville/30044/5191413\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/e2cee097d4826207/\nConfirm the address and hours on t
+ he original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e2cee097d4826207/
+END:VEVENT
+END:VCALENDAR

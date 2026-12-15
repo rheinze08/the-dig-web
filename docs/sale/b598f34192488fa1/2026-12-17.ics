@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b598f34192488fa1-2026-12-17@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261217T140000Z
+DTEND:20261217T230000Z
+SUMMARY:NICE ONE DAY NIPPERS CORNER ESTATE SALE!!!
+LOCATION:Nashville\, TN 37211 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, electronics\, china\, rugs and mirrors.\nHours: 8 
+ AM – 5 PM (Thursday\, December 17\, local to Nashville).\nRun by Estate
+  Sales By Sheila.\nOriginal listing (EstateSales.org): https://estatesale
+ s.org/estate-sales/tn/nashville/37211/nice-one-day-nippers-corner-2478239
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/b598
+ f34192488fa1/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b598f34192488fa1/
+END:VEVENT
+END:VCALENDAR

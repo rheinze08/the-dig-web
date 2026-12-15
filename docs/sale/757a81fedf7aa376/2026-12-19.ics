@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:757a81fedf7aa376-2026-12-19@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Awesome Sale in Arlington
 LOCATION:Arlington\, TX 76017 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen and art.\nHours: 9 AM – 3 PM (Saturday\,
-  December 19\, local to Dallas–Fort Worth).\nRun by Southern Revival Es
- tate Sales & Marketplace.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/TX/Arlington/76017/5191158\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/757a81fedf7aa376/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:A cushioned armchair has a matching ottoman. A tall bookcase h
+ olds history books\, a football and a model car.\nHours: 9 AM – 3 PM (S
+ aturday\, December 19\, local to Dallas–Fort Worth).\nRun by Southern R
+ evival Estate Sales & Marketplace.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/TX/Arlington/76017/5191158\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/757a81fedf7aa376/\nConfi
+ rm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/757a81fedf7aa376/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c54233569e1ff127-2026-12-18@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261218T140000Z
+DTEND:20261218T191500Z
+SUMMARY:AtoZ Estate Sales - Phoenix Estate Sale
+LOCATION:Phoenix\, AZ 85053 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and art.\nHours: 7 
+ AM – 12:15 PM (Friday\, December 18\, local to Phoenix).\nRun by A to Z
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/AZ/Phoenix/85053/5192340\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/c54233569e1ff127/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c54233569e1ff127/
+END:VEVENT
+END:VCALENDAR

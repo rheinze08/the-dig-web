@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d024f5dffbbf9184-2026-12-20@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Estate Sale
+LOCATION:1790 S Raritan Street near Jewell & Colorado\, Denver\, CO
+DESCRIPTION:Furniture\, kitchen\, clothing\, electronics and china.\nHours
+ : Opens 11 AM (Sunday\, December 20\, local to Denver).\nOriginal listing
+  (Craigslist Denver): https://www.craigslist.org/view/d/denver-estate-sal
+ e/iFej8BfUXyCLjXPSAGuXgo\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/d024f5dffbbf9184/\nConfirm the address and hours on t
+ he original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d024f5dffbbf9184/
+END:VEVENT
+END:VCALENDAR

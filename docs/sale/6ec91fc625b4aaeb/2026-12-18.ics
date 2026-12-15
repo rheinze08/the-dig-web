@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ec91fc625b4aaeb-2026-12-18@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261218T180000Z
+DTEND:20261219T010000Z
+SUMMARY:Mid-Century Modern Magic - Three Estate Clearance
+LOCATION:Fort Worth\, TX 76104 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, mid-century and christmas decor.\nHours:
+  12 PM – 7 PM (Friday\, December 18\, local to Dallas–Fort Worth).\nR
+ un by Simple Plenty.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/Fort-Worth/76104/5192388\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/6ec91fc625b4aaeb/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6ec91fc625b4aaeb/
+END:VEVENT
+END:VCALENDAR

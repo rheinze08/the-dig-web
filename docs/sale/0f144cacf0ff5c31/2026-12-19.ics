@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f144cacf0ff5c31-2026-12-19@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261219T160000Z
+DTEND:20261219T230000Z
+SUMMARY:Centennial Estate Sale: Antique Oak\, Fiestaware\, Hummels\, Wedgw
+ ood\, Trains\, Jukebox\, Original Art
+LOCATION:Centennial\, CO 80112 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 9 AM – 4 PM (Saturday\, December 19\, local to Denver).\nRun by Next
+  Chapter Estate Sales LLC.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/CO/Englewood/80112/5192652\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/0f144cacf0ff5c31/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0f144cacf0ff5c31/
+END:VEVENT
+END:VCALENDAR

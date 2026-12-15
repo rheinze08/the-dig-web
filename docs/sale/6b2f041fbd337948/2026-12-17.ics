@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b2f041fbd337948-2026-12-17@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261217T163000Z
+DTEND:20261217T220000Z
+SUMMARY:Private Sale by appointment only
+LOCATION:San Antonio\, TX 78260 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and clothing.\nH
+ ours: 10:30 AM – 4 PM (Thursday\, December 17\, local to San Antonio).\
+ nRun by Top Hat Estate Sales.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/San-Antonio/78260/5189427\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/6b2f041fbd337948/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6b2f041fbd337948/
+END:VEVENT
+END:VCALENDAR

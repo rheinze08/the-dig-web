@@ -5,18 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6961b15757299cb2-2026-12-18@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261218T150000Z
 DTEND:20261218T210000Z
-SUMMARY:Scottsdale Estate Sale!! Art Glass\, Antiques\, Full Estate!!
-LOCATION:Scottsdale\, AZ 85257 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: 8 
- AM – 2 PM (Friday\, December 18\, local to Phoenix).\nRun by Fidelity E
- state Services - Auctioneers & Appraisers.\nOriginal listing (EstateSales
- .net): https://www.estatesales.net/AZ/Scottsdale/85257/5191209\nSale page
-  on The Dig: https://rheinze08.github.io/the-dig-web/sale/6961b15757299cb
- 2/\nConfirm the address and hours on the original listing before you trav
- el.
+SUMMARY:FRIDAY Scottsdale Estate Sale! Mid Century Furniture\, Art Glass\,
+  Antiques\, Native Rugs\, Jewelry !
+LOCATION:814 N 82nd ST\, Scottsdale\, AZ 85257
+DESCRIPTION:A red glass with a Blenko label sits among flared vases\, a ye
+ llow bowl and a striped martini glass.\nHours: 8 AM – 2 PM (Friday\, De
+ cember 18\, local to Phoenix).\nRun by Fidelity Estate Services - Auction
+ eers & Appraisers.\nOriginal listing (EstateSales.org): https://estatesal
+ es.org/estate-sales/az/scottsdale/85257/friday-scottsdale-estate-sale-mid
+ -2478365\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/6961b15757299cb2/\nConfirm the address and hours on the original list
+ ing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6961b15757299cb2/
 END:VEVENT
 END:VCALENDAR

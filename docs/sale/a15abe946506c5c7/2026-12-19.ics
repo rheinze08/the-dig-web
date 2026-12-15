@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a15abe946506c5c7-2026-12-19@rheinze08.github.io
-DTSTAMP:20261214T023849Z
+DTSTAMP:20261215T085527Z
 DTSTART:20261219T160000Z
 DTEND:20261219T210000Z
 SUMMARY:SANTA'S COMING to our vintage lantern\,tools & collectibles estate
   sale
 LOCATION:Denver\, CO 80231 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, collectibles\, antiques and christmas decor.\nHours: 9
-  AM – 2 PM (Saturday\, December 19\, local to Denver).\nRun by Front Po
- rch Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
- sales.net/CO/Denver/80231/5190969\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/a15abe946506c5c7/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:Photos show a Hot Wheels car\, a red toy tractor\, a Cornhuske
+ rs license plate and a candlestick phone.\nHours: 9 AM – 2 PM (Saturday
+ \, December 19\, local to Denver).\nRun by Front Porch Estate Sales.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/CO/Denver/80
+ 231/5190969\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/a15abe946506c5c7/\nConfirm the address and hours on the original l
+ isting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a15abe946506c5c7/
 END:VEVENT
 END:VCALENDAR

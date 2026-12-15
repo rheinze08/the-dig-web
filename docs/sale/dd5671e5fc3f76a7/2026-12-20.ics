@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd5671e5fc3f76a7-2026-12-20@rheinze08.github.io
+DTSTAMP:20261215T085527Z
+DTSTART:20261220T170000Z
+DTEND:20261220T210000Z
+SUMMARY:LAST ESTATE SALE OF THE YEAR SAN ANTONIO!!!
+LOCATION:Boerne\, TX 78015 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Collectibles.\nHours: 11 AM – 3 PM (Sunday\, December 20\, l
+ ocal to San Antonio).\nRun by My Estate To Liquidate.\nOriginal listing (
+ EstateSales.net): https://www.estatesales.net/TX/Boerne/78015/5191548\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/dd5671e5
+ fc3f76a7/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/dd5671e5fc3f76a7/
+END:VEVENT
+END:VCALENDAR
