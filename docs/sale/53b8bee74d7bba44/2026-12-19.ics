@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:53b8bee74d7bba44-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Husband and wife Estate sales
-LOCATION:Mesa\, AZ 85202 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 8 AM – 2 PM (Saturday\, December 19\, local to Phoenix).\nRun by Husb
- and And Wife Estate Sales.\nOriginal listing (EstateSales.net): https://w
- ww.estatesales.net/AZ/Mesa/85202/5193108\nSale page on The Dig: https://r
- heinze08.github.io/the-dig-web/sale/53b8bee74d7bba44/\nConfirm the addres
- s and hours on the original listing before you travel.
+LOCATION:2134 W Posada Ave\, Mesa\, AZ 85202
+DESCRIPTION:Photos show a white BMW convertible\, model cars and trucks\, 
+ framed art and a Justice League of America cover.\nHours: 8 AM – 2 PM (
+ Saturday\, December 19\, local to Phoenix).\nRun by Husband And Wife Esta
+ te Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/AZ/Mesa/85202/5193108\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/53b8bee74d7bba44/\nConfirm the address and hours on th
+ e original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/53b8bee74d7bba44/
 END:VEVENT
 END:VCALENDAR

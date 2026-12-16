@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0c33ab13ec698374-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261218T170000Z
 DTEND:20261218T220000Z
 SUMMARY:16415 Grays Way
 LOCATION:Broomfield\, CO 80023 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and books.\nHours: 
- 10 AM – 3 PM (Friday\, December 18\, local to Denver).\nRun by Family N
- est Of Boulder.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/CO/Broomfield/80023/5193582\nSale page on The Dig: https://rheinz
- e08.github.io/the-dig-web/sale/0c33ab13ec698374/\nConfirm the address and
-  hours on the original listing before you travel.
+DESCRIPTION:Photos show Tolkien books\, a desk with a rolling chair\, a di
+ ning table and chairs\, and a black armchair with an ottoman.\nHours: 10 
+ AM – 3 PM (Friday\, December 18\, local to Denver).\nRun by Family Nest
+  Of Boulder.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/CO/Broomfield/80023/5193582\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/0c33ab13ec698374/\nConfirm the address and ho
+ urs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0c33ab13ec698374/
 END:VEVENT
 END:VCALENDAR

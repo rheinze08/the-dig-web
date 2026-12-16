@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:630f565875b515b9-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:An Estate Sale YOU DONT WANT TO MISS!
 LOCATION:6523 SUMMIT RIDGE CT.\, Houston\, TX
-DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: Op
- ens 10 AM (Saturday\, December 19\, local to Houston).\nOriginal listing 
- (Craigslist Houston): https://www.craigslist.org/view/d/houston-an-estate
- -sale-you-dont-want-to/vM65wgN1wccQTP7Dg8MwS5\nSale page on The Dig: http
- s://rheinze08.github.io/the-dig-web/sale/630f565875b515b9/\nConfirm the a
- ddress and hours on the original listing before you travel.
+DESCRIPTION:Photos show a black upright piano and bench\, framed artwork\,
+  a pedestal table and a swing-arm floor lamp.\nHours: Opens 10 AM (Saturd
+ ay\, December 19\, local to Houston).\nOriginal listing (Craigslist Houst
+ on): https://www.craigslist.org/view/d/houston-an-estate-sale-you-dont-wa
+ nt-to/vM65wgN1wccQTP7Dg8MwS5\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/630f565875b515b9/\nConfirm the address and hours 
+ on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/630f565875b515b9/
 END:VEVENT
 END:VCALENDAR

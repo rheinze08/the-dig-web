@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f2ae6bd828eb8301-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261218T150000Z
 DTEND:20261218T210000Z
 SUMMARY:A Fun\, Eclectic Oak Hill Area Moving Sale | Dec 18th–20th
 LOCATION:Nashville\, TN 37220 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, clothing and art.\nHours:
-  9 AM – 3 PM (Friday\, December 18\, local to Nashville).\nRun by Blvd 
- Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/TN/Nashville/37220/5193264\nSale page on The Dig: https://rheinze08
- .github.io/the-dig-web/sale/f2ae6bd828eb8301/\nConfirm the address and ho
- urs on the original listing before you travel.
+DESCRIPTION:Two pairs of coveralls hang behind a storage trunk. Other phot
+ os show suitcases\, quilts and a highboy dresser.\nHours: 9 AM – 3 PM (
+ Friday\, December 18\, local to Nashville).\nRun by Blvd Estate Sales.\nO
+ riginal listing (EstateSales.net): https://www.estatesales.net/TN/Nashvil
+ le/37220/5193264\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/f2ae6bd828eb8301/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f2ae6bd828eb8301/
 END:VEVENT
 END:VCALENDAR

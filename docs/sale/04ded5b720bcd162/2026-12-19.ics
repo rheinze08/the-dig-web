@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:04ded5b720bcd162-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261219T160000Z
 DTEND:20261219T210000Z
 SUMMARY:Designer Sale Part Deux
 LOCATION:Phoenix\, AZ 85014 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Art\, antiques and christmas decor.\nHours: 9 AM – 2 PM (Sat
- urday\, December 19\, local to Phoenix).\nRun by The Fancy Foo.\nOriginal
-  listing (EstateSales.net): https://www.estatesales.net/AZ/Phoenix/85014/
- 5193042\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
- le/04ded5b720bcd162/\nConfirm the address and hours on the original listi
- ng before you travel.
+DESCRIPTION:Six framed pictures show sailboats\, waterfront buildings and 
+ palm trees in bright colors.\nHours: 9 AM – 2 PM (Saturday\, December 1
+ 9\, local to Phoenix).\nRun by The Fancy Foo.\nOriginal listing (EstateSa
+ les.net): https://www.estatesales.net/AZ/Phoenix/85014/5193042\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/04ded5b720bcd16
+ 2/\nConfirm the address and hours on the original listing before you trav
+ el.
 URL:https://rheinze08.github.io/the-dig-web/sale/04ded5b720bcd162/
 END:VEVENT
 END:VCALENDAR

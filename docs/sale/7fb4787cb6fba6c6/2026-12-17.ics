@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7fb4787cb6fba6c6-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T150000Z
 DTEND:20261217T220000Z
 SUMMARY:Huge Warehouse Sale Collectibles Comics Watches Tools Hobby Items 
  Kitchen Household
 LOCATION:3903 Eisenhauer\, San Antonio\, TX 78218
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 9 AM – 4 PM (Thursday\, December 17\, local to San Antonio).\nRun by 
- Alamo City Mercantale.\nOriginal listing (EstateSales.net): https://www.e
- statesales.net/TX/San-Antonio/78218/5190504\nSale page on The Dig: https:
- //rheinze08.github.io/the-dig-web/sale/7fb4787cb6fba6c6/\nConfirm the add
- ress and hours on the original listing before you travel.
+DESCRIPTION:Display cases hold comic books and boxed Funko Pop figures\, w
+ ith Ninja Turtles action figures on top.\nHours: 9 AM – 4 PM (Thursday\
+ , December 17\, local to San Antonio).\nRun by Alamo City Mercantale.\nOr
+ iginal listing (EstateSales.net): https://www.estatesales.net/TX/San-Anto
+ nio/78218/5190504\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/7fb4787cb6fba6c6/\nConfirm the address and hours on the orig
+ inal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7fb4787cb6fba6c6/
 END:VEVENT
 END:VCALENDAR

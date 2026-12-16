@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:74a6e171c5fa3c5a-2026-12-20@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Legacy in Garden Ridge
 LOCATION:Garden Ridge\, TX 78266 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture.\nHours: 2 PM – 4 PM (Sunday\, December 20\, local
-  to San Antonio).\nRun by Legacy Estate Sales LLC.\nOriginal listing (Est
- ateSales.net): https://www.estatesales.net/TX/San-Antonio/78266/5193252\n
- Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/74a6e1
- 71c5fa3c5a/\nConfirm the address and hours on the original listing before
-  you travel.
+DESCRIPTION:Ladder-back chairs surround a round table. A cabinet holds blu
+ e and white plates\, cups and a teapot.\nHours: 2 PM – 4 PM (Sunday\, D
+ ecember 20\, local to San Antonio).\nRun by Legacy Estate Sales LLC.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/San-Anton
+ io/78266/5193252\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/74a6e171c5fa3c5a/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/74a6e171c5fa3c5a/
 END:VEVENT
 END:VCALENDAR

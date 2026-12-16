@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d407a9a93e1458cb-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T202517Z
+DTSTART:20261219T140000Z
+DTEND:20261219T230000Z
+SUMMARY:Stone Oak Moving Sale | Antiques\, Vintage & Unique Finds
+LOCATION:10 Impala Way\, San Antonio\, TX 78258\, San Antonio\, TX 78258
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 8 AM – 5 PM (Saturday\, December 19\, local to San Antonio).\nRun by 
+ Yardsale Management.\nOriginal listing (EstateSales.net): https://www.est
+ atesales.net/TX/San-Antonio/78258/5193978\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/d407a9a93e1458cb/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d407a9a93e1458cb/
+END:VEVENT
+END:VCALENDAR

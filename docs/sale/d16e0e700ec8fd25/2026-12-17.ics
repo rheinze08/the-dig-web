@@ -5,19 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d16e0e700ec8fd25-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T150000Z
 DTEND:20261217T210000Z
 SUMMARY:North Richland Hills Over packed house
-LOCATION:North Richland Hills\, TX 76180 (Address releases Wednesday 9:00 
- AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 9 AM – 3 PM (Thursday\, December 17\, local to Dallas–Fort 
- Worth).\nRun by Estate Sales By Simply Done.\nOriginal listing (EstateSal
- es.net): https://www.estatesales.net/TX/North-Richland-Hills/76180/519272
- 7\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/d16
- e0e700ec8fd25/\nConfirm the address and hours on the original listing bef
- ore you travel.
+LOCATION:6032 Holiday Lane\, North Richland Hills\, TX 76180
+DESCRIPTION:The photos show colorful nesting bowls\, a snowflake necklace\
+ , drop earrings and a beaded necklace with a bird pendant.\nHours: 9 AM 
+ – 3 PM (Thursday\, December 17\, local to Dallas–Fort Worth).\nRun by
+  Estate Sales By Simply Done.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/North-Richland-Hills/76180/5192727\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/d16e0e700ec8fd25/\
+ nConfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d16e0e700ec8fd25/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c7d4d1cdb2851a5b-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T140000Z
 DTEND:20261217T200000Z
 SUMMARY:Father of all Treasure Hunts
-LOCATION:Douglasville\, GA 30135 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, vinyl & records\, kitchen and toys & games.\nHours: 9 
- AM – 3 PM (Thursday\, December 17\, local to Atlanta).\nOriginal listin
- g (EstateSales.net): https://www.estatesales.net/GA/Douglasville/30135/51
- 93027\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
- /c7d4d1cdb2851a5b/\nConfirm the address and hours on the original listing
-  before you travel.
+LOCATION:6645 Pine Knotch Dr\, Douglasville\, GA 30135
+DESCRIPTION:The photos show a bin of basketball and baseball cards\, shelv
+ es of boxed jigsaw puzzles and stacks of jeans.\nHours: 9 AM – 3 PM (Th
+ ursday\, December 17\, local to Atlanta).\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/GA/Douglasville/30135/5193027\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/c7d4d1cdb2851a
+ 5b/\nConfirm the address and hours on the original listing before you tra
+ vel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c7d4d1cdb2851a5b/
 END:VEVENT
 END:VCALENDAR

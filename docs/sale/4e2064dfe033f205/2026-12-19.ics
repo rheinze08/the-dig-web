@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4e2064dfe033f205-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Estate sale/ liquidation this weekend 12/19 - 12/20 Sat & Sun 11:3
  0am
 LOCATION:Arvada\, CO (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, art and toys & games.\nHours:
-  Opens 11:30 AM (Saturday\, December 19\, local to Denver).\nOriginal lis
- ting (Craigslist Denver): https://www.craigslist.org/view/d/arvada-estate
- -sale-liquidation-this/fC6BYEak7uAMRpguS7Pc8X\nSale page on The Dig: http
- s://rheinze08.github.io/the-dig-web/sale/4e2064dfe033f205/\nConfirm the a
- ddress and hours on the original listing before you travel.
+DESCRIPTION:Photos show upholstered armchairs\, a dining table with chairs
+ \, beds\, nightstands\, lamps and amber-colored glasses.\nHours: Opens 11
+ :30 AM (Saturday\, December 19\, local to Denver).\nOriginal listing (Cra
+ igslist Denver): https://www.craigslist.org/view/d/arvada-estate-sale-liq
+ uidation-this/fC6BYEak7uAMRpguS7Pc8X\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/4e2064dfe033f205/\nConfirm the address an
+ d hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4e2064dfe033f205/
 END:VEVENT
 END:VCALENDAR

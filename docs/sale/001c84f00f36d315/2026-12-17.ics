@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:001c84f00f36d315-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T160000Z
 DTEND:20261217T210000Z
 SUMMARY:75% off Come ye Come ye ..shopping
 LOCATION:Arlington\, TX 76016 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 3 PM (Thursday\, December 17\, local to Dalla
- s–Fort Worth).\nRun by CS&M.\nOriginal listing (EstateSales.net): https
- ://www.estatesales.net/TX/Arlington/76016/5193489\nSale page on The Dig: 
- https://rheinze08.github.io/the-dig-web/sale/001c84f00f36d315/\nConfirm t
- he address and hours on the original listing before you travel.
+DESCRIPTION:Photos show a Polly Pocket play mat and miniature house\, boxe
+ d model airplane kits and a tray of decorative eggs.\nHours: 10 AM – 3 
+ PM (Thursday\, December 17\, local to Dallas–Fort Worth).\nRun by CS&M.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Arli
+ ngton/76016/5193489\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/001c84f00f36d315/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/001c84f00f36d315/
 END:VEVENT
 END:VCALENDAR

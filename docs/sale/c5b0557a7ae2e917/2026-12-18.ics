@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c5b0557a7ae2e917-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261218T140000Z
 DTEND:20261218T220000Z
 SUMMARY:OPEN DOOR ESTATE SALES IN NORTH PHX 12/17-12/19
-LOCATION:Phoenix\, AZ 85029 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 7 AM – 3 PM (Friday\, December 18\, local to Phoenix)
- .\nRun by Open Door Estate Sales.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/AZ/Phoenix/85029/5192358\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/c5b0557a7ae2e917/\nConfirm 
- the address and hours on the original listing before you travel.
+LOCATION:1611 W Joan De Arc Ave\, Phoenix\, AZ 85029
+DESCRIPTION:A floral quilt covers a four-poster bed between two nightstand
+ s. A framed mirror sits on the dresser.\nHours: 7 AM – 3 PM (Friday\, D
+ ecember 18\, local to Phoenix).\nRun by Open Door Estate Sales.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/AZ/Phoenix/85029/
+ 5192358\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/c5b0557a7ae2e917/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c5b0557a7ae2e917/
 END:VEVENT
 END:VCALENDAR

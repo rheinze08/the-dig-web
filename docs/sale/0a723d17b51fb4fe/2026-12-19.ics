@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0a723d17b51fb4fe-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Lemons to Lemonade in the TCU area
 LOCATION:Fort Worth\, TX 76109 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, December 19\, local to Dallas
- –Fort Worth).\nRun by Lemons To Lemonade Estate Sales.\nOriginal listin
- g (EstateSales.net): https://www.estatesales.net/TX/Fort-Worth/76109/5192
- 883\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0
- a723d17b51fb4fe/\nConfirm the address and hours on the original listing b
- efore you travel.
+DESCRIPTION:A red-lined chest holds flatware. Other items include Peanuts 
+ flags\, a Texas banner\, wine corks and jigsaw puzzles.\nHours: 9 AM – 
+ 4 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun by Lem
+ ons To Lemonade Estate Sales.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/Fort-Worth/76109/5192883\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/0a723d17b51fb4fe/\nConfirm t
+ he address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0a723d17b51fb4fe/
 END:VEVENT
 END:VCALENDAR

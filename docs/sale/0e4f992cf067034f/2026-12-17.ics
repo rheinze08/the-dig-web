@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0e4f992cf067034f-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T150000Z
 DTEND:20261217T230000Z
 SUMMARY:Designer Furniture in Dunwoody
 LOCATION:Atlanta\, GA 30338 (Address releases Monday 9:00 AM)
-DESCRIPTION:Furniture\, electronics and patio furniture.\nHours: 10 AM –
-  6 PM (Thursday\, December 17\, local to Atlanta).\nRun by Dunwoody Estat
- e Treasures.\nOriginal listing (EstateSales.net): https://www.estatesales
- .net/GA/Atlanta/30338/5191794\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/0e4f992cf067034f/\nConfirm the address and hours
-  on the original listing before you travel.
+DESCRIPTION:Chairs with cutout backs and padded seats surround a pedestal 
+ dining table near a six-drawer sideboard.\nHours: 10 AM – 6 PM (Thursda
+ y\, December 17\, local to Atlanta).\nRun by Dunwoody Estate Treasures.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/GA/Atlant
+ a/30338/5191794\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/0e4f992cf067034f/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0e4f992cf067034f/
 END:VEVENT
 END:VCALENDAR

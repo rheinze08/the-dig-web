@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7be29d0e39e88e32-2026-12-16@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261216T150000Z
 DTEND:20261216T230000Z
 SUMMARY:Operation Empty! The Final Warehouse Blowout!
 LOCATION:1301 Custer #706 (Directly behind the Tee Time Bar Plano)\, Plano
  \, TX 75075
-DESCRIPTION:Hours: 9 AM – 5 PM (Wednesday\, December 16\, local to Dalla
- s–Fort Worth).\nRun by Crush Estate Sales.\nOriginal listing (EstateSal
- es.net): https://www.estatesales.net/TX/Plano/75075/5193156\nSale page on
-  The Dig: https://rheinze08.github.io/the-dig-web/sale/7be29d0e39e88e32/\
- nConfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Two pocket watches hang under clear domes. Other pieces includ
+ e framed stained glass\, necklaces and bracelets.\nHours: 9 AM – 5 PM (
+ Wednesday\, December 16\, local to Dallas–Fort Worth).\nRun by Crush Es
+ tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Plano/75075/5193156\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/7be29d0e39e88e32/\nConfirm the address and hours on
+  the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7be29d0e39e88e32/
 END:VEVENT
 END:VCALENDAR

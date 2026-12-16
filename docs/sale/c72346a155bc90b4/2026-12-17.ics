@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c72346a155bc90b4-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T140000Z
 DTEND:20261217T190000Z
 SUMMARY:Amazing Finds Estate Sales
-LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 7 AM – 12 PM (Thursday\, December 17\, local to Phoen
- ix).\nRun by Amazing Finds Estate Sales.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/AZ/Sun-City/85351/5187213\nSale page on 
- The Dig: https://rheinze08.github.io/the-dig-web/sale/c72346a155bc90b4/\n
- Confirm the address and hours on the original listing before you travel.
+LOCATION:9309 W Hidden Valley Cir\, Sun City\, AZ 85351
+DESCRIPTION:A patterned sofa has matching pillows. A table displays lidded
+  steins\, bird figurines and medals on blue ribbons.\nHours: 7 AM – 12 
+ PM (Thursday\, December 17\, local to Phoenix).\nRun by Amazing Finds Est
+ ate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/AZ/Sun-City/85351/5187213\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/c72346a155bc90b4/\nConfirm the address and hours 
+ on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c72346a155bc90b4/
 END:VEVENT
 END:VCALENDAR

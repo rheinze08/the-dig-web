@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4563cc0f4e91d544-2026-12-26@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261226T143000Z
 DTEND:20261226T230000Z
 SUMMARY:By Urban Potluck: COLLECTOR EXTRAORDINAIRE Estate Sale in Mansfiel
  d
 LOCATION:Mansfield\, TX 76063 (Address releases Friday 9:00 AM)
-DESCRIPTION:Collectibles.\nHours: 8:30 AM – 5 PM (Saturday\, December 26
- \, local to Dallas–Fort Worth).\nRun by Urban Potluck Sales.\nOriginal 
- listing (EstateSales.net): https://www.estatesales.net/TX/Mansfield/76063
- /5193474\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
- ale/4563cc0f4e91d544/\nConfirm the address and hours on the original list
- ing before you travel.
+DESCRIPTION:The table holds desk sets with paired inkwells\, upright pens 
+ in holders and rows of lidded boxes.\nHours: 8:30 AM – 5 PM (Saturday\,
+  December 26\, local to Dallas–Fort Worth).\nRun by Urban Potluck Sales
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Man
+ sfield/76063/5193474\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/4563cc0f4e91d544/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4563cc0f4e91d544/
 END:VEVENT
 END:VCALENDAR

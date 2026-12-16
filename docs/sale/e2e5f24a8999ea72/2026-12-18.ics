@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2e5f24a8999ea72-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T202517Z
+DTSTART:20261218T160000Z
+DTEND:20261219T000000Z
+SUMMARY:Moving/Downsize
+LOCATION:San Antonio\, TX 78239 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
+ ours: 10 AM – 6 PM (Friday\, December 18\, local to San Antonio).\nRun 
+ by Grit and Grace Estate Sales.\nOriginal listing (EstateSales.net): http
+ s://www.estatesales.net/TX/San-Antonio/78239/5193900\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/e2e5f24a8999ea72/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e2e5f24a8999ea72/
+END:VEVENT
+END:VCALENDAR

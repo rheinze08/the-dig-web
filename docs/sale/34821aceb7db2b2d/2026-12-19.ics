@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34821aceb7db2b2d-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T202517Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:Southlake 50% off Sale - DEALS
+LOCATION:Southlake\, TX 76092 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, December 19\, local to Dalla
+ s–Fort Worth).\nRun by Estate Liquidators Dallas - Ruth McLeod.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TX/Southlake/76
+ 092/5193864\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/34821aceb7db2b2d/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/34821aceb7db2b2d/
+END:VEVENT
+END:VCALENDAR

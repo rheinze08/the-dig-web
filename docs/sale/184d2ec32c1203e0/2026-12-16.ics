@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:184d2ec32c1203e0-2026-12-16@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261216T150000Z
 DTEND:20261216T203000Z
 SUMMARY:Ginger Estate Sale by JANET
 LOCATION:22605 N Viva Drive\, Sun City West\, AZ 85375
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and china.\nHours: 
- 8 AM – 1:30 PM (Wednesday\, December 16\, local to Phoenix).\nRun by Gi
- nger's Estate Sales By Janet.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/AZ/Sun-City-West/85375/5192817\nSale page on The Di
- g: https://rheinze08.github.io/the-dig-web/sale/184d2ec32c1203e0/\nConfir
- m the address and hours on the original listing before you travel.
+DESCRIPTION:The photos show floral plates and teacups\, three dog figurine
+ s and a Monopoly box with two stacks of cards.\nHours: 8 AM – 1:30 PM (
+ Wednesday\, December 16\, local to Phoenix).\nRun by Ginger's Estate Sale
+ s By Janet.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/AZ/Sun-City-West/85375/5192817\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/184d2ec32c1203e0/\nConfirm the address and 
+ hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/184d2ec32c1203e0/
 END:VEVENT
 END:VCALENDAR

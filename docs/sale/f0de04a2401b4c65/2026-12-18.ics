@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f0de04a2401b4c65-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:Buy Saving Grace Sale
 LOCATION:Brentwood\, TN 37027 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, clothing and mid-century.\nHours: 9 AM – 4 PM (F
- riday\, December 18\, local to Nashville).\nRun by Saving Grace.\nOrigina
- l listing (EstateSales.net): https://www.estatesales.net/TN/Brentwood/370
- 27/5193606\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
- /sale/f0de04a2401b4c65/\nConfirm the address and hours on the original li
- sting before you travel.
+DESCRIPTION:A cream dresser sits under a framed orchid picture. Other room
+ s show white ottomans\, skirts and rows of heels.\nHours: 9 AM – 4 PM (
+ Friday\, December 18\, local to Nashville).\nRun by Saving Grace.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TN/Brentwood/37
+ 027/5193606\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/f0de04a2401b4c65/\nConfirm the address and hours on the original l
+ isting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f0de04a2401b4c65/
 END:VEVENT
 END:VCALENDAR

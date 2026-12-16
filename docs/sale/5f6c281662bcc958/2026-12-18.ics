@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f6c281662bcc958-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T202517Z
+DTSTART:20261218T140000Z
+DTEND:20261218T210000Z
+SUMMARY:COOL CHRISTMAS SALE
+LOCATION:315 W. HATHAWAY\, San Antonio\, TX 78209
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 8 AM – 3 PM (Friday\, December 18\, local to San Antonio).\nRun by
+  Riklin Estate Services LLC..\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/San-Antonio/78209/5194053\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/5f6c281662bcc958/\nConfirm 
+ the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5f6c281662bcc958/
+END:VEVENT
+END:VCALENDAR

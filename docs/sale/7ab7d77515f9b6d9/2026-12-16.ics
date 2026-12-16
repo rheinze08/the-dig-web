@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7ab7d77515f9b6d9-2026-12-16@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261216T140000Z
 DTEND:20261216T230000Z
 SUMMARY:Estate sale (fully furnished Airbnb—beds\, chairs\, linens\, bbq
  )
 LOCATION:12901 Wire Road\, Leander TX 78641 near Off 1431 just west of And
  erson Mill\, Leander\, TX
-DESCRIPTION:Tools\, furniture\, kitchen\, electronics and rugs.\nHours: 8 
- AM – 5 PM (Wednesday\, December 16\, local to Austin).\nOriginal listin
- g (Craigslist Austin): https://www.craigslist.org/view/d/leander-estate-s
- ale-fully-furnished/rB4tWgQAi9N8RAE6GU44Um\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/7ab7d77515f9b6d9/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:Two twin beds flank a blue dresser. A white daybed with two dr
+ awers sits beside a desk and a rolling chair.\nHours: 8 AM – 5 PM (Wedn
+ esday\, December 16\, local to Austin).\nOriginal listing (Craigslist Aus
+ tin): https://www.craigslist.org/view/d/leander-estate-sale-fully-furnish
+ ed/rB4tWgQAi9N8RAE6GU44Um\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/7ab7d77515f9b6d9/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7ab7d77515f9b6d9/
 END:VEVENT
 END:VCALENDAR

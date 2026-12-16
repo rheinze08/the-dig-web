@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:133ea603b84a0920-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T202517Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:EXTENDED 25% OFF Estate Sale 2355 S Lowell Blvd
+LOCATION:2355 S Lowell\, Denver\, CO
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and antiques.\nHours: Hou
+ rs not listed (Saturday\, December 19\, local to Denver).\nOriginal listi
+ ng (Craigslist Denver): https://www.craigslist.org/view/d/denver-extended
+ -25-off-estate-sale-2355/6AUvJUgbhaP52gzza114LR\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/133ea603b84a0920/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/133ea603b84a0920/
+END:VEVENT
+END:VCALENDAR

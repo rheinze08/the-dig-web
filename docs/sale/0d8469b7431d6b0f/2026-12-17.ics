@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0d8469b7431d6b0f-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T140000Z
 DTEND:20261217T190000Z
 SUMMARY:Amazing Finds Estate Sales
-LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 7 AM – 12 PM (Thursday\, December 17\, local to Phoen
- ix).\nRun by Amazing Finds Estate Sales.\nOriginal listing (EstateSales.n
- et): https://www.estatesales.net/AZ/Sun-City/85351/5193588\nSale page on 
- The Dig: https://rheinze08.github.io/the-dig-web/sale/0d8469b7431d6b0f/\n
- Confirm the address and hours on the original listing before you travel.
+LOCATION:10207 W Oak Ridge Dr\, Sun City\, AZ 85351
+DESCRIPTION:A table holds a green ice bucket\, floral plates\, a tall lamp
+ \, taper candles and bags of colorful beads.\nHours: 7 AM – 12 PM (Thur
+ sday\, December 17\, local to Phoenix).\nRun by Amazing Finds Estate Sale
+ s.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Su
+ n-City/85351/5193588\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/0d8469b7431d6b0f/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0d8469b7431d6b0f/
 END:VEVENT
 END:VCALENDAR

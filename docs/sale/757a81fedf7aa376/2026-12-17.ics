@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:757a81fedf7aa376-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261217T150000Z
 DTEND:20261217T230000Z
 SUMMARY:Awesome Sale in Arlington
-LOCATION:Arlington\, TX 76017 (Address releases Wednesday 9:00 AM)
+LOCATION:5711 Trailcrest Dr\, Arlington\, TX 76017
 DESCRIPTION:A cushioned armchair has a matching ottoman. A tall bookcase h
  olds history books\, a football and a model car.\nHours: 9 AM – 5 PM (T
  hursday\, December 17\, local to Dallas–Fort Worth).\nRun by Southern R

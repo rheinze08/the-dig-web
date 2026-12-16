@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:21f03663dc745030-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T051308Z
+DTSTAMP:20261216T202517Z
 DTSTART:20261218T150000Z
 DTEND:20261218T200000Z
 SUMMARY:Sweet Red Estates
-LOCATION:Peoria\, AZ 85345 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, electronics and antiques.\nHo
- urs: 8 AM – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Swe
- et Red Estates.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/AZ/Peoria/85345/5193687\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/21f03663dc745030/\nConfirm the address and hou
- rs on the original listing before you travel.
+LOCATION:8638 w. Mountain view rd\, Peoria\, AZ 85345
+DESCRIPTION:Photos show a Samsung top-load washer and dryer\, plus a flat-
+ screen TV on a black stand with three woven baskets.\nHours: 8 AM – 1 P
+ M (Friday\, December 18\, local to Phoenix).\nRun by Sweet Red Estates.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/AZ/Peoria
+ /85345/5193687\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/21f03663dc745030/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/21f03663dc745030/
 END:VEVENT
 END:VCALENDAR
