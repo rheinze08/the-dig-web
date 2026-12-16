@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:630f565875b515b9-2026-12-20@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:An Estate Sale YOU DONT WANT TO MISS!
+LOCATION:6523 SUMMIT RIDGE CT.\, Houston\, TX
+DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: Op
+ ens 10 AM (Sunday\, December 20\, local to Houston).\nOriginal listing (C
+ raigslist Houston): https://www.craigslist.org/view/d/houston-an-estate-s
+ ale-you-dont-want-to/vM65wgN1wccQTP7Dg8MwS5\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/630f565875b515b9/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/630f565875b515b9/
+END:VEVENT
+END:VCALENDAR

@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c92c14757ee10929-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
 SUMMARY:Galveston Pirates Beach Estate Sale
 LOCATION:Galveston\, TX 77554 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, vehicles\, kitchen and electronics.\nHou
- rs: 10 AM – 4 PM (Friday\, December 18\, local to Houston).\nRun by Pat
- rice's Estate Sales.\nOriginal listing (EstateSales.org): https://estates
- ales.org/estate-sales/tx/galveston/77554/galveston-pirates-beach-estate-s
- ale-2478367\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
- b/sale/c92c14757ee10929/\nConfirm the address and hours on the original l
- isting before you travel.
+DESCRIPTION:Two lamps with black shades sit on a console table. A long blu
+ e bench stands beside a bed with a patchwork quilt.\nHours: 10 AM – 4 P
+ M (Friday\, December 18\, local to Houston).\nRun by Patrice's Estate Sal
+ es.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
+ ales/tx/galveston/77554/galveston-pirates-beach-estate-sale-2478367\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c92c14757e
+ e10929/\nConfirm the address and hours on the original listing before you
+  travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c92c14757ee10929/
 END:VEVENT
 END:VCALENDAR

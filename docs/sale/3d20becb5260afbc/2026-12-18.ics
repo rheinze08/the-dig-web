@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3d20becb5260afbc-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:PASADENA FULL HOUSE JUST IN TIME FOR CHRISTMAS
 LOCATION:Pasadena\, TX 77504 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 9 AM – 4 PM (Friday\, December 18\, local to Houston).\nOriginal list
- ing (EstateSales.net): https://www.estatesales.net/TX/Pasadena/77504/5191
- 950\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/3
- d20becb5260afbc/\nConfirm the address and hours on the original listing b
- efore you travel.
+DESCRIPTION:A dresser with a three-panel mirror\, a tall chest of drawers\
+ , a scrollwork bed frame and a striped armchair.\nHours: 9 AM – 4 PM (F
+ riday\, December 18\, local to Houston).\nOriginal listing (EstateSales.n
+ et): https://www.estatesales.net/TX/Pasadena/77504/5191950\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/3d20becb5260afbc/\n
+ Confirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3d20becb5260afbc/
 END:VEVENT
 END:VCALENDAR

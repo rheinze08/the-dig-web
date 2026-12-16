@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4733ef72d461e2eb-2026-12-19@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261219T150000Z
 DTEND:20261219T180000Z
 SUMMARY:20 DOLLAR FILL A BIN\, BOX OR IKEA BAG! All FURNITURE FREE EXCEPT 
  CURIO CABINET AND CHANDELIER
 LOCATION:Marietta\, GA 30064 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture.\nHours: 10 AM – 1 PM (Saturday\, December 19\, lo
- cal to Atlanta).\nRun by B & B Estate Sales & Appraisals.\nOriginal listi
- ng (EstateSales.net): https://www.estatesales.net/GA/Marietta/30064/51919
- 26\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/47
- 33ef72d461e2eb/\nConfirm the address and hours on the original listing be
- fore you travel.
+DESCRIPTION:Coca-Cola bottles and Pepsi cups line the counter. A china cab
+ inet holds stacks of dishes.\nHours: 10 AM – 1 PM (Saturday\, December 
+ 19\, local to Atlanta).\nRun by B & B Estate Sales & Appraisals.\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/GA/Marietta/3006
+ 4/5191926\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/4733ef72d461e2eb/\nConfirm the address and hours on the original lis
+ ting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4733ef72d461e2eb/
 END:VEVENT
 END:VCALENDAR

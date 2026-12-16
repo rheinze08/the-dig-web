@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a437158de4516d6-2026-12-17@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261217T160000Z
+DTEND:20261217T210000Z
+SUMMARY:Estate Sale by Family Tree Estates
+LOCATION:Seabrook\, TX 77586 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, books\, art and electronics.\nHours: 10 
+ AM – 3 PM (Thursday\, December 17\, local to Houston).\nRun by Family T
+ ree Estate Sales.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/TX/Seabrook/77586/5187189\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/7a437158de4516d6/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7a437158de4516d6/
+END:VEVENT
+END:VCALENDAR

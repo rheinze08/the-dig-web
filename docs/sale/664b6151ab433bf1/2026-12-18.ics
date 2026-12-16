@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:664b6151ab433bf1-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261218T160000Z
+DTEND:20261218T220000Z
+SUMMARY:FAYE'S FABULOUS FINDS
+LOCATION:Edgecliff Village\, TX 76134 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and toys & games.\nHo
+ urs: 10 AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Worth)
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/For
+ t-Worth/76134/5193624\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/664b6151ab433bf1/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/664b6151ab433bf1/
+END:VEVENT
+END:VCALENDAR

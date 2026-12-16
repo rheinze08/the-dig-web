@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:184d2ec32c1203e0-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261218T150000Z
+DTEND:20261218T200000Z
+SUMMARY:Ginger Estate Sale by JANET
+LOCATION:22605 N Viva Drive\, Sun City West\, AZ 85375
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and china.\nHours: 
+ 8 AM – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Ginger's
+  Estate Sales By Janet.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/AZ/Sun-City-West/85375/5192817\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/184d2ec32c1203e0/\nConfirm the 
+ address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/184d2ec32c1203e0/
+END:VEVENT
+END:VCALENDAR

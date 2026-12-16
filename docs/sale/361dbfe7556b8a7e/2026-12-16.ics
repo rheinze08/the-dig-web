@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:361dbfe7556b8a7e-2026-12-16@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261216T160000Z
 DTEND:20261216T180000Z
 SUMMARY:Arlington Masion left overs
 LOCATION:3510 Orchid Ct\, Arlington\, TX 76016
-DESCRIPTION:Hours: 10 AM – 12 PM (Wednesday\, December 16\, local to Dal
- las–Fort Worth).\nRun by Treme Realty LLC.\nOriginal listing (EstateSal
- es.net): https://www.estatesales.net/TX/Arlington/76016/5192376\nSale pag
- e on The Dig: https://rheinze08.github.io/the-dig-web/sale/361dbfe7556b8a
- 7e/\nConfirm the address and hours on the original listing before you tra
- vel.
+DESCRIPTION:A white oval bathtub has a pedestal base\, a curved faucet and
+  a handheld showerhead on a hose.\nHours: 10 AM – 12 PM (Wednesday\, De
+ cember 16\, local to Dallas–Fort Worth).\nRun by Treme Realty LLC.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/Arlington
+ /76016/5192376\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/361dbfe7556b8a7e/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/361dbfe7556b8a7e/
 END:VEVENT
 END:VCALENDAR

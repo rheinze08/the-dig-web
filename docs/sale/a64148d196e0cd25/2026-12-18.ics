@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a64148d196e0cd25-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261218T150000Z
 DTEND:20261218T200000Z
 SUMMARY:Unique Finds\, Christmas Treasures & Gifts Galore – Scottsdale E
  state Sale by Radiant Estate Sales
 LOCATION:Scottsdale\, AZ 85250 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 8 AM
-  – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Radiant Esta
- te Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
- t/AZ/Scottsdale/85250/5187450\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/a64148d196e0cd25/\nConfirm the address and hours
-  on the original listing before you travel.
+DESCRIPTION:A patchwork pouf sits under a console table by a red geometric
+  runner. An open backgammon board rests on a chest.\nHours: 8 AM – 1 PM
+  (Friday\, December 18\, local to Phoenix).\nRun by Radiant Estate Sales.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Scot
+ tsdale/85250/5187450\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/a64148d196e0cd25/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a64148d196e0cd25/
 END:VEVENT
 END:VCALENDAR

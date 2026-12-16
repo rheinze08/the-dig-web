@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:637c80542b2cbacc-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Parker Blue Moon Estate Sale | Dec. 17–19
+LOCATION:Parker\, CO (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and electronics.\nHou
+ rs: Opens 10 AM (Friday\, December 18\, local to Denver).\nOriginal listi
+ ng (Craigslist Denver): https://www.craigslist.org/view/d/parker-parker-b
+ lue-moon-estate-sale-dec/726v2HUq44VGzivVRE6W5S\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/637c80542b2cbacc/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/637c80542b2cbacc/
+END:VEVENT
+END:VCALENDAR

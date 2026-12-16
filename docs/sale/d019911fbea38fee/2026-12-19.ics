@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d019911fbea38fee-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:Estate Sale (part 1)
+LOCATION:5159 S Pitkin St near Smoky Hill and Buckley\, Centennial\, CO
+DESCRIPTION:Collectibles\, vehicles\, kitchen\, clothing and art.\nHours: 
+ 9 AM – 3 PM (Saturday\, December 19\, local to Denver).\nOriginal listi
+ ng (Craigslist Denver): https://www.craigslist.org/view/d/aurora-estate-s
+ ale-part/iWfWpPKgwNHJdZ9rzfpA4x\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/d019911fbea38fee/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d019911fbea38fee/
+END:VEVENT
+END:VCALENDAR

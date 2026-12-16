@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f2ae6bd828eb8301-2026-12-20@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261220T160000Z
+DTEND:20261220T200000Z
+SUMMARY:A Fun\, Eclectic Oak Hill Area Moving Sale | Dec 18th–20th
+LOCATION:Nashville\, TN 37220 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, clothing and art.\nHours:
+  10 AM – 2 PM (Sunday\, December 20\, local to Nashville).\nRun by Blvd
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TN/Nashville/37220/5193264\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/f2ae6bd828eb8301/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f2ae6bd828eb8301/
+END:VEVENT
+END:VCALENDAR

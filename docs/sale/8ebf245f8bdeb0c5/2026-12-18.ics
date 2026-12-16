@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8ebf245f8bdeb0c5-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
 SUMMARY:THE BIGGEST AND LAST ESTATE SALE OF THE YEAR HOUSTON!!!
 LOCATION:Houston\, TX 77085 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Collectibles.\nHours: 10 AM – 4 PM (Friday\, December 18\, l
- ocal to Houston).\nRun by My Estate To Liquidate.\nOriginal listing (Esta
- teSales.net): https://www.estatesales.net/TX/Houston/77085/5192355\nSale 
- page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8ebf245f8bd
- eb0c5/\nConfirm the address and hours on the original listing before you 
- travel.
+DESCRIPTION:A black Kranich & Bach upright piano and bench\, a curved sofa
+ \, a round white coffee table and a sideboard.\nHours: 10 AM – 4 PM (Fr
+ iday\, December 18\, local to Houston).\nRun by My Estate To Liquidate.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Housto
+ n/77085/5192355\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/8ebf245f8bdeb0c5/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8ebf245f8bdeb0c5/
 END:VEVENT
 END:VCALENDAR

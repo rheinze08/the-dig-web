@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24f021246c2f7bbd-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
+SUMMARY:~Incredible Ft Worth Estate Sale! Fine Art\, Native American\, Fas
+ hion\, John Deere\, Collectibles\, Double D Ranch\, Appliances\, Outdoor\
+ , Saddle\, Carousel Horse & Much More!
+LOCATION:1049 Creek Hollow Ln\, Fort Worth\, TX 76131
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 9 AM – 4 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\
+ nRun by DFW ESTATE LIQUIDATORS.\nOriginal listing (EstateSales.org): http
+ s://estatesales.org/estate-sales/tx/fort-worth/76131/incredible-ft-worth-
+ estate-sale-2469878\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/24f021246c2f7bbd/\nConfirm the address and hours on the or
+ iginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/24f021246c2f7bbd/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fc5f623d8fa2feda-2026-12-16@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261216T170000Z
 DTEND:20261216T210000Z
 SUMMARY:JLA Showroom-50% Off Sale
 LOCATION:701 E. Plano Pkwy Suite 305\, Plano\, TX 75074
 DESCRIPTION:Christmas decor.\nHours: 11 AM – 3 PM (Wednesday\, December 
  16\, local to Dallas–Fort Worth).\nRun by JLA Treasures.\nOriginal list
- ing (EstateSales.net): https://www.estatesales.net/TX/Plano/75074/5192520
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/fc5f
- 623d8fa2feda/\nConfirm the address and hours on the original listing befo
- re you travel.
+ ing (EstateSales.org): https://estatesales.org/estate-sales/tx/plano/7507
+ 4/jla-showroom50-off-sale-2478370\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/fc5f623d8fa2feda/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/fc5f623d8fa2feda/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53b8bee74d7bba44-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:Husband and wife Estate sales
+LOCATION:Mesa\, AZ 85202 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 8 AM – 2 PM (Friday\, December 18\, local to Phoenix).\nRun by Husban
+ d And Wife Estate Sales.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/AZ/Mesa/85202/5193108\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/53b8bee74d7bba44/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/53b8bee74d7bba44/
+END:VEVENT
+END:VCALENDAR

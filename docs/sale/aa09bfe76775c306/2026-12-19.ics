@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa09bfe76775c306-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261219T160000Z
+DTEND:20261219T210000Z
+SUMMARY:Lovely Lonetree Liquidation
+LOCATION:Lone Tree\, CO 80124 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and antiques.\nHours: 9
+  AM – 2 PM (Saturday\, December 19\, local to Denver).\nRun by Silversu
+ n Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/CO/Lone-Tree/80124/5193483\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/aa09bfe76775c306/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/aa09bfe76775c306/
+END:VEVENT
+END:VCALENDAR

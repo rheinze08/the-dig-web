@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:227831f44e1bff43-2026-12-26@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261226T150000Z
+DTEND:20261226T210000Z
+SUMMARY:Berry Hill Estate Sale | Friendly Village China\, Antique Pine & V
+ intage Finds
+LOCATION:Nashville\, TN 37205 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and art.\nHours:
+  9 AM – 3 PM (Saturday\, December 26\, local to Nashville).\nRun by Est
+ ate Greats.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TN/Nashville/37205/5193237\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/227831f44e1bff43/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/227831f44e1bff43/
+END:VEVENT
+END:VCALENDAR

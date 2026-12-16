@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e24dfd39947ce7ca-2026-12-17@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261217T153000Z
 DTEND:20261217T200000Z
 SUMMARY:Sale by Penny Wise Estate Sales
 LOCATION:10130 W Concho Circle\, Sun City\, AZ 85373
-DESCRIPTION:Furniture\, jewelry\, kitchen\, electronics and toys & games.\
- nHours: 8:30 AM – 1 PM (Thursday\, December 17\, local to Phoenix).\nRu
- n by Penny Wise Estate Sales.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/AZ/Sun-City/85373/5192562\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/e24dfd39947ce7ca/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:A white chest freezer\, wristwatches\, beaded necklaces and a 
+ desk with a hutch\, monitor and printer.\nHours: 8:30 AM – 1 PM (Thursd
+ ay\, December 17\, local to Phoenix).\nRun by Penny Wise Estate Sales.\nO
+ riginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun-Cit
+ y/85373/5192562\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/e24dfd39947ce7ca/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e24dfd39947ce7ca/
 END:VEVENT
 END:VCALENDAR

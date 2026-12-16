@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7af10b90b073515d-2026-12-16@rheinze08.github.io
-DTSTAMP:20261215T085527Z
-DTSTART:20261216T160000Z
+DTSTAMP:20261216T051308Z
+DTSTART:20261216T140000Z
 DTEND:20261216T210000Z
 SUMMARY:TOYS 4 TOTS & Treasures 4 XMAS
 LOCATION:1302 Jimson Circle\, SE\, Conyers\, GA 30013
 DESCRIPTION:Four wreaths\, shoe trees and a racket rest on a plaid sofa be
- side a table with yellow pineapple decorations.\nHours: 11 AM – 4 PM (W
- ednesday\, December 16\, local to Atlanta).\nRun by Stitches and Riches.\
- nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Conye
- rs/30013/5188899\nSale page on The Dig: https://rheinze08.github.io/the-d
- ig-web/sale/7af10b90b073515d/\nConfirm the address and hours on the origi
- nal listing before you travel.
+ side a table with yellow pineapple decorations.\nHours: 9 AM – 4 PM (We
+ dnesday\, December 16\, local to Atlanta).\nRun by Stitches and Riches.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/GA/Conyer
+ s/30013/5188899\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/7af10b90b073515d/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7af10b90b073515d/
 END:VEVENT
 END:VCALENDAR

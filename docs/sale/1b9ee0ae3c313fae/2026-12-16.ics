@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1b9ee0ae3c313fae-2026-12-16@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261216T150000Z
 DTEND:20261216T210000Z
 SUMMARY:60% off- Final Day Buckhead Multi Estate Sale!!!
-LOCATION:Atlanta\, GA 30324 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Wednesday\, December 16\, local to Atla
- nta).\nRun by Peachtree Battle Estate Sales.\nOriginal listing (EstateSal
- es.net): https://www.estatesales.net/GA/Atlanta/30324/5192361\nSale page 
- on The Dig: https://rheinze08.github.io/the-dig-web/sale/1b9ee0ae3c313fae
- /\nConfirm the address and hours on the original listing before you trave
- l.
+LOCATION:700 Miami Circle\, Atlanta\, GA 30324
+DESCRIPTION:Brown and blue sectionals\, a dining table and chairs\, a chin
+ a cabinet\, framed art and racks of dresses.\nHours: 10 AM – 4 PM (Wedn
+ esday\, December 16\, local to Atlanta).\nRun by Peachtree Battle Estate 
+ Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/G
+ A/Atlanta/30324/5192361\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/1b9ee0ae3c313fae/\nConfirm the address and hours on th
+ e original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1b9ee0ae3c313fae/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:66ea01d7e4a6e947-2026-12-20@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261220T170000Z
 DTEND:20261220T220000Z
 SUMMARY:INCREDIBLY UNIQUE ESTATE SALE
 LOCATION:Parker\, CO 80138 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 10 AM – 3 PM (Sunday\, December 20\, local to Denver).\nRun b
- y PS Estate Liquidators.\nOriginal listing (EstateSales.net): https://www
- .estatesales.net/CO/Parker/80138/5190495\nSale page on The Dig: https://r
- heinze08.github.io/the-dig-web/sale/66ea01d7e4a6e947/\nConfirm the addres
- s and hours on the original listing before you travel.
+DESCRIPTION:A green John Deere riding mower\, a paneled sauna\, a case of 
+ patches and several handled baskets are pictured.\nHours: 10 AM – 3 PM 
+ (Sunday\, December 20\, local to Denver).\nRun by PS Estate Liquidators.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/CO/Parke
+ r/80138/5190495\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/66ea01d7e4a6e947/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/66ea01d7e4a6e947/
 END:VEVENT
 END:VCALENDAR

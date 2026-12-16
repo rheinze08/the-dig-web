@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce7ea538a3bcee39-2026-12-22@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261222T210000Z
+DTEND:20261223T010000Z
+SUMMARY:Luxury Christmas Collector's Market & Estate Sale
+LOCATION:Phoenix\, AZ 85004 (Address releases Saturday 9:00 AM)
+DESCRIPTION:Collectibles and christmas decor.\nHours: 2 PM – 6 PM (Tuesd
+ ay\, December 22\, local to Phoenix).\nOriginal listing (EstateSales.org)
+ : https://estatesales.org/estate-sales/az/phoenix/85004/luxury-christmas-
+ collectors-market-estate-2478459\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/ce7ea538a3bcee39/\nConfirm the address and ho
+ urs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ce7ea538a3bcee39/
+END:VEVENT
+END:VCALENDAR

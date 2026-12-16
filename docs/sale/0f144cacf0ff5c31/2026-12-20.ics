@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0f144cacf0ff5c31-2026-12-20@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261220T190000Z
 DTEND:20261221T000000Z
 SUMMARY:Centennial Estate Sale: Antique Oak\, Fiestaware\, Hummels\, Wedgw
  ood\, Trains\, Jukebox\, Original Art
 LOCATION:Centennial\, CO 80112 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
- s: 12 PM – 5 PM (Sunday\, December 20\, local to Denver).\nRun by Next 
- Chapter Estate Sales LLC.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/CO/Englewood/80112/5192652\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/0f144cacf0ff5c31/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:Colorful plates\, bowls and a gravy boat fill the counter. She
+ lves hold Santa figurines and a Christmas gnome.\nHours: 12 PM – 5 PM (
+ Sunday\, December 20\, local to Denver).\nRun by Next Chapter Estate Sale
+ s LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/C
+ O/Englewood/80112/5192652\nSale page on The Dig: https://rheinze08.github
+ .io/the-dig-web/sale/0f144cacf0ff5c31/\nConfirm the address and hours on 
+ the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0f144cacf0ff5c31/
 END:VEVENT
 END:VCALENDAR

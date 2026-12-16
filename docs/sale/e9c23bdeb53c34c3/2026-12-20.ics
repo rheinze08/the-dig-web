@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e9c23bdeb53c34c3-2026-12-20@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Grand Tour Collection | French & Italian Antiques\, Fine Art &
   Decorative Furnishings
 LOCATION:10307 Ranch Road 2222\, Austin\, TX 78730
-DESCRIPTION:Furniture\, vehicles\, art\, antiques and mirrors.\nHours: Ope
- ns 9 AM (Sunday\, December 20\, local to Austin).\nOriginal listing (Esta
- teSales.net): https://www.estatesales.net/TX/Austin/78730/5192247\nSale p
- age on The Dig: https://rheinze08.github.io/the-dig-web/sale/e9c23bdeb53c
- 34c3/\nConfirm the address and hours on the original listing before you t
- ravel.
+DESCRIPTION:A four-door sideboard stands below a framed fruit still life. 
+ Ornate mirrors rise behind upholstered chairs.\nHours: Opens 9 AM (Sunday
+ \, December 20\, local to Austin).\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/TX/Austin/78730/5192247\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/e9c23bdeb53c34c3/\nConfirm 
+ the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e9c23bdeb53c34c3/
 END:VEVENT
 END:VCALENDAR

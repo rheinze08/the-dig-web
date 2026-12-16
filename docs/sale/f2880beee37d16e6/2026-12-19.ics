@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f2880beee37d16e6-2026-12-19@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261219T150000Z
 DTEND:20261219T200000Z
 SUMMARY:Mid-Century Chandler Estate Sale
 LOCATION:Chandler\, AZ 85224 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 8 AM – 1 PM (Saturday\, December 19\, local to Phoenix).\nRun
-  by Blue Barn Estate Sales.\nOriginal listing (EstateSales.net): https://
- www.estatesales.net/AZ/Chandler/85224/5142696\nSale page on The Dig: http
- s://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/\nConfirm the a
- ddress and hours on the original listing before you travel.
+DESCRIPTION:A patterned armchair has a matching footstool. A lamp with a w
+ avy drum shade and a cat picture are also shown.\nHours: 8 AM – 1 PM (S
+ aturday\, December 19\, local to Phoenix).\nRun by Blue Barn Estate Sales
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Cha
+ ndler/85224/5142696\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/f2880beee37d16e6/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3132b6125f3db9cb-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261218T140000Z
 DTEND:20261218T191500Z
 SUMMARY:AtoZ Estate Sales - Sun City West Estate Sale
 LOCATION:Sun City West\, AZ 85375 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, books and christmas decor
- .\nHours: 7 AM – 12:15 PM (Friday\, December 18\, local to Phoenix).\nR
- un by A to Z Estate Sales.\nOriginal listing (EstateSales.net): https://w
- ww.estatesales.net/AZ/Sun-City-West/85375/5192322\nSale page on The Dig: 
- https://rheinze08.github.io/the-dig-web/sale/3132b6125f3db9cb/\nConfirm t
- he address and hours on the original listing before you travel.
+DESCRIPTION:Two white cushioned armchairs flank a curved-leg console table
+  holding three framed pictures.\nHours: 7 AM – 12:15 PM (Friday\, Decem
+ ber 18\, local to Phoenix).\nRun by A to Z Estate Sales.\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/AZ/Sun-City-West/85375/5
+ 192322\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/3132b6125f3db9cb/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3132b6125f3db9cb/
 END:VEVENT
 END:VCALENDAR

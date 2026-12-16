@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:caa5f861a009d9d4-2026-12-19@rheinze08.github.io
-DTSTAMP:20261215T085527Z
-DTSTART:20261219T150000Z
-DTEND:20261219T190000Z
-SUMMARY:Designer Furniture + Brand New Kitchenaid Mixer + Sleep Number Bed
- s + Patio Decor & more.....
+DTSTAMP:20261216T051308Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Custom Couch/LoveSeat+Sleep Number Beds+Williams & Sonoma Dining T
+ able + Patio Decor & more.....
 LOCATION:Sun Lakes\, AZ 85248 (Address releases Thursday 9:00 AM)
 DESCRIPTION:Four chairs with blue seat cushions and two upholstered armcha
- irs surround a rectangular dining table.\nHours: 8 AM – 12 PM (Saturday
- \, December 19\, local to Phoenix).\nRun by The Selling Sisters Estate Ex
- perts.\nOriginal listing (EstateSales.net): https://www.estatesales.net/A
- Z/Chandler/85248/5186421\nSale page on The Dig: https://rheinze08.github.
- io/the-dig-web/sale/caa5f861a009d9d4/\nConfirm the address and hours on t
- he original listing before you travel.
+ irs surround a rectangular dining table.\nHours: Opens 8:30 AM (Saturday\
+ , December 19\, local to Phoenix).\nRun by The Selling Sisters Estate Exp
+ erts.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ
+ /Chandler/85248/5186421\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/caa5f861a009d9d4/\nConfirm the address and hours on th
+ e original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/caa5f861a009d9d4/
 END:VEVENT
 END:VCALENDAR

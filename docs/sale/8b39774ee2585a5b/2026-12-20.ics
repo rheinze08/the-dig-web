@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8b39774ee2585a5b-2026-12-20@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261220T170000Z
 DTEND:20261220T220000Z
 SUMMARY:Final Days of Pre Christmas Sale
 LOCATION:Aurora\, CO 80010 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, toys & games and christmas decor.\nHours: 
- 10 AM – 3 PM (Sunday\, December 20\, local to Denver).\nRun by Caring T
- ransitions Of North Aurora.\nOriginal listing (EstateSales.org): https://
- estatesales.org/estate-sales/co/aurora/80010/final-days-of-pre-christmas-
- 2478245\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
- le/8b39774ee2585a5b/\nConfirm the address and hours on the original listi
- ng before you travel.
+DESCRIPTION:Shelves hold boxed Star Trek ornaments\, Santa dolls\, nutcrac
+ kers\, miniature Christmas trees and holiday mugs.\nHours: 10 AM – 3 PM
+  (Sunday\, December 20\, local to Denver).\nRun by Caring Transitions Of 
+ North Aurora.\nOriginal listing (EstateSales.org): https://estatesales.or
+ g/estate-sales/co/aurora/80010/final-days-of-pre-christmas-2478245\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8b39774ee25
+ 85a5b/\nConfirm the address and hours on the original listing before you 
+ travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8b39774ee2585a5b/
 END:VEVENT
 END:VCALENDAR

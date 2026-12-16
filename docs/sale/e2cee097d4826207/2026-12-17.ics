@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e2cee097d4826207-2026-12-17@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261217T140000Z
 DTEND:20261217T210000Z
 SUMMARY:Most everything $1 and Furniture $100 or less
 LOCATION:Lawrenceville\, GA 30044 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry and rugs.\nHours: 9 AM – 4 PM (Thursday\
- , December 17\, local to Atlanta).\nRun by Better Buy It Now Estate Sales
- .\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Law
- renceville/30044/5191413\nSale page on The Dig: https://rheinze08.github.
- io/the-dig-web/sale/e2cee097d4826207/\nConfirm the address and hours on t
- he original listing before you travel.
+DESCRIPTION:A white bear rug lies over a red and blue fringed rug. Two hor
+ ned animal heads hang on a wall.\nHours: 9 AM – 4 PM (Thursday\, Decemb
+ er 17\, local to Atlanta).\nRun by Better Buy It Now Estate Sales.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/GA/Lawrencevil
+ le/30044/5191413\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/e2cee097d4826207/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e2cee097d4826207/
 END:VEVENT
 END:VCALENDAR

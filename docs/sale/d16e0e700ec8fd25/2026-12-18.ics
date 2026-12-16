@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d16e0e700ec8fd25-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:North Richland Hills Over packed house
+LOCATION:North Richland Hills\, TX 76180 (Address releases Wednesday 9:00 
+ AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9 AM – 3 PM (Friday\, December 18\, local to Dallas–Fort Wo
+ rth).\nRun by Estate Sales By Simply Done.\nOriginal listing (EstateSales
+ .net): https://www.estatesales.net/TX/North-Richland-Hills/76180/5192727\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/d16e0
+ e700ec8fd25/\nConfirm the address and hours on the original listing befor
+ e you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d16e0e700ec8fd25/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:df5e0d8046d8bdbd-2026-12-20@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261220T150000Z
 DTEND:20261220T220000Z
 SUMMARY:The Chicken Crossed The Road For This Sale!
 LOCATION:Bedford\, TX 76021 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
- s: 9 AM – 4 PM (Sunday\, December 20\, local to Dallas–Fort Worth).\n
- Run by L & L Estate Liquidation Dfw.\nOriginal listing (EstateSales.net):
-  https://www.estatesales.net/TX/Bedford/76021/5191530\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/df5e0d8046d8bdbd/\nConfi
- rm the address and hours on the original listing before you travel.
+DESCRIPTION:A cabinet holds a radio and turntable. Two adjustable bed remo
+ tes sit side by side.\nHours: 9 AM – 4 PM (Sunday\, December 20\, local
+  to Dallas–Fort Worth).\nRun by L & L Estate Liquidation Dfw.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/TX/Bedford/76021/
+ 5191530\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/df5e0d8046d8bdbd/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/df5e0d8046d8bdbd/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d024f5dffbbf9184-2026-12-19@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Estate Sale
 LOCATION:1790 S Raritan Street near Jewell & Colorado\, Denver\, CO
-DESCRIPTION:Furniture\, kitchen\, clothing\, electronics and china.\nHours
- : Opens 11 AM (Saturday\, December 19\, local to Denver).\nOriginal listi
- ng (Craigslist Denver): https://www.craigslist.org/view/d/denver-estate-s
- ale/iFej8BfUXyCLjXPSAGuXgo\nSale page on The Dig: https://rheinze08.githu
- b.io/the-dig-web/sale/d024f5dffbbf9184/\nConfirm the address and hours on
-  the original listing before you travel.
+DESCRIPTION:Four spindle-back chairs surround a round table. A rolltop des
+ k has small cubbies above the writing surface.\nHours: Opens 11 AM (Satur
+ day\, December 19\, local to Denver).\nOriginal listing (Craigslist Denve
+ r): https://www.craigslist.org/view/d/denver-estate-sale/iFej8BfUXyCLjXPS
+ AGuXgo\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/d024f5dffbbf9184/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d024f5dffbbf9184/
 END:VEVENT
 END:VCALENDAR

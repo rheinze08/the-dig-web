@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0de04a2401b4c65-2026-12-20@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:Buy Saving Grace Sale
+LOCATION:Brentwood\, TN 37027 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, clothing and mid-century.\nHours: 9 AM – 4 PM (S
+ unday\, December 20\, local to Nashville).\nRun by Saving Grace.\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/TN/Brentwood/370
+ 27/5193606\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/f0de04a2401b4c65/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f0de04a2401b4c65/
+END:VEVENT
+END:VCALENDAR

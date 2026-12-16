@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3bbb7f697b0edcee-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261219T150000Z
+DTEND:20261219T183000Z
+SUMMARY:3 STORY HOME FULL OF COLLECTABLES PLUS HUGE GARAGE OF TOOLS IN FOU
+ NTAIN HILLS!
+LOCATION:Fountain Hills\, AZ 85268 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and electronics.\nH
+ ours: 8 AM – 11:30 AM (Saturday\, December 19\, local to Phoenix).\nRun
+  by Trinity Sales Of Az.\nOriginal listing (EstateSales.org): https://est
+ atesales.org/estate-sales/az/fountain-hills-/85268/3-story-home-full-of-2
+ 478430\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/3bbb7f697b0edcee/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3bbb7f697b0edcee/
+END:VEVENT
+END:VCALENDAR

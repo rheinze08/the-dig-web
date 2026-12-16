@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5ee4f89f207d60f7-2026-12-17@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:APPT ONLY! Franklin furniture sale! House sold and all must go!
 LOCATION:Franklin\, TN 37067 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, kitchen\, china and lamps.\nHours: Opens 9
-  AM (Thursday\, December 17\, local to Nashville).\nRun by The Great Esta
- te.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TN/F
- ranklin/37067/5187288\nSale page on The Dig: https://rheinze08.github.io/
- the-dig-web/sale/5ee4f89f207d60f7/\nConfirm the address and hours on the 
- original listing before you travel.
+DESCRIPTION:A tan sofa\, a square coffee table\, round pedestal tables and
+  a striped armchair with a matching ottoman.\nHours: Opens 9 AM (Thursday
+ \, December 17\, local to Nashville).\nRun by The Great Estate.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/TN/Franklin/37067
+ /5187288\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/5ee4f89f207d60f7/\nConfirm the address and hours on the original list
+ ing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5ee4f89f207d60f7/
 END:VEVENT
 END:VCALENDAR

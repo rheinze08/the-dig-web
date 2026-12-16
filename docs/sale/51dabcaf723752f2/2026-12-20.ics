@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51dabcaf723752f2-2026-12-20@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Luxury Christmas Collector's Market & Estate Sale
+LOCATION:Phoenix\, AZ (Address releases Saturday 9:00 AM)
+DESCRIPTION:Collectibles and christmas decor.\nHours: Opens 8 AM (Sunday\,
+  December 20\, local to Phoenix).\nOriginal listing (Craigslist Phoenix):
+  https://www.craigslist.org/view/d/phoenix-luxury-christmas-collectors/uJ
+ pxfa4TcS2s3kpGMhWGsz\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/51dabcaf723752f2/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/51dabcaf723752f2/
+END:VEVENT
+END:VCALENDAR

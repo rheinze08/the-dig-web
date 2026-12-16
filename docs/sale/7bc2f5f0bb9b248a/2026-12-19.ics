@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7bc2f5f0bb9b248a-2026-12-19@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Final Sale !!
 LOCATION:San Antonio\, TX 78260 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing and christmas decor.\nHours: 9 
- AM – 4 PM (Saturday\, December 19\, local to San Antonio).\nRun by Caro
- usel of Life Estate Sales and Service.\nOriginal listing (EstateSales.net
- ): https://www.estatesales.net/TX/San-Antonio/78260/5192052\nSale page on
-  The Dig: https://rheinze08.github.io/the-dig-web/sale/7bc2f5f0bb9b248a/\
- nConfirm the address and hours on the original listing before you travel.
+DESCRIPTION:White baking dishes\, stacked mixing bowls\, small frying pans
+  and a blender fill the kitchen counter.\nHours: 9 AM – 4 PM (Saturday\
+ , December 19\, local to San Antonio).\nRun by Carousel of Life Estate Sa
+ les and Service.\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/TX/San-Antonio/78260/5192052\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/7bc2f5f0bb9b248a/\nConfirm the address a
+ nd hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7bc2f5f0bb9b248a/
 END:VEVENT
 END:VCALENDAR

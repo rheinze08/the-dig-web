@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c7d4d1cdb2851a5b-2026-12-18@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261218T140000Z
+DTEND:20261218T200000Z
+SUMMARY:Father of all Treasure Hunts
+LOCATION:Douglasville\, GA 30135 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, vinyl & records\, kitchen and toys & games.\nHours: 9 
+ AM – 3 PM (Friday\, December 18\, local to Atlanta).\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/GA/Douglasville/30135/5193
+ 027\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c
+ 7d4d1cdb2851a5b/\nConfirm the address and hours on the original listing b
+ efore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c7d4d1cdb2851a5b/
+END:VEVENT
+END:VCALENDAR

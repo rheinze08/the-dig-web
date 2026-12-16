@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:760c01655597541d-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:Windcrest Estate Sale! Mid Century and more!
 LOCATION:San Antonio\, TX 78239 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, antiques and mid-century.
- \nHours: 9 AM – 4 PM (Friday\, December 18\, local to San Antonio).\nRu
- n by Aes Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
- statesales.net/TX/San-Antonio/78239/5191503\nSale page on The Dig: https:
- //rheinze08.github.io/the-dig-web/sale/760c01655597541d/\nConfirm the add
- ress and hours on the original listing before you travel.
+DESCRIPTION:Shelves hold mugs shaped like faces\, painted tankards\, coppe
+ r-colored teapots and a four-cup candelabra.\nHours: 9 AM – 4 PM (Frida
+ y\, December 18\, local to San Antonio).\nRun by Aes Estate Sales.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio
+ /78239/5191503\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/760c01655597541d/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/760c01655597541d/
 END:VEVENT
 END:VCALENDAR

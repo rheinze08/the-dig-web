@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:001c84f00f36d315-2026-12-17@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261217T160000Z
+DTEND:20261217T210000Z
+SUMMARY:75% off Come ye Come ye ..shopping
+LOCATION:Arlington\, TX 76016 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Thursday\, December 17\, local to Dalla
+ s–Fort Worth).\nRun by CS&M.\nOriginal listing (EstateSales.net): https
+ ://www.estatesales.net/TX/Arlington/76016/5193489\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/001c84f00f36d315/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/001c84f00f36d315/
+END:VEVENT
+END:VCALENDAR

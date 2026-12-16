@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c33ab13ec698374-2026-12-19@rheinze08.github.io
+DTSTAMP:20261216T051308Z
+DTSTART:20261219T170000Z
+DTEND:20261219T220000Z
+SUMMARY:16415 Grays Way
+LOCATION:Broomfield\, CO 80023 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and books.\nHours: 
+ 10 AM – 3 PM (Saturday\, December 19\, local to Denver).\nRun by Family
+  Nest Of Boulder.\nOriginal listing (EstateSales.net): https://www.estate
+ sales.net/CO/Broomfield/80023/5193582\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/0c33ab13ec698374/\nConfirm the address a
+ nd hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0c33ab13ec698374/
+END:VEVENT
+END:VCALENDAR

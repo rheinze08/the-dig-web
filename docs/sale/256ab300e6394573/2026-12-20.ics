@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:256ab300e6394573-2026-12-20@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART:20261220T140000Z
 DTEND:20261220T230000Z
 SUMMARY:GREAT SOUTH NASHVILLE ESTATE SALE!!!
 LOCATION:Nashville\, TN 37211 (Address releases Friday 9:00 AM)
 DESCRIPTION:Tools\, furniture\, clothing\, art and china.\nHours: 8 AM –
   5 PM (Sunday\, December 20\, local to Nashville).\nRun by Estate Sales B
- y Sheila.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
- t/TN/Nashville/37211/5178876\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/256ab300e6394573/\nConfirm the address and hours 
- on the original listing before you travel.
+ y Sheila.\nOriginal listing (EstateSales.org): https://estatesales.org/es
+ tate-sales/tn/nashville/37211/great-south-nashville-estate-sale-2476305\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/256ab3
+ 00e6394573/\nConfirm the address and hours on the original listing before
+  you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/256ab300e6394573/
 END:VEVENT
 END:VCALENDAR

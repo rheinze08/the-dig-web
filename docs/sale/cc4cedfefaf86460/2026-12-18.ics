@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cc4cedfefaf86460-2026-12-18@rheinze08.github.io
-DTSTAMP:20261215T085527Z
+DTSTAMP:20261216T051308Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:"INCREDIBLY UNIQUE ESTATE SALE"
 LOCATION:800 Cheyenne Place\, Parker\, CO
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
- s: Opens 9 AM (Friday\, December 18\, local to Denver).\nOriginal listing
-  (Craigslist Denver): https://www.craigslist.org/view/d/parker-incredibly
- -unique-estate-sale/1dEWGvdJevCwVzaUSzZkVq\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/cc4cedfefaf86460/\nConfirm the addr
- ess and hours on the original listing before you travel.
+DESCRIPTION:A green riding mower\, utility trailer\, portable generator\, 
+ red tool chest and a paneled sauna with narrow windows.\nHours: Opens 9 A
+ M (Friday\, December 18\, local to Denver).\nOriginal listing (Craigslist
+  Denver): https://www.craigslist.org/view/d/parker-incredibly-unique-esta
+ te-sale/1dEWGvdJevCwVzaUSzZkVq\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/cc4cedfefaf86460/\nConfirm the address and hour
+ s on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cc4cedfefaf86460/
 END:VEVENT
 END:VCALENDAR
