@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4ee701e6332c7714-2026-12-20@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261220T160000Z
+DTEND:20261220T200000Z
+SUMMARY:UPSCALE SOUTH AUSTIN ESTATE & MOVING SALE – DESIGNER FURNITURE\,
+  LUXURY HOME FURNISHINGS & MORE!
+LOCATION:3004 Raspberry Rd\, Austin\, TX 78748
+DESCRIPTION:Furniture.\nHours: 10 AM – 2 PM (Sunday\, December 20\, loca
+ l to Austin).\nOriginal listing (EstateSales.org): https://estatesales.or
+ g/estate-sales/tx/austin/78748/upscale-south-austin-estate-moving-2478687
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/4ee7
+ 01e6332c7714/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4ee701e6332c7714/
+END:VEVENT
+END:VCALENDAR

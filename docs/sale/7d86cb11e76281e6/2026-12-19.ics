@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d86cb11e76281e6-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:Vintage Estate Sale!!!!!
+LOCATION:713 Bayou Vista Dr.\, Deer Park\, TX 77536
+DESCRIPTION:Framed portraits hang above tables of clocks\, rag dolls\, oil
+  lamps and blue and green hen dishes.\nHours: 10 AM – 4 PM (Saturday\, 
+ December 19\, local to Houston).\nRun by J&a Findings.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/TX/Deer-Park/77536/5194497
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/7d86
+ cb11e76281e6/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7d86cb11e76281e6/
+END:VEVENT
+END:VCALENDAR

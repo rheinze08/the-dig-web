@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:171225008052f94c-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T140000Z
+DTEND:20261219T190000Z
+SUMMARY:Amazing Finds Estate Sales
+LOCATION:13306 W Hardwood Dr\, Sun City West\, AZ 85375
+DESCRIPTION:Tables hold animal figurines\, painted vases and a mantel cloc
+ k\, with framed landscapes behind and baskets below.\nHours: 7 AM – 12 
+ PM (Saturday\, December 19\, local to Phoenix).\nRun by Amazing Finds Est
+ ate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/AZ/Sun-City-West/85375/5187201\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/171225008052f94c/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/171225008052f94c/
+END:VEVENT
+END:VCALENDAR

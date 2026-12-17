@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d5deb35f359fd46-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T140000Z
+DTEND:20261219T210000Z
+SUMMARY:SPORTS CARDS & COLLECTIBLES ESTATE SALE – LILBURN\, GA!
+LOCATION:Lilburn\, GA 30047 (Address releases Friday 9:00 AM)
+DESCRIPTION:Shelves hold boxes of baseball\, football\, hockey and basketb
+ all cards\, plus a row of Coca-Cola bottles.\nHours: 9 AM – 4 PM (Satur
+ day\, December 19\, local to Atlanta).\nOriginal listing (EstateSales.net
+ ): https://www.estatesales.net/GA/Lilburn/30047/5194503\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/7d5deb35f359fd46/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7d5deb35f359fd46/
+END:VEVENT
+END:VCALENDAR

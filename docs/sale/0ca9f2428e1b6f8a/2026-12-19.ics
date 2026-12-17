@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ca9f2428e1b6f8a-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T143000Z
+DTEND:20261219T203000Z
+SUMMARY:Picking in the Country
+LOCATION:Elgin\, TX 78621 (Address releases Friday 9:00 AM)
+DESCRIPTION:A black typewriter\, red camping lantern\, blue train case\, s
+ tacked chairs and a table of vases and drinking glasses.\nHours: 8:30 AM 
+ – 2:30 PM (Saturday\, December 19\, local to Austin).\nRun by Dixie Cha
+ tham.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Elgin/78621/5194512\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/0ca9f2428e1b6f8a/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0ca9f2428e1b6f8a/
+END:VEVENT
+END:VCALENDAR

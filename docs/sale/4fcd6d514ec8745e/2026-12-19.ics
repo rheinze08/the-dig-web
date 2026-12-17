@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4fcd6d514ec8745e-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Scottsdale Estate Sale - Furniture\, Collectibles\, Antiques\, MCM
  \, Decor\, Kitchen\, Garage & Much More!
-LOCATION:Scottsdale\, AZ 85254 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, vinyl & records\, jewelry\, collectibles and kitch
- en.\nHours: 8 AM – 2 PM (Saturday\, December 19\, local to Phoenix).\nR
- un by Full House Estate Sales.\nOriginal listing (EstateSales.net): https
- ://www.estatesales.net/AZ/Scottsdale/85254/5163165\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/4fcd6d514ec8745e/\nConfirm 
- the address and hours on the original listing before you travel.
+LOCATION:15654 N 50th St\, Scottsdale\, AZ 85254
+DESCRIPTION:A Lyon-Healy upright piano with bench and lamp\, religious wal
+ l plaques and a sculpture of a man reading.\nHours: 8 AM – 2 PM (Saturd
+ ay\, December 19\, local to Phoenix).\nRun by Full House Estate Sales.\nO
+ riginal listing (EstateSales.net): https://www.estatesales.net/AZ/Scottsd
+ ale/85254/5163165\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/4fcd6d514ec8745e/\nConfirm the address and hours on the orig
+ inal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4fcd6d514ec8745e/
 END:VEVENT
 END:VCALENDAR

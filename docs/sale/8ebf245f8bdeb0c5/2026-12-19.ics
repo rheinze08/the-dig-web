@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8ebf245f8bdeb0c5-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261219T160000Z
 DTEND:20261219T220000Z
 SUMMARY:THE BIGGEST AND LAST ESTATE SALE OF THE YEAR HOUSTON!!!
-LOCATION:Houston\, TX 77085 (Address releases Thursday 9:00 AM)
+LOCATION:6523 SUMMIT RIDGE CT.\, Houston\, TX 77085
 DESCRIPTION:A black Kranich & Bach upright piano and bench\, a curved sofa
  \, a round white coffee table and a sideboard.\nHours: 10 AM – 4 PM (Sa
  turday\, December 19\, local to Houston).\nRun by My Estate To Liquidate.
- \nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Hous
- ton/77085/5192355\nSale page on The Dig: https://rheinze08.github.io/the-
- dig-web/sale/8ebf245f8bdeb0c5/\nConfirm the address and hours on the orig
- inal listing before you travel.
+ \nOriginal listing (Craigslist Houston): https://www.craigslist.org/view/
+ d/houston-an-estate-sale-you-dont-want-to/vM65wgN1wccQTP7Dg8MwS5\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/8ebf245f8bdeb
+ 0c5/\nConfirm the address and hours on the original listing before you tr
+ avel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8ebf245f8bdeb0c5/
 END:VEVENT
 END:VCALENDAR

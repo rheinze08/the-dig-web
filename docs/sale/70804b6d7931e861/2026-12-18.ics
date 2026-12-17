@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:70804b6d7931e861-2026-12-18@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261218T150000Z
+DTEND:20261218T210000Z
+SUMMARY:One-Day Phoenix Estate Sale – Ornate Pump Organ\, Decorative Fur
+ niture\, Art & Colorful Glassware
+LOCATION:14243 N 23rd St\, Phoenix\, AZ 85022
+DESCRIPTION:A pump organ has a mirror above the keys. A white horse head s
+ culpture and a vase sit on an armoire.\nHours: 8 AM – 2 PM (Friday\, De
+ cember 18\, local to Phoenix).\nRun by Linden Estate Sales.\nOriginal lis
+ ting (Craigslist Phoenix): https://www.craigslist.org/view/d/phoenix-one-
+ day-phoenix-estate-sale/sxDK7aThh9uPY5BdqELTz1\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/70804b6d7931e861/\nConfirm the 
+ address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/70804b6d7931e861/
+END:VEVENT
+END:VCALENDAR

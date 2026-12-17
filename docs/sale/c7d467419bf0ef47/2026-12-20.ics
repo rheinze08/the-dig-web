@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c7d467419bf0ef47-2026-12-20@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261220T160000Z
 DTEND:20261220T220000Z
 SUMMARY:Not the Elf on the Shelf You’d Expect- Fabulous Pop Up
 LOCATION:Austin\, TX 78738 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 10 AM – 4 PM (Sunday\, December 20\, local to Austin).\nRun b
- y Bartolini Estate Sales Texas.\nOriginal listing (EstateSales.net): http
- s://www.estatesales.net/TX/Austin/78738/5193849\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/c7d467419bf0ef47/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:A tray holds cuff bracelets\, a coin pendant and insect jewelr
+ y. A dog sculpture leans over a golf ball with a putter.\nHours: 10 AM 
+ – 4 PM (Sunday\, December 20\, local to Austin).\nRun by Bartolini Esta
+ te Sales Texas.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/TX/Austin/78738/5193849\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/c7d467419bf0ef47/\nConfirm the address and hou
+ rs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c7d467419bf0ef47/
 END:VEVENT
 END:VCALENDAR

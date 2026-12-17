@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03c8c4a47c331439-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T140000Z
+DTEND:20261219T181500Z
+SUMMARY:AtoZ Estate Sales - Mesa Estate Sale
+LOCATION:7862 E Milagro Ave\, Mesa\, AZ 85209
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 7 AM – 11:15 AM (Saturday\, December 19\, local to Phoenix).\nRun by
+  A to Z Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/AZ/Mesa/85209/5193300\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/03c8c4a47c331439/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/03c8c4a47c331439/
+END:VEVENT
+END:VCALENDAR

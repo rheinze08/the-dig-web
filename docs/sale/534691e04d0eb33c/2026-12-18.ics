@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:534691e04d0eb33c-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
 SUMMARY:TNT in Carrollton
-LOCATION:Carrollton\, TX 75007 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
- s: 10 AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Worth).\
- nRun by TNT Estate Sale Services.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/TX/Carrollton/75007/5181555\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/\nConfi
- rm the address and hours on the original listing before you travel.
+LOCATION:3802 Seminole Court\, Carrollton\, TX 75007
+DESCRIPTION:Trays hold bracelets and watches near beaded necklaces. Rows o
+ f stemware stand in front of a china cabinet.\nHours: 10 AM – 4 PM (Fri
+ day\, December 18\, local to Dallas–Fort Worth).\nRun by TNT Estate Sal
+ e Services.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Carrollton/75007/5181555\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/534691e04d0eb33c/\nConfirm the address and hou
+ rs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/
 END:VEVENT
 END:VCALENDAR

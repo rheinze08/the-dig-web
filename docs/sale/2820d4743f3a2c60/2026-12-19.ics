@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2820d4743f3a2c60-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:Modern MCM Estate Sale
+LOCATION:305 Tyne Blvd\, Old Hickory\, TN 37138
+DESCRIPTION:Photos show two sofas\, bookcases\, a stand mixer and a playro
+ om with a mesh playpen\, slide and stuffed animals.\nHours: 10 AM – 4 P
+ M (Saturday\, December 19\, local to Nashville).\nRun by New Life Estate 
+ Sales.\nOriginal listing (EstateSales.org): https://estatesales.org/estat
+ e-sales/tn/old-hickory/37138/old-hickory-estate-sale-2478635\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/2820d4743f3a2c60/
+ \nConfirm the address and hours on the original listing before you travel
+ .
+URL:https://rheinze08.github.io/the-dig-web/sale/2820d4743f3a2c60/
+END:VEVENT
+END:VCALENDAR

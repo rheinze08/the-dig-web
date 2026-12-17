@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8456947ed382873e-2026-12-17@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261217T150000Z
+DTEND:20261217T180000Z
+SUMMARY:Huge sale in The Colony
+LOCATION:7621 Blackburn\, The Colony\, TX 75056
+DESCRIPTION:Framed pictures show a barn among green hills\, a bridge\, ora
+ nge fields and a road curving past trees.\nHours: 9 AM – 12 PM (Thursda
+ y\, December 17\, local to Dallas–Fort Worth).\nRun by Mike's Estate Sa
+ les.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/
+ The-Colony/75056/5178264\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/8456947ed382873e/\nConfirm the address and hours on t
+ he original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8456947ed382873e/
+END:VEVENT
+END:VCALENDAR

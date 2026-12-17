@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e92c28448f3c272d-2026-12-20@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261220T170000Z
+DTEND:20261220T210000Z
+SUMMARY:Treasures on stone crop circle
+LOCATION:Castle Rock\, CO 80109 (Address releases Friday 9:00 AM)
+DESCRIPTION:Four nesting tables\, a desk with a hutch\, a bed and an orang
+ e leaf-patterned armchair are shown.\nHours: 10 AM – 2 PM (Sunday\, Dec
+ ember 20\, local to Denver).\nRun by Sunrise Estate Services.\nOriginal l
+ isting (EstateSales.net): https://www.estatesales.net/CO/Castle-Rock/8010
+ 9/5194329\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/e92c28448f3c272d/\nConfirm the address and hours on the original lis
+ ting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e92c28448f3c272d/
+END:VEVENT
+END:VCALENDAR

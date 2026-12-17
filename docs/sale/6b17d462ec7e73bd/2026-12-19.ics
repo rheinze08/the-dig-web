@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b17d462ec7e73bd-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:Another fabulous sale in Scottsdale
+LOCATION:8686 E Dahlia Dr\, Scottsdale\, AZ 85260
+DESCRIPTION:Wine glasses and decanters cover the counter. Four brown chair
+ s surround a round table with a patterned vase.\nHours: 9 AM – 3 PM (Sa
+ turday\, December 19\, local to Phoenix).\nRun by Get Organized With Brid
+ ges + Co.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/AZ/Scottsdale/85260/5194278\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/6b17d462ec7e73bd/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6b17d462ec7e73bd/
+END:VEVENT
+END:VCALENDAR

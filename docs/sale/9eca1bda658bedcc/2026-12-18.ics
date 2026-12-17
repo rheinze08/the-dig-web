@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9eca1bda658bedcc-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:~Incredible Richland Hills Sale! Harley Davidson\, Drums\, Vinyl L
  P's\, MCM\, Audio\, Boat\, Tools...
-LOCATION:Richland Hills\, TX 76118 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 9 AM – 4 PM (Friday\, December 18\, local to Dallas–Fort Wo
- rth).\nRun by DFW Estate Liquidators.\nOriginal listing (EstateSales.org)
- : https://estatesales.org/estate-sales/tx/fort-worth/76118/incredible-ric
- hland-hills-estate-sale-2472930\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/9eca1bda658bedcc/\nConfirm the address and hou
- rs on the original listing before you travel.
+LOCATION:3604 Granada Dr\, Richland Hills\, TX 76118
+DESCRIPTION:A Sportster 883 motorcycle\, two guitars\, a red drum kit\, a 
+ baseball in a case\, a clock and a box of marbles.\nHours: 9 AM – 4 PM 
+ (Friday\, December 18\, local to Dallas–Fort Worth).\nRun by DFW Estate
+  Liquidators.\nOriginal listing (EstateSales.org): https://estatesales.or
+ g/estate-sales/tx/fort-worth/76118/incredible-richland-hills-estate-sale-
+ 2472930\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/9eca1bda658bedcc/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/9eca1bda658bedcc/
 END:VEVENT
 END:VCALENDAR

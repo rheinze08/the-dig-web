@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37c91dacc1d23e4e-2026-12-20@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261220T160000Z
+DTEND:20261220T220000Z
+SUMMARY:Books—Christmas-Appliances and More
+LOCATION:5100 Thurston Rd\, Fort Worth\, TX 76114
+DESCRIPTION:A red-lined chest holds forks\, knives and spoons. Shelves dis
+ play floral dinnerware and rooster mugs.\nHours: 10 AM – 4 PM (Sunday\,
+  December 20\, local to Dallas–Fort Worth).\nRun by Epoca Estate Sales.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Fort
+ -Worth/76114/5194272\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/37c91dacc1d23e4e/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/37c91dacc1d23e4e/
+END:VEVENT
+END:VCALENDAR

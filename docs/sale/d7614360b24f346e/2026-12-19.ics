@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d7614360b24f346e-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
-SUMMARY:Dallas Estate Sale
+SUMMARY:Highland Park Estate Sale
 LOCATION:5914 Vanderbilt Ave\, Dallas\, TX 75206
-DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, December 19\, local to Dallas
- –Fort Worth).\nRun by Cowtown Liquidation.\nOriginal listing (EstateSal
- es.org): https://estatesales.org/estate-sales/tx/dallas/75206/dallas-esta
- te-sale-2473845\nSale page on The Dig: https://rheinze08.github.io/the-di
- g-web/sale/d7614360b24f346e/\nConfirm the address and hours on the origin
- al listing before you travel.
+DESCRIPTION:A red-bordered stained glass panel\, a Matrix screenplay and D
+ VD box\, and three pale-handled table knives are shown.\nHours: 9 AM – 
+ 4 PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nRun by Cow
+ town Liquidation.\nOriginal listing (EstateSales.org): https://estatesale
+ s.org/estate-sales/tx/dallas/75206/dallas-estate-sale-2473845\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
 URL:https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e/
 END:VEVENT
 END:VCALENDAR

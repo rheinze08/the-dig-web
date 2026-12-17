@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:66ea01d7e4a6e947-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261218T160000Z
 DTEND:20261218T230000Z
 SUMMARY:INCREDIBLY UNIQUE ESTATE SALE
-LOCATION:Parker\, CO 80138 (Address releases Thursday 9:00 AM)
+LOCATION:800 Cheyenne Place\, Parker\, CO 80138
 DESCRIPTION:A green John Deere riding mower\, a paneled sauna\, a case of 
  patches and several handled baskets are pictured.\nHours: 9 AM – 4 PM (
  Friday\, December 18\, local to Denver).\nRun by PS Estate Liquidators.\n
- Original listing (EstateSales.net): https://www.estatesales.net/CO/Parker
- /80138/5190495\nSale page on The Dig: https://rheinze08.github.io/the-dig
- -web/sale/66ea01d7e4a6e947/\nConfirm the address and hours on the origina
- l listing before you travel.
+ Original listing (Craigslist Denver): https://www.craigslist.org/view/d/p
+ arker-incredibly-unique-estate-sale/1dEWGvdJevCwVzaUSzZkVq\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/66ea01d7e4a6e947/\n
+ Confirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/66ea01d7e4a6e947/
 END:VEVENT
 END:VCALENDAR

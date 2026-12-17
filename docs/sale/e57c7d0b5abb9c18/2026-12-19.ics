@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e57c7d0b5abb9c18-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T160000Z
+DTEND:20261219T220000Z
+SUMMARY:Fabric\, Quilting\, Tools\, music equipment & More Franklin Estate
+  Sale
+LOCATION:4282 Pate Rd\, Franklin\, TN 37064
+DESCRIPTION:Bins of fabric and spools of thread surround a quilting hoop s
+ tand. A patchwork quilt covers part of the bed.\nHours: 10 AM – 4 PM (S
+ aturday\, December 19\, local to Nashville).\nRun by New Life Estate Sale
+ s.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sa
+ les/tn/franklin/37064/crafts-collectibles-more-franklin-estate-2478632\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e57c7d0
+ b5abb9c18/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e57c7d0b5abb9c18/
+END:VEVENT
+END:VCALENDAR

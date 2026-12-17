@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3c7e8b78388ef6ba-2026-12-18@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261218T150000Z
 DTEND:20261218T210000Z
 SUMMARY:Rockin' around the Rock - Round Rock\, TX blowout sale
-LOCATION:Round Rock\, TX 78664 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 3 PM (Friday\, December 18\, local to Austin).
- \nRun by ATX & Beyond Estate Sales.\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/TX/Round-Rock/78664/5183736\nSale page on The
-  Dig: https://rheinze08.github.io/the-dig-web/sale/3c7e8b78388ef6ba/\nCon
- firm the address and hours on the original listing before you travel.
+LOCATION:3200 Corrigan Ln\,\, Round Rock\, TX 78665
+DESCRIPTION:Wristwatches have colorful bands\, and the jewelry includes ba
+ ngles\, beaded necklaces\, earrings and a heart pendant.\nHours: 9 AM –
+  3 PM (Friday\, December 18\, local to Austin).\nRun by ATX & Beyond Esta
+ te Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/TX/Round-Rock/78665/5183736\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/3c7e8b78388ef6ba/\nConfirm the address and hours
+  on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3c7e8b78388ef6ba/
 END:VEVENT
 END:VCALENDAR

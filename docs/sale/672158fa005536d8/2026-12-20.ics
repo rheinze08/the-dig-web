@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:672158fa005536d8-2026-12-20@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261220T140000Z
+DTEND:20261220T210000Z
+SUMMARY:MASSIVE DEPARTMENT 56 COLLECTION & MUCH MORE
+LOCATION:405 Vanderwall\, Peachtree City\, GA 30269
+DESCRIPTION:Shelves hold Christmas village cottages\, a snowy bridge\, fig
+ urines and a boxed Dickensville train set.\nHours: 9 AM – 4 PM (Sunday\
+ , December 20\, local to Atlanta).\nRun by The Good "Buy" Girls.\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/GA/Peachtree-Cit
+ y/30269/5185785\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/672158fa005536d8/\nConfirm the address and hours on the origin
+ al listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/672158fa005536d8/
+END:VEVENT
+END:VCALENDAR

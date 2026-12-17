@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f66407920890135c-2026-12-17@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261217T150000Z
 DTEND:20261217T190000Z
 SUMMARY:Vintage treasures in Sun City
 LOCATION:10842 W Cherry Hills Drive West\, Sun City\, AZ 85351
-DESCRIPTION:Tools\, furniture\, collectibles\, electronics and figurines.\
- nHours: 8 AM – 12 PM (Thursday\, December 17\, local to Phoenix).\nRun 
- by Allegro Estate Sales & Services Az LLC.\nOriginal listing (EstateSales
- .org): https://estatesales.org/estate-sales/az/sun-city/85351/vintage-tre
- asures-in-sun-city-2474351\nSale page on The Dig: https://rheinze08.githu
- b.io/the-dig-web/sale/f66407920890135c/\nConfirm the address and hours on
-  the original listing before you travel.
+DESCRIPTION:Garden pots include a tall blue square planter\, a green urn w
+ ith handles and a floral pot with a blue rim.\nHours: 8 AM – 12 PM (Thu
+ rsday\, December 17\, local to Phoenix).\nRun by Allegro Estate Sales & S
+ ervices Az LLC.\nOriginal listing (EstateSales.org): https://estatesales.
+ org/estate-sales/az/sun-city/85351/vintage-treasures-in-sun-city-2474351\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f6640
+ 7920890135c/\nConfirm the address and hours on the original listing befor
+ e you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f66407920890135c/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6ec91fc625b4aaeb-2026-12-20@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261220T170000Z
 DTEND:20261221T000000Z
 SUMMARY:Mid-Century Modern Magic - Three Estate Clearance
-LOCATION:Fort Worth\, TX 76104 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, mid-century and christmas decor.\nHours:
-  11 AM – 6 PM (Sunday\, December 20\, local to Dallas–Fort Worth).\nR
- un by Simple Plenty.\nOriginal listing (EstateSales.net): https://www.est
- atesales.net/TX/Fort-Worth/76104/5192388\nSale page on The Dig: https://r
- heinze08.github.io/the-dig-web/sale/6ec91fc625b4aaeb/\nConfirm the addres
- s and hours on the original listing before you travel.
+LOCATION:1501 Hemphill St.\, Fort Worth\, TX 76104
+DESCRIPTION:Yellow cups and saucers\, red and orange striped mugs\, stacks
+  of white plates\, martini glasses and banded tumblers.\nHours: 11 AM –
+  6 PM (Sunday\, December 20\, local to Dallas–Fort Worth).\nRun by Simp
+ le Plenty.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/Fort-Worth/76104/5192388\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/6ec91fc625b4aaeb/\nConfirm the address and hour
+ s on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6ec91fc625b4aaeb/
 END:VEVENT
 END:VCALENDAR

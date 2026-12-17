@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f95ccfd8f89672f8-2026-12-19@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:DOWNSIZING OFF BRAUN RD
 LOCATION:San Antonio\, TX 78254 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, kitchen\, books and art.\nHours: 9 AM – 
- 4 PM (Saturday\, December 19\, local to San Antonio).\nRun by Estate Sale
- s By K&D\, LLC.\nOriginal listing (EstateSales.net): https://www.estatesa
- les.net/TX/San-Antonio/78254/5113734\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/f95ccfd8f89672f8/\nConfirm the address an
- d hours on the original listing before you travel.
+DESCRIPTION:A purple crystal cluster rests on a stand. Two fixed-blade kni
+ ves share a brown sheath.\nHours: 9 AM – 4 PM (Saturday\, December 19\,
+  local to San Antonio).\nRun by Estate Sales By K&D\, LLC.\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78254/5
+ 113734\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/f95ccfd8f89672f8/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f95ccfd8f89672f8/
 END:VEVENT
 END:VCALENDAR

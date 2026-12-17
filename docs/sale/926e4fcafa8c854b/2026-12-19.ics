@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:926e4fcafa8c854b-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T170000Z
+DTEND:20261219T220000Z
+SUMMARY:Woodworking\, DVDs and Carvings in Littleton!
+LOCATION:965 w Sage Sparrow Cir\, Littleton\, CO 80129
+DESCRIPTION:A china cabinet holds Christmas tree plates\, lidded steins an
+ d a decanter beside a dining table and chairs.\nHours: 10 AM – 3 PM (Sa
+ turday\, December 19\, local to Denver).\nRun by Ck & Done.\nOriginal lis
+ ting (EstateSales.net): https://www.estatesales.net/CO/Littleton/80129/51
+ 83526\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /926e4fcafa8c854b/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/926e4fcafa8c854b/
+END:VEVENT
+END:VCALENDAR

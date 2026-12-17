@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:81a871606964f06f-2026-12-19@rheinze08.github.io
+DTSTAMP:20261217T171958Z
+DTSTART:20261219T170000Z
+DTEND:20261219T220000Z
+SUMMARY:Port Royal Estate Sale
+LOCATION:Dallas\, TX 75244 (Address releases Friday 9:00 AM)
+DESCRIPTION:Two matching armchairs have striped pillows. Other pieces incl
+ ude a mantel clock\, a Sony TV and a soundbar.\nHours: 11 AM – 4 PM (Sa
+ turday\, December 19\, local to Dallas–Fort Worth).\nRun by Blue Ribbon
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Dallas/75244/5194158\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/81a871606964f06f/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/81a871606964f06f/
+END:VEVENT
+END:VCALENDAR

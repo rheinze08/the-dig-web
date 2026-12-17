@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5f6c281662bcc958-2026-12-20@rheinze08.github.io
-DTSTAMP:20261216T202517Z
+DTSTAMP:20261217T171958Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:COOL CHRISTMAS SALE
 LOCATION:315 W. HATHAWAY\, San Antonio\, TX 78209
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
- urs: Opens 8 AM (Sunday\, December 20\, local to San Antonio).\nRun by Ri
- klin Estate Services LLC..\nOriginal listing (EstateSales.net): https://w
- ww.estatesales.net/TX/San-Antonio/78209/5194053\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/5f6c281662bcc958/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:A tray holds wristwatches\, and a butterfly charm lies beside 
+ a key charm. Boxed dolls line the shelves.\nHours: Opens 8 AM (Sunday\, D
+ ecember 20\, local to San Antonio).\nRun by Riklin Estate Services LLC..\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/San-A
+ ntonio/78209/5194053\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/5f6c281662bcc958/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5f6c281662bcc958/
 END:VEVENT
 END:VCALENDAR

@@ -15,35 +15,35 @@ Live and proving are what the city index said when this site was built. Texas is
 - Houston: https://rheinze08.github.io/the-dig-web/houston/
   This weekend: https://rheinze08.github.io/the-dig-web/houston/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/houston/sales.json
-  14 sales in the feed, collected 2026-12-16T20:07:01.191Z. Times are America/Chicago.
+  13 sales in the feed, collected 2026-12-17T17:01:02.921Z. Times are America/Chicago.
 - Dallas–Fort Worth: https://rheinze08.github.io/the-dig-web/dallas-fort-worth/
   This weekend: https://rheinze08.github.io/the-dig-web/dallas-fort-worth/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/dallas-fort-worth/sales.json
-  49 sales in the feed, collected 2026-12-16T20:09:06.352Z. Times are America/Chicago.
+  51 sales in the feed, collected 2026-12-17T17:03:11.574Z. Times are America/Chicago.
 - Austin: https://rheinze08.github.io/the-dig-web/austin/
   This weekend: https://rheinze08.github.io/the-dig-web/austin/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/austin/sales.json
-  8 sales in the feed, collected 2026-12-16T20:09:43.279Z. Times are America/Chicago.
+  12 sales in the feed, collected 2026-12-17T17:03:49.966Z. Times are America/Chicago.
 - San Antonio: https://rheinze08.github.io/the-dig-web/san-antonio/
   This weekend: https://rheinze08.github.io/the-dig-web/san-antonio/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/san-antonio/sales.json
-  22 sales in the feed, collected 2026-12-16T20:10:38.341Z. Times are America/Chicago.
+  21 sales in the feed, collected 2026-12-17T17:04:39.909Z. Times are America/Chicago.
 - Phoenix: https://rheinze08.github.io/the-dig-web/phoenix/
   This weekend: https://rheinze08.github.io/the-dig-web/phoenix/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/phoenix/sales.json
-  33 sales in the feed, collected 2026-12-16T20:12:07.978Z. Times are America/Phoenix.
+  39 sales in the feed, collected 2026-12-17T17:06:13.302Z. Times are America/Phoenix.
 - Atlanta: https://rheinze08.github.io/the-dig-web/atlanta/
   This weekend: https://rheinze08.github.io/the-dig-web/atlanta/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/atlanta/sales.json
-  25 sales in the feed, collected 2026-12-16T20:13:24.601Z. Times are America/New_York.
+  28 sales in the feed, collected 2026-12-17T17:07:30.964Z. Times are America/New_York.
 - Denver: https://rheinze08.github.io/the-dig-web/denver/
   This weekend: https://rheinze08.github.io/the-dig-web/denver/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/denver/sales.json
-  24 sales in the feed, collected 2026-12-16T20:14:00.440Z. Times are America/Denver.
+  26 sales in the feed, collected 2026-12-17T17:08:06.602Z. Times are America/Denver.
 - Nashville: https://rheinze08.github.io/the-dig-web/nashville/
   This weekend: https://rheinze08.github.io/the-dig-web/nashville/this-weekend/
   JSON feed: https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/nashville/sales.json
-  14 sales in the feed, collected 2026-12-16T20:14:40.490Z. Times are America/Chicago.
+  16 sales in the feed, collected 2026-12-17T17:08:49.851Z. Times are America/Chicago.
 
 ### Proving (preview)
 None at this build. A proving city appears here on the first rebuild after its feed is published at https://raw.githubusercontent.com/rheinze08/the-dig-data/main/cities/<slug>/sales.json
@@ -55,7 +55,7 @@ None at this build. A proving city appears here on the first rebuild after its f
   Filters include city, one or more Dig ratings, sessions on the coming Saturday or Sunday in America/Chicago, and sales with photos.
   Link straight to a search: https://rheinze08.github.io/the-dig-web/search/?q=<words>&cat=<category-id>[,<category-id>]. Add &fav=1 to open the Favorites-only view (favorites are stored in the visitor's browser only; there is no account and nothing is sent to a server).
 - Search data the page filters in the browser: https://rheinze08.github.io/the-dig-web/search/data.json
-  189 records, one per sale page: id, city, title, company, categories, first and last day, lat, lng, sale page URL, source listing URL. A record also carries keywords, contentsLine and digRating when that sale's feed record has them.
+  206 records, one per sale page: id, city, title, company, categories, first and last day, lat, lng, sale page URL, source listing URL. A record also carries keywords, contentsLine and digRating when that sale's feed record has them.
 - Category ids: tools, furniture, vinyl-records, jewelry, collectibles, vehicles, kitchen, clothing, books, art, electronics, toys-games
 - A keyword matches the start of any word in a sale's title, company, categories, photo keywords or contents line.
 
