@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4ee701e6332c7714-2026-12-19@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:UPSCALE SOUTH AUSTIN ESTATE & MOVING SALE – DESIGNER FURNITURE\,
   LUXURY HOME FURNISHINGS & MORE!
 LOCATION:3004 Raspberry Rd\, Austin\, TX 78748
-DESCRIPTION:Furniture.\nHours: 9 AM – 3 PM (Saturday\, December 19\, loc
- al to Austin).\nOriginal listing (EstateSales.org): https://estatesales.o
- rg/estate-sales/tx/austin/78748/upscale-south-austin-estate-moving-247868
- 7\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/4ee
- 701e6332c7714/\nConfirm the address and hours on the original listing bef
- ore you travel.
+DESCRIPTION:Photos show a Samsung washer and dryer\, a cream sectional sof
+ a with a chaise\, and floral dinnerware.\nHours: 9 AM – 3 PM (Saturday\
+ , December 19\, local to Austin).\nOriginal listing (EstateSales.org): ht
+ tps://estatesales.org/estate-sales/tx/austin/78748/upscale-south-austin-e
+ state-moving-2478687\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/4ee701e6332c7714/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4ee701e6332c7714/
 END:VEVENT
 END:VCALENDAR

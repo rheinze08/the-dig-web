@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5a00e2f5c043628-2026-12-18@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261218T180000Z
+DTEND:20261218T230000Z
+SUMMARY:All mile high estates
+LOCATION:4961 Bryant St\, Denver\, CO 80221
+DESCRIPTION:Furniture\, jewelry\, kitchen\, clothing and art.\nHours: 11 A
+ M – 4 PM (Friday\, December 18\, local to Denver).\nRun by All Mile Hig
+ h Estates LLC.\nOriginal listing (EstateSales.org): https://estatesales.o
+ rg/estate-sales/co/denver-/80221/all-mile-high-estates-2478708\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/d5a00e2f5c04362
+ 8/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/d5a00e2f5c043628/
+END:VEVENT
+END:VCALENDAR

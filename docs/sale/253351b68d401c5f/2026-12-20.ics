@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:253351b68d401c5f-2026-12-20@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261220T170000Z
+DTEND:20261220T220000Z
+SUMMARY:C2 Estate Sales
+LOCATION:5321 Bent Tree Drive\, Dallas\, TX 75248
+DESCRIPTION:Hours: 11 AM – 4 PM (Sunday\, December 20\, local to Dallas
+ –Fort Worth).\nRun by C2 Estate Sales.\nOriginal listing (EstateSales.n
+ et): https://www.estatesales.net/TX/Dallas/75248/5195133\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/253351b68d401c5f/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/253351b68d401c5f/
+END:VEVENT
+END:VCALENDAR

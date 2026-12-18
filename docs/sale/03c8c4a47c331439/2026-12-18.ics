@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:03c8c4a47c331439-2026-12-18@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261218T140000Z
 DTEND:20261218T191500Z
 SUMMARY:AtoZ Estate Sales - Mesa Estate Sale
 LOCATION:7862 E Milagro Ave\, Mesa\, AZ 85209
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
- s: 7 AM – 12:15 PM (Friday\, December 18\, local to Phoenix).\nRun by A
-  to Z Estate Sales.\nOriginal listing (EstateSales.net): https://www.esta
- tesales.net/AZ/Mesa/85209/5193300\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/03c8c4a47c331439/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:A lamp with a beaded shade sits on a round coffee table betwee
+ n two cream armchairs.\nHours: 7 AM – 12:15 PM (Friday\, December 18\, 
+ local to Phoenix).\nRun by A to Z Estate Sales.\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/AZ/Mesa/85209/5193300\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/03c8c4a47c331439
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
 URL:https://rheinze08.github.io/the-dig-web/sale/03c8c4a47c331439/
 END:VEVENT
 END:VCALENDAR

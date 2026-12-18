@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a4921cfc72bf649-2026-12-18@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Estate sale in Deer Park
+LOCATION:713 bayou vista de.\, Deer park\, TX
+DESCRIPTION:Hours: Hours not listed (Friday\, December 18\, local to Houst
+ on).\nOriginal listing (Craigslist Houston): https://www.craigslist.org/v
+ iew/d/deer-park-estate-sale-in-deer-park/rnyrqThHmCoMcDNJtaYGwn\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/7a4921cfc72bf6
+ 49/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7a4921cfc72bf649/
+END:VEVENT
+END:VCALENDAR

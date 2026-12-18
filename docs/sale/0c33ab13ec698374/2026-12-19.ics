@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0c33ab13ec698374-2026-12-19@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261219T170000Z
 DTEND:20261219T220000Z
-SUMMARY:16415 Grays Way
+SUMMARY:Anthem Ranch Estate Sale
 LOCATION:16415 Grays Way\, Broomfield\, CO 80023
 DESCRIPTION:Photos show Tolkien books\, a desk with a rolling chair\, a di
  ning table and chairs\, and a black armchair with an ottoman.\nHours: 10 
  AM – 3 PM (Saturday\, December 19\, local to Denver).\nRun by Family Ne
- st Of Boulder.\nOriginal listing (EstateSales.net): https://www.estatesal
- es.net/CO/Broomfield/80023/5193582\nSale page on The Dig: https://rheinze
- 08.github.io/the-dig-web/sale/0c33ab13ec698374/\nConfirm the address and 
- hours on the original listing before you travel.
+ st Of Boulder.\nOriginal listing (EstateSales.org): https://estatesales.o
+ rg/estate-sales/co/broomfield/80023/anthem-ranch-estate-sale-2478741\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0c33ab13e
+ c698374/\nConfirm the address and hours on the original listing before yo
+ u travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0c33ab13ec698374/
 END:VEVENT
 END:VCALENDAR

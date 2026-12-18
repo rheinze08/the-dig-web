@@ -58,7 +58,7 @@
    "name": "Houston",
    "status": "live",
    "timeZone": "America/Chicago",
-   "results": 13,
+   "results": 16,
    "url": "https://rheinze08.github.io/the-dig-web/houston/"
   },
   {
@@ -66,7 +66,7 @@
    "name": "Dallas–Fort Worth",
    "status": "live",
    "timeZone": "America/Chicago",
-   "results": 51,
+   "results": 57,
    "url": "https://rheinze08.github.io/the-dig-web/dallas-fort-worth/"
   },
   {
@@ -74,7 +74,7 @@
    "name": "Austin",
    "status": "live",
    "timeZone": "America/Chicago",
-   "results": 12,
+   "results": 11,
    "url": "https://rheinze08.github.io/the-dig-web/austin/"
   },
   {
@@ -90,7 +90,7 @@
    "name": "Phoenix",
    "status": "live",
    "timeZone": "America/Phoenix",
-   "results": 39,
+   "results": 48,
    "url": "https://rheinze08.github.io/the-dig-web/phoenix/"
   },
   {
@@ -98,7 +98,7 @@
    "name": "Atlanta",
    "status": "live",
    "timeZone": "America/New_York",
-   "results": 28,
+   "results": 30,
    "url": "https://rheinze08.github.io/the-dig-web/atlanta/"
   },
   {
@@ -137,7 +137,7 @@
    ],
    "contentsLine": "A blue sofa and matching loveseat flank an octagonal coffee table. Shelves hold books, wine glasses and eagle figurines.",
    "digRating": "Deep Dig",
-   "photoCount": 171,
+   "photoCount": 174,
    "dates": [
     "2026-12-17",
     "2026-12-18",
@@ -294,7 +294,7 @@
    ],
    "contentsLine": "The red Ford Edge Sport has black front seats, a center console with two cup holders and a rear spoiler.",
    "digRating": "Deep Dig",
-   "photoCount": 157,
+   "photoCount": 178,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -306,6 +306,26 @@
    "lng": -95.0008807,
    "url": "https://rheinze08.github.io/the-dig-web/sale/d09de86aedd78964/",
    "source": "https://www.estatesales.net/TX/La-Porte/77571/5181267"
+  },
+  {
+   "id": "7a4921cfc72bf649",
+   "city": "houston",
+   "title": "Estate sale in Deer Park",
+   "company": "",
+   "categories": [],
+   "digRating": "Worth a Look",
+   "photoCount": 24,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 29.7052284,
+   "lng": -95.1238204,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/7a4921cfc72bf649/",
+   "source": "https://www.craigslist.org/view/d/deer-park-estate-sale-in-deer-park/rnyrqThHmCoMcDNJtaYGwn"
   },
   {
    "id": "a23e80bbd83194b7",
@@ -386,7 +406,7 @@
    ],
    "contentsLine": "A punch bowl and cups sit on an oval dining table. A gray sectional and an ottoman flank a rug with a fish border.",
    "digRating": "Deep Dig",
-   "photoCount": 154,
+   "photoCount": 168,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -448,7 +468,7 @@
    ],
    "contentsLine": "Framed portraits hang above tables of clocks, rag dolls, oil lamps and blue and green hen dishes.",
    "digRating": "Worth a Look",
-   "photoCount": 50,
+   "photoCount": 141,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -468,18 +488,37 @@
    "title": "West University Estate",
    "company": "Aloha Estate Sales Of Houston",
    "categories": [],
-   "digRating": "Slim Pickings",
-   "photoCount": 2,
+   "digRating": "Worth a Look",
+   "photoCount": 91,
    "dates": [
     "2026-12-18",
     "2026-12-19"
    ],
    "first": "2026-12-18",
    "last": "2026-12-19",
-   "lat": 29.7206266,
-   "lng": -95.4207825,
+   "lat": 29.721921,
+   "lng": -95.445229,
    "url": "https://rheinze08.github.io/the-dig-web/sale/c3b8193cc2a95c76/",
    "source": "https://www.estatesales.net/TX/Houston/77005/5190234"
+  },
+  {
+   "id": "72c53b894acff248",
+   "city": "houston",
+   "title": "Warehouse/Storage Home Decor Cleanout",
+   "company": "Vintage Rose Of League City",
+   "categories": [],
+   "digRating": "Worth a Look",
+   "photoCount": 43,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-19",
+   "last": "2026-12-20",
+   "lat": 29.490957,
+   "lng": -95.104187,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/72c53b894acff248/",
+   "source": "https://www.estatesales.net/TX/League-City/77573/5194773"
   },
   {
    "id": "211795a86c625590",
@@ -509,6 +548,27 @@
    "lng": -95.0480577,
    "url": "https://rheinze08.github.io/the-dig-web/sale/211795a86c625590/",
    "source": "https://www.estatesales.net/TX/Dickinson/77539/5189133"
+  },
+  {
+   "id": "6fa5a19532078124",
+   "city": "houston",
+   "title": "New Years Great Estate by Family Tree Estates",
+   "company": "Family Tree Estate Sales",
+   "categories": [],
+   "digRating": "Worth a Look",
+   "photoCount": 57,
+   "dates": [
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "first": "2026-12-31",
+   "last": "2027-01-03",
+   "lat": 29.6808784,
+   "lng": -95.2042463,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/6fa5a19532078124/",
+   "source": "https://www.estatesales.net/TX/Pasadena/77502/5163621"
   },
   {
    "id": "7be29d0e39e88e32",
@@ -542,60 +602,302 @@
    "source": "https://www.estatesales.net/TX/Plano/75075/5193156"
   },
   {
-   "id": "8456947ed382873e",
+   "id": "401dd1dfa83c461a",
    "city": "dallas-fort-worth",
-   "title": "Huge sale in The Colony",
-   "company": "Mike's Estate Sales",
+   "title": "25% Luxury Meets Nostalgia",
+   "company": "C&c Vintage Vibes",
    "categories": [],
    "keywords": [
-    "framed landscapes",
-    "barn scene",
-    "bridge scene",
-    "tree-lined road",
-    "ornate picture frame"
+    "Barbie Country Camper",
+    "miniature folding stools",
+    "Donny & Marie Osmond TV Show playset",
+    "fashion dolls",
+    "toy guitar"
    ],
-   "contentsLine": "Framed pictures show a barn among green hills, a bridge, orange fields and a road curving past trees.",
+   "contentsLine": "A Barbie camper has miniature folding stools. Two dolls stand on a colorful stage, one holding a guitar.",
    "digRating": "Worth a Look",
-   "photoCount": 81,
+   "photoCount": 120,
    "dates": [
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "first": "2026-12-16",
-   "last": "2026-12-17",
-   "lat": 33.1097182,
-   "lng": -96.915672,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/8456947ed382873e/",
-   "source": "https://www.estatesales.net/TX/The-Colony/75056/5178264"
-  },
-  {
-   "id": "001c84f00f36d315",
-   "city": "dallas-fort-worth",
-   "title": "75% off Come ye Come ye ..shopping",
-   "company": "CS&M",
-   "categories": [],
-   "keywords": [
-    "Polly Pocket Pollyville play mat",
-    "miniature house",
-    "model airplane kits",
-    "model paints",
-    "decorative eggs",
-    "slippers",
-    "sneakers",
-    "jeans"
-   ],
-   "contentsLine": "Photos show a Polly Pocket play mat and miniature house, boxed model airplane kits and a tray of decorative eggs.",
-   "digRating": "Worth a Look",
-   "photoCount": 91,
-   "dates": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
    ],
    "first": "2026-12-17",
-   "last": "2026-12-17",
-   "lat": 32.691651,
-   "lng": -97.17906,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/001c84f00f36d315/",
-   "source": "https://www.estatesales.net/TX/Arlington/76016/5193489"
+   "last": "2026-12-20",
+   "lat": 32.7165769,
+   "lng": -97.3710213,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/401dd1dfa83c461a/",
+   "source": "https://www.estatesales.net/TX/Fort-Worth/76109/5191467"
+  },
+  {
+   "id": "155d988604018e96",
+   "city": "dallas-fort-worth",
+   "title": "25% OFF + STUFF-A-BAG Lewisville: Unbeatable Deals by Dayspring",
+   "company": "Dayspring Estate Sales",
+   "categories": [],
+   "keywords": [
+    "Mercury dimes",
+    "Roosevelt dimes",
+    "Washington quarters"
+   ],
+   "contentsLine": "Mercury dimes, Roosevelt dimes and Washington quarters are grouped on envelopes marked by year.",
+   "digRating": "Deep Dig",
+   "photoCount": 687,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 33.063593,
+   "lng": -97.0409474,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/155d988604018e96/",
+   "source": "https://www.estatesales.net/TX/Lewisville/75077/5178444"
+  },
+  {
+   "id": "bcb5e8934f51fb5e",
+   "city": "dallas-fort-worth",
+   "title": "25% Off Christmas Estate Sale In Prestonwood",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "patio table",
+    "patio chairs",
+    "garden bench",
+    "wedge sandals",
+    "sneakers",
+    "peep-toe heels",
+    "wire reindeer"
+   ],
+   "contentsLine": "A white patio table has matching chairs and a bench. Other photos show wedge sandals, sneakers and a wire reindeer.",
+   "digRating": "Worth a Look",
+   "photoCount": 24,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 32.7762719,
+   "lng": -96.7968559,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5e/",
+   "source": "https://www.craigslist.org/view/d/dallas-25-off-christmas-estate-sale-in/mN4XZNQoMSc14MyY7wHGgF"
+  },
+  {
+   "id": "2939b2bb93cb82ab",
+   "city": "dallas-fort-worth",
+   "title": "25% off Friday Estate Sale hosted by Forever Treasures",
+   "company": "Forever Treasures Estate Liquidators LLC",
+   "categories": [],
+   "keywords": [
+    "kitchen hutch",
+    "goose wall tiles",
+    "floral dinner plates",
+    "teacups",
+    "creamer",
+    "red armchair",
+    "rocking chair"
+   ],
+   "contentsLine": "Floral dishes include plates, teacups and a creamer. Other photos show a kitchen hutch, red armchair and rocking chair.",
+   "digRating": "Deep Dig",
+   "photoCount": 278,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 32.5873374,
+   "lng": -97.1157685,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/2939b2bb93cb82ab/",
+   "source": "https://www.estatesales.net/TX/Mansfield/76063/5186430"
+  },
+  {
+   "id": "6c32c9b9a2c064b1",
+   "city": "dallas-fort-worth",
+   "title": "25% Off Friday, December 18th - Vintage and New Holiday Extravaganza in Plano",
+   "company": "Treasures Once More, LLC",
+   "categories": [],
+   "keywords": [
+    "framed cowboy portrait",
+    "landscape art",
+    "horse artwork",
+    "bathroom wall art",
+    "eagle artwork"
+   ],
+   "contentsLine": "Framed pieces show a cowboy in a red neckerchief, horses by a stream, an eagle and a humorous bathroom scene.",
+   "digRating": "Deep Dig",
+   "photoCount": 407,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-20",
+   "lat": 33.0519823,
+   "lng": -96.757576,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/6c32c9b9a2c064b1/",
+   "source": "https://estatesales.org/estate-sales/tx/plano/75023/25-off-friday-december-18th-2476053"
+  },
+  {
+   "id": "0fbf50b3f18d9d6f",
+   "city": "dallas-fort-worth",
+   "title": "25% OFF FRIDAY!!! Elegant Richardson Time Capsule Estate Sale",
+   "company": "Stardust Antiques & Estate Sales",
+   "categories": [],
+   "keywords": [
+    "Santa mugs",
+    "tabletop Christmas tree",
+    "display cabinet",
+    "framed landscapes",
+    "stemmed glasses",
+    "cake stand",
+    "serving bowls"
+   ],
+   "contentsLine": "Santa-face mugs sit beside a tabletop Christmas tree. Other photos show framed landscapes and glasses with beaded feet.",
+   "digRating": "Worth a Look",
+   "photoCount": 541,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 32.955326,
+   "lng": -96.788844,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/0fbf50b3f18d9d6f/",
+   "source": "https://www.estatesales.net/TX/Dallas/75248/5126172"
+  },
+  {
+   "id": "534691e04d0eb33c",
+   "city": "dallas-fort-worth",
+   "title": "25% off! TNT in Carrollton",
+   "company": "TNT Estate Sale Services",
+   "categories": [],
+   "keywords": [
+    "beaded necklaces",
+    "cross pendants",
+    "bracelets",
+    "wristwatches",
+    "china cabinet",
+    "stemware",
+    "table lamps",
+    "framed mirror"
+   ],
+   "contentsLine": "Trays hold bracelets and watches near beaded necklaces. Rows of stemware stand in front of a china cabinet.",
+   "digRating": "Deep Dig",
+   "photoCount": 373,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 33.0127184,
+   "lng": -96.9178495,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/",
+   "source": "https://www.estatesales.net/TX/Carrollton/75007/5181555"
+  },
+  {
+   "id": "ca76c80f86849d42",
+   "city": "dallas-fort-worth",
+   "title": "25% OFF!!! Helping Hands in Carrollton",
+   "company": "Helping Hands By Ms.kay",
+   "categories": [],
+   "keywords": [
+    "Little Golden Books",
+    "Disney storybooks",
+    "Mother Goose",
+    "Dr. Seuss books",
+    "Dork Diaries",
+    "Canon printer"
+   ],
+   "contentsLine": "Children's books include Disney Little Golden Books, Mother Goose and Dork Diaries. A Canon printer is also shown.",
+   "digRating": "Deep Dig",
+   "photoCount": 355,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 33.007361,
+   "lng": -96.9224767,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/ca76c80f86849d42/",
+   "source": "https://www.estatesales.net/TX/Carrollton/75007/5182647"
+  },
+  {
+   "id": "607f55ee25ff6332",
+   "city": "dallas-fort-worth",
+   "title": "25%OFF VINTAGE ANTIQUE FURNITURE & APPLIANCE BONANZA ESTATE SALE BY ALAMO AZEK ESTATE SALES DFW",
+   "company": "Alamo Aztek Estate Sales",
+   "categories": [
+    "furniture"
+   ],
+   "keywords": [
+    "mirrored vanity",
+    "wall cross",
+    "Roman numeral wall clock",
+    "pedestal table",
+    "Gazelle Edge exercise glider",
+    "gardening books",
+    "table lamps"
+   ],
+   "contentsLine": "A tall mirror rises over a vanity with drawers. A wall clock has Roman numerals, and an exercise glider stands by books.",
+   "digRating": "Worth a Look",
+   "photoCount": 101,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 32.8270755,
+   "lng": -96.637928,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/607f55ee25ff6332/",
+   "source": "https://estatesales.org/estate-sales/tx/mesquite/75150/25-offvintage-antique-furniture-appliance-2476670"
+  },
+  {
+   "id": "400de28a492edaa9",
+   "city": "dallas-fort-worth",
+   "title": "25%OFF VINTAGE EARLY AMERICAN VIBES FURNITURE APPLIANCE ESTATE SALE BY ALAMO AZTEK ESTATE SALES DFW",
+   "company": "Alamo Aztek Estate Sales",
+   "categories": [
+    "furniture"
+   ],
+   "keywords": [
+    "dining table",
+    "upholstered dining chairs",
+    "drop-leaf table",
+    "display shelves",
+    "white writing desk",
+    "round side table",
+    "table lamps"
+   ],
+   "contentsLine": "Striped chairs surround a dining table. Other pieces include a drop-leaf table, open shelves and a white writing desk.",
+   "digRating": "Worth a Look",
+   "photoCount": 107,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 32.8811124,
+   "lng": -96.7235467,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/400de28a492edaa9/",
+   "source": "https://estatesales.org/estate-sales/tx/dallas/75238/vintage-retro-early-american-vibes-2473801"
   },
   {
    "id": "4449a16cad4a6d3f",
@@ -782,36 +1084,6 @@
    "source": "https://www.estatesales.net/TX/Fort-Worth/76114/5194272"
   },
   {
-   "id": "bcb5e8934f51fb5e",
-   "city": "dallas-fort-worth",
-   "title": "Christmas Estate Sale In Prestonwood",
-   "company": "",
-   "categories": [],
-   "keywords": [
-    "patio table",
-    "patio chairs",
-    "garden bench",
-    "wedge sandals",
-    "sneakers",
-    "peep-toe heels",
-    "wire reindeer"
-   ],
-   "contentsLine": "A white patio table has matching chairs and a bench. Other photos show wedge sandals, sneakers and a wire reindeer.",
-   "digRating": "Worth a Look",
-   "photoCount": 24,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 32.7762719,
-   "lng": -96.7968559,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5e/",
-   "source": "https://www.craigslist.org/view/d/dallas-christmas-estate-sale-in/mN4XZNQoMSc14MyY7wHGgF"
-  },
-  {
    "id": "0ef2fb2503db5856",
    "city": "dallas-fort-worth",
    "title": "Comics, Jewelry, Coins and Collectibles in Euless",
@@ -847,150 +1119,6 @@
    "source": "https://www.estatesales.net/TX/Euless/76040/5180538"
   },
   {
-   "id": "0fbf50b3f18d9d6f",
-   "city": "dallas-fort-worth",
-   "title": "Elegant Richardson Time Capsule Estate Sale",
-   "company": "Stardust Antiques & Estate Sales",
-   "categories": [],
-   "keywords": [
-    "Santa mugs",
-    "tabletop Christmas tree",
-    "display cabinet",
-    "framed landscapes",
-    "stemmed glasses",
-    "cake stand",
-    "serving bowls"
-   ],
-   "contentsLine": "Santa-face mugs sit beside a tabletop Christmas tree. Other photos show framed landscapes and glasses with beaded feet.",
-   "digRating": "Worth a Look",
-   "photoCount": 541,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 32.955326,
-   "lng": -96.788844,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/0fbf50b3f18d9d6f/",
-   "source": "https://www.estatesales.net/TX/Dallas/75248/5126172"
-  },
-  {
-   "id": "2939b2bb93cb82ab",
-   "city": "dallas-fort-worth",
-   "title": "Estate Sale hosted by Forever Treasures",
-   "company": "Forever Treasures Estate Liquidators LLC",
-   "categories": [],
-   "keywords": [
-    "kitchen hutch",
-    "goose wall tiles",
-    "floral dinner plates",
-    "teacups",
-    "creamer",
-    "red armchair",
-    "rocking chair"
-   ],
-   "contentsLine": "Floral dishes include plates, teacups and a creamer. Other photos show a kitchen hutch, red armchair and rocking chair.",
-   "digRating": "Deep Dig",
-   "photoCount": 278,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 32.5873374,
-   "lng": -97.1157685,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/2939b2bb93cb82ab/",
-   "source": "https://www.estatesales.net/TX/Mansfield/76063/5186430"
-  },
-  {
-   "id": "ca76c80f86849d42",
-   "city": "dallas-fort-worth",
-   "title": "Helping Hands in Carrollton",
-   "company": "Helping Hands By Ms.kay",
-   "categories": [],
-   "keywords": [
-    "Little Golden Books",
-    "Disney storybooks",
-    "Mother Goose",
-    "Dr. Seuss books",
-    "Dork Diaries",
-    "Canon printer"
-   ],
-   "contentsLine": "Children's books include Disney Little Golden Books, Mother Goose and Dork Diaries. A Canon printer is also shown.",
-   "digRating": "Deep Dig",
-   "photoCount": 355,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 33.007361,
-   "lng": -96.9224767,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/ca76c80f86849d42/",
-   "source": "https://www.estatesales.net/TX/Carrollton/75007/5182647"
-  },
-  {
-   "id": "155d988604018e96",
-   "city": "dallas-fort-worth",
-   "title": "Lewisville: Unbeatable Deals by Dayspring",
-   "company": "Dayspring Estate Sales",
-   "categories": [],
-   "keywords": [
-    "Mercury dimes",
-    "Roosevelt dimes",
-    "Washington quarters"
-   ],
-   "contentsLine": "Mercury dimes, Roosevelt dimes and Washington quarters are grouped on envelopes marked by year.",
-   "digRating": "Deep Dig",
-   "photoCount": 687,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 33.063593,
-   "lng": -97.0409474,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/155d988604018e96/",
-   "source": "https://www.estatesales.net/TX/Lewisville/75077/5178444"
-  },
-  {
-   "id": "401dd1dfa83c461a",
-   "city": "dallas-fort-worth",
-   "title": "Luxury Meets Nostalgia",
-   "company": "C&c Vintage Vibes",
-   "categories": [],
-   "keywords": [
-    "Barbie Country Camper",
-    "miniature folding stools",
-    "Donny & Marie Osmond TV Show playset",
-    "fashion dolls",
-    "toy guitar"
-   ],
-   "contentsLine": "A Barbie camper has miniature folding stools. Two dolls stand on a colorful stage, one holding a guitar.",
-   "digRating": "Worth a Look",
-   "photoCount": 120,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-20",
-   "lat": 32.7165769,
-   "lng": -97.3710213,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/401dd1dfa83c461a/",
-   "source": "https://www.estatesales.net/TX/Fort-Worth/76109/5191467"
-  },
-  {
    "id": "71702200307abb17",
    "city": "dallas-fort-worth",
    "title": "Massive Picker Sale in Southlake",
@@ -1006,7 +1134,7 @@
    ],
    "contentsLine": "Antlers lie across an Oklahoma license plate, and beaded necklaces hang in front of small drawer chests.",
    "digRating": "Worth a Look",
-   "photoCount": 131,
+   "photoCount": 145,
    "dates": [
     "2026-12-17",
     "2026-12-18",
@@ -1019,33 +1147,6 @@
    "lng": -97.1461593,
    "url": "https://rheinze08.github.io/the-dig-web/sale/71702200307abb17/",
    "source": "https://www.estatesales.net/TX/Southlake/76092/5188245"
-  },
-  {
-   "id": "f863fd786dd8413e",
-   "city": "dallas-fort-worth",
-   "title": "MOVING SALE - THURSDAY ONLY",
-   "company": "",
-   "categories": [],
-   "keywords": [
-    "slipcovered sofa",
-    "square coffee tables",
-    "floral wall hanging",
-    "console table",
-    "woven basket",
-    "serving tray"
-   ],
-   "contentsLine": "A white sofa, two square coffee tables, a tasseled floral wall hanging and a three-tier console table.",
-   "digRating": "Worth a Look",
-   "photoCount": 30,
-   "dates": [
-    "2026-12-17"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-17",
-   "lat": 32.804958,
-   "lng": -96.7227418,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/f863fd786dd8413e/",
-   "source": "https://www.estatesales.net/TX/Dallas/75218/5185023"
   },
   {
    "id": "d16e0e700ec8fd25",
@@ -1138,138 +1239,11 @@
    "source": "https://www.estatesales.net/TX/Bedford/76021/5191530"
   },
   {
-   "id": "534691e04d0eb33c",
-   "city": "dallas-fort-worth",
-   "title": "TNT in Carrollton",
-   "company": "TNT Estate Sale Services",
-   "categories": [],
-   "keywords": [
-    "beaded necklaces",
-    "cross pendants",
-    "bracelets",
-    "wristwatches",
-    "china cabinet",
-    "stemware",
-    "table lamps",
-    "framed mirror"
-   ],
-   "contentsLine": "Trays hold bracelets and watches near beaded necklaces. Rows of stemware stand in front of a china cabinet.",
-   "digRating": "Deep Dig",
-   "photoCount": 373,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 33.0127184,
-   "lng": -96.9178495,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/534691e04d0eb33c/",
-   "source": "https://www.estatesales.net/TX/Carrollton/75007/5181555"
-  },
-  {
-   "id": "6c32c9b9a2c064b1",
-   "city": "dallas-fort-worth",
-   "title": "Vintage and New Holiday Extravaganza in Plano",
-   "company": "Treasures Once More, LLC",
-   "categories": [],
-   "keywords": [
-    "framed cowboy portrait",
-    "landscape art",
-    "horse artwork",
-    "bathroom wall art",
-    "eagle artwork"
-   ],
-   "contentsLine": "Framed pieces show a cowboy in a red neckerchief, horses by a stream, an eagle and a humorous bathroom scene.",
-   "digRating": "Deep Dig",
-   "photoCount": 404,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-20",
-   "lat": 33.0519823,
-   "lng": -96.757576,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/6c32c9b9a2c064b1/",
-   "source": "https://estatesales.org/estate-sales/tx/plano/75023/vintage-and-new-holiday-extravaganza-2476053"
-  },
-  {
-   "id": "607f55ee25ff6332",
-   "city": "dallas-fort-worth",
-   "title": "VINTAGE ANTIQUE FURNITURE & APPLIANCE BONANZA ESTATE SALE BY ALAMO AZEK ESTATE SALES DFW",
-   "company": "Alamo Aztek Estate Sales",
-   "categories": [
-    "furniture"
-   ],
-   "keywords": [
-    "mirrored vanity",
-    "wall cross",
-    "Roman numeral wall clock",
-    "pedestal table",
-    "Gazelle Edge exercise glider",
-    "gardening books",
-    "table lamps"
-   ],
-   "contentsLine": "A tall mirror rises over a vanity with drawers. A wall clock has Roman numerals, and an exercise glider stands by books.",
-   "digRating": "Worth a Look",
-   "photoCount": 101,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 32.8270755,
-   "lng": -96.637928,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/607f55ee25ff6332/",
-   "source": "https://estatesales.org/estate-sales/tx/mesquite/75150/vintage-antique-furniture-appliance-bonanza-2476670"
-  },
-  {
-   "id": "400de28a492edaa9",
-   "city": "dallas-fort-worth",
-   "title": "VINTAGE RETRO EARLY AMERICAN VIBES FURNITURE APPLIANCE ESTATE SALE BY ALAMO AZTEK ESTATE SALES DFW",
-   "company": "Alamo Aztek Estate Sales",
-   "categories": [
-    "furniture"
-   ],
-   "keywords": [
-    "dining table",
-    "upholstered dining chairs",
-    "drop-leaf table",
-    "display shelves",
-    "white writing desk",
-    "round side table",
-    "table lamps"
-   ],
-   "contentsLine": "Striped chairs surround a dining table. Other pieces include a drop-leaf table, open shelves and a white writing desk.",
-   "digRating": "Worth a Look",
-   "photoCount": 107,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 32.8811124,
-   "lng": -96.7235467,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/400de28a492edaa9/",
-   "source": "https://estatesales.org/estate-sales/tx/dallas/75238/vintage-retro-early-american-vibes-2473801"
-  },
-  {
    "id": "fe7ee4feafc4e304",
    "city": "dallas-fort-worth",
-   "title": "Welcome Home Garland Vintage POKÉMON & Bargain Buys!",
+   "title": "Welcome Home Garland Vintage & Bargain Buys! 25% off",
    "company": "Welcome Home",
-   "categories": [
-    "collectibles",
-    "toys-games"
-   ],
+   "categories": [],
    "keywords": [
     "Pokémon cards",
     "Christmas stockings",
@@ -1280,7 +1254,7 @@
    ],
    "contentsLine": "Pokémon cards and Christmas stockings are displayed, along with a dining table, upholstered chairs and a framed mirror.",
    "digRating": "Deep Dig",
-   "photoCount": 170,
+   "photoCount": 169,
    "dates": [
     "2026-12-17",
     "2026-12-18",
@@ -1292,6 +1266,35 @@
    "lng": -96.692752,
    "url": "https://rheinze08.github.io/the-dig-web/sale/fe7ee4feafc4e304/",
    "source": "https://www.estatesales.net/TX/Garland/75042/5114538"
+  },
+  {
+   "id": "c3a68c9200ccaea2",
+   "city": "dallas-fort-worth",
+   "title": "Year-End Designer Showroom Sale",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "books",
+    "art",
+    "antiques",
+    "mirrors"
+   ],
+   "contentsLine": "Furniture, books, art, antiques and mirrors.",
+   "digRating": "Worth a Look",
+   "photoCount": 12,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-20",
+   "lat": 32.851525,
+   "lng": -96.818924,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/c3a68c9200ccaea2/",
+   "source": "https://www.estatesales.net/TX/Dallas/75209/5194830"
   },
   {
    "id": "9eca1bda658bedcc",
@@ -1316,7 +1319,7 @@
    ],
    "contentsLine": "A Sportster 883 motorcycle, two guitars, a red drum kit, a baseball in a case, a clock and a box of marbles.",
    "digRating": "Worth a Look",
-   "photoCount": 262,
+   "photoCount": 259,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -1327,6 +1330,46 @@
    "lng": -97.2163494,
    "url": "https://rheinze08.github.io/the-dig-web/sale/9eca1bda658bedcc/",
    "source": "https://estatesales.org/estate-sales/tx/fort-worth/76118/incredible-richland-hills-estate-sale-2472930"
+  },
+  {
+   "id": "57fba81b27f03261",
+   "city": "dallas-fort-worth",
+   "title": "6169 Berwyn ln Dallas",
+   "company": "",
+   "categories": [],
+   "digRating": "Worth a Look",
+   "photoCount": 36,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 32.8436458,
+   "lng": -96.7580846,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/57fba81b27f03261/",
+   "source": "https://estatesales.org/estate-sales/tx/dallas/75214/be-ready-to-pick-2478736"
+  },
+  {
+   "id": "253351b68d401c5f",
+   "city": "dallas-fort-worth",
+   "title": "C2 Estate Sales",
+   "company": "C2 Estate Sales",
+   "categories": [],
+   "digRating": "Worth a Look",
+   "photoCount": 200,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 32.9798756,
+   "lng": -96.8170715,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/253351b68d401c5f/",
+   "source": "https://www.estatesales.net/TX/Dallas/75248/5195133"
   },
   {
    "id": "084d1f7c857e96b8",
@@ -1370,22 +1413,50 @@
    ],
    "contentsLine": "A tufted bench sits at a brown grand piano with its lid open. A framed portrait hangs beside it.",
    "digRating": "Worth a Look",
-   "photoCount": 61,
+   "photoCount": 135,
    "dates": [
     "2026-12-18",
     "2026-12-19"
    ],
    "first": "2026-12-18",
    "last": "2026-12-19",
-   "lat": 32.8747932,
-   "lng": -96.741485,
+   "lat": 32.8675865,
+   "lng": -96.7216229,
    "url": "https://rheinze08.github.io/the-dig-web/sale/5983891713e49b10/",
    "source": "https://www.estatesales.net/TX/Dallas/75238/5185650"
   },
   {
+   "id": "a2338fe6a6a8da03",
+   "city": "dallas-fort-worth",
+   "title": "Estate Sale 2125 Glen Heights Dr in Garland 12/18-12/19",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "jewelry",
+    "kitchen",
+    "clothing",
+    "electronics",
+    "christmas decor"
+   ],
+   "contentsLine": "Furniture, jewelry, kitchen, clothing and electronics.",
+   "digRating": "Worth a Look",
+   "photoCount": 24,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-19",
+   "lat": 32.912624,
+   "lng": -96.6388833,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/a2338fe6a6a8da03/",
+   "source": "https://www.craigslist.org/view/d/garland-estate-sale-2125-glen-heights/ciD7z9C7iZMLbXpdEL3Pyq"
+  },
+  {
    "id": "b5ad99fd034c30c4",
    "city": "dallas-fort-worth",
-   "title": "EstateHound in Southlake: Vintage Electronics, Medical, Powered Wheelchair, Watch Parts",
+   "title": "EstateHound in Southlake: Vintage Electronics, Medical, Powered Wheelchair, China and More!",
    "company": "EstateHound LLC",
    "categories": [
     "electronics"
@@ -1398,7 +1469,7 @@
    ],
    "contentsLine": "The photos show a power wheelchair, a manual wheelchair, an upright rollator and a bed frame with side rails.",
    "digRating": "Worth a Look",
-   "photoCount": 107,
+   "photoCount": 99,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -1410,6 +1481,40 @@
    "lng": -97.1787884,
    "url": "https://rheinze08.github.io/the-dig-web/sale/b5ad99fd034c30c4/",
    "source": "https://www.estatesales.net/TX/Southlake/76092/5189463"
+  },
+  {
+   "id": "3a13a57c96f1a4cc",
+   "city": "dallas-fort-worth",
+   "title": "Everything Must go!!",
+   "company": "Triguytreasures",
+   "categories": [],
+   "keywords": [
+    "tools",
+    "furniture",
+    "vinyl & records",
+    "collectibles",
+    "kitchen",
+    "clothing",
+    "books",
+    "art",
+    "electronics",
+    "lamps"
+   ],
+   "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
+   "digRating": "Worth a Look",
+   "photoCount": 54,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-21",
+   "lat": 32.6686812,
+   "lng": -97.1094722,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/",
+   "source": "https://www.estatesales.net/TX/Arlington/76018/5194815"
   },
   {
    "id": "664b6151ab433bf1",
@@ -1429,7 +1534,7 @@
    ],
    "contentsLine": "A green striped sofa sits between matching lamps. A box of records stands near a stereo and speakers.",
    "digRating": "Worth a Look",
-   "photoCount": 36,
+   "photoCount": 50,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -1460,7 +1565,7 @@
    ],
    "contentsLine": "Photos show necklaces, earrings, cased knives, bar stools and a dresser with an oval mirror.",
    "digRating": "Worth a Look",
-   "photoCount": 16,
+   "photoCount": 46,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -1497,8 +1602,8 @@
    ],
    "first": "2026-12-18",
    "last": "2026-12-20",
-   "lat": 32.6762524,
-   "lng": -97.0315498,
+   "lat": 32.650385,
+   "lng": -97.036891,
    "url": "https://rheinze08.github.io/the-dig-web/sale/0393cc6c0235fad8/",
    "source": "https://www.estatesales.net/TX/Grand-Prairie/75052/5176458"
   },
@@ -1533,9 +1638,11 @@
   {
    "id": "d7614360b24f346e",
    "city": "dallas-fort-worth",
-   "title": "Highland Park Estate Sale",
+   "title": "Highland Park Estate Sale - Antique Furniture, Vintage Glass & More",
    "company": "Cowtown Liquidation",
-   "categories": [],
+   "categories": [
+    "furniture"
+   ],
    "keywords": [
     "stained glass panel",
     "Mickey Mouse head",
@@ -1546,7 +1653,7 @@
    ],
    "contentsLine": "A red-bordered stained glass panel, a Matrix screenplay and DVD box, and three pale-handled table knives are shown.",
    "digRating": "Worth a Look",
-   "photoCount": 168,
+   "photoCount": 169,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -1556,7 +1663,7 @@
    "lat": 32.8245106,
    "lng": -96.7651799,
    "url": "https://rheinze08.github.io/the-dig-web/sale/d7614360b24f346e/",
-   "source": "https://estatesales.org/estate-sales/tx/dallas/75206/dallas-estate-sale-2473845"
+   "source": "https://estatesales.org/estate-sales/tx/dallas/75206/dallas-estate-sale-vintage-glass-2473845"
   },
   {
    "id": "80344e37de6b2b25",
@@ -1669,7 +1776,7 @@
    ],
    "contentsLine": "A red-lined chest holds flatware. Other items include Peanuts flags, a Texas banner, wine corks and jigsaw puzzles.",
    "digRating": "Worth a Look",
-   "photoCount": 112,
+   "photoCount": 113,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -1700,7 +1807,7 @@
    ],
    "contentsLine": "Yellow cups and saucers, red and orange striped mugs, stacks of white plates, martini glasses and banded tumblers.",
    "digRating": "Worth a Look",
-   "photoCount": 36,
+   "photoCount": 84,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -1762,7 +1869,7 @@
    ],
    "contentsLine": "Golf clubs stand in bags beside garden rakes. Other photos show a leaf blower, a red air compressor and a chalkboard.",
    "digRating": "Deep Dig",
-   "photoCount": 240,
+   "photoCount": 351,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -1830,8 +1937,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 32.9731163,
-   "lng": -96.7407763,
+   "lat": 32.9472795,
+   "lng": -96.7442623,
    "url": "https://rheinze08.github.io/the-dig-web/sale/89622824df689b67/",
    "source": "https://www.estatesales.net/TX/Richardson/75080/5190927"
   },
@@ -1859,8 +1966,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 32.6461804,
-   "lng": -97.3367534,
+   "lat": 32.6426403,
+   "lng": -97.337009,
    "url": "https://rheinze08.github.io/the-dig-web/sale/cd1bc568ec8466e0/",
    "source": "https://www.estatesales.net/TX/Fort-Worth/76134/5193801"
   },
@@ -1887,10 +1994,65 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 32.943547,
-   "lng": -97.1461593,
+   "lat": 32.917163,
+   "lng": -97.138714,
    "url": "https://rheinze08.github.io/the-dig-web/sale/26613e4915169891/",
    "source": "https://www.estatesales.net/TX/Southlake/76092/5167911"
+  },
+  {
+   "id": "38a6285326e9ea19",
+   "city": "dallas-fort-worth",
+   "title": "Estate Sale",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "clothing",
+    "art"
+   ],
+   "contentsLine": "Furniture, clothing and art.",
+   "digRating": "Worth a Look",
+   "photoCount": 0,
+   "dates": [
+    "2026-12-19"
+   ],
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "lat": 32.9837305,
+   "lng": -96.6347024,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/38a6285326e9ea19/",
+   "source": "https://estatesales.org/estate-sales/tx/garland/75044/estate-sale-2478764"
+  },
+  {
+   "id": "cf4d8ce63085c704",
+   "city": "dallas-fort-worth",
+   "title": "Estate Sale",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "jewelry",
+    "collectibles",
+    "vehicles",
+    "clothing",
+    "art",
+    "figurines",
+    "china",
+    "christmas decor"
+   ],
+   "contentsLine": "Furniture, jewelry, collectibles, vehicles and clothing.",
+   "digRating": "Worth a Look",
+   "photoCount": 16,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-19",
+   "last": "2026-12-20",
+   "lat": 32.8619101,
+   "lng": -97.2944677,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/cf4d8ce63085c704/",
+   "source": "https://www.craigslist.org/view/d/fort-worth-estate-sale/sz1rewF9ue8CSKvyAfG1jT"
   },
   {
    "id": "ce152b3041a97ab7",
@@ -1915,38 +2077,10 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 32.9652322,
-   "lng": -96.8908863,
+   "lat": 32.969054,
+   "lng": -96.917553,
    "url": "https://rheinze08.github.io/the-dig-web/sale/ce152b3041a97ab7/",
    "source": "https://www.estatesales.net/TX/Carrollton/75006/5193990"
-  },
-  {
-   "id": "b9f49f7710c33592",
-   "city": "dallas-fort-worth",
-   "title": "Merry Finds & Holiday Treasures – Lewisville Estate Sale!",
-   "company": "Lonestar Estate Sales &liquidation LLC",
-   "categories": [],
-   "keywords": [
-    "Swatch wristwatch",
-    "U2 Under a Blood Red Sky",
-    "Jerry Jeff Walker albums",
-    "West Side Story soundtrack",
-    "Hank Williams Jr. album",
-    "Neil Young album"
-   ],
-   "contentsLine": "Photos show a colorful Swatch wristwatch and album covers for U2, Jerry Jeff Walker, Hank Williams Jr. and Neil Young.",
-   "digRating": "Worth a Look",
-   "photoCount": 41,
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "first": "2026-12-19",
-   "last": "2026-12-20",
-   "lat": 33.0841257,
-   "lng": -96.8835103,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/b9f49f7710c33592/",
-   "source": "https://www.estatesales.net/TX/The-Colony/75056/5190900"
   },
   {
    "id": "81a871606964f06f",
@@ -1966,17 +2100,79 @@
    ],
    "contentsLine": "Two matching armchairs have striped pillows. Other pieces include a mantel clock, a Sony TV and a soundbar.",
    "digRating": "Worth a Look",
-   "photoCount": 46,
+   "photoCount": 55,
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 32.9238138,
-   "lng": -96.8375907,
+   "lat": 32.9156491,
+   "lng": -96.8449778,
    "url": "https://rheinze08.github.io/the-dig-web/sale/81a871606964f06f/",
    "source": "https://www.estatesales.net/TX/Dallas/75244/5194158"
+  },
+  {
+   "id": "b9f49f7710c33592",
+   "city": "dallas-fort-worth",
+   "title": "UPDATED: Merry Finds & Holiday Treasures – Lewisville Estate Sale!",
+   "company": "Lonestar Estate Sales &liquidation LLC",
+   "categories": [],
+   "keywords": [
+    "Swatch wristwatch",
+    "U2 Under a Blood Red Sky",
+    "Jerry Jeff Walker albums",
+    "West Side Story soundtrack",
+    "Hank Williams Jr. album",
+    "Neil Young album"
+   ],
+   "contentsLine": "Photos show a colorful Swatch wristwatch and album covers for U2, Jerry Jeff Walker, Hank Williams Jr. and Neil Young.",
+   "digRating": "Worth a Look",
+   "photoCount": 74,
+   "dates": [
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-21",
+   "lat": 33.0841257,
+   "lng": -96.8835103,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/b9f49f7710c33592/",
+   "source": "https://www.estatesales.net/TX/The-Colony/75056/5190900"
+  },
+  {
+   "id": "a1fa08a3746e8b7a",
+   "city": "dallas-fort-worth",
+   "title": "Dallas Estate: Antique Armoires, Original Art, Satsuma & Tiffany",
+   "company": "",
+   "categories": [
+    "furniture",
+    "art"
+   ],
+   "keywords": [
+    "furniture",
+    "collectibles",
+    "vehicles",
+    "kitchen",
+    "art",
+    "china",
+    "crystal",
+    "antiques",
+    "patio furniture"
+   ],
+   "contentsLine": "Furniture, collectibles, vehicles, kitchen and art.",
+   "digRating": "Worth a Look",
+   "photoCount": 0,
+   "dates": [
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "first": "2026-12-21",
+   "last": "2026-12-22",
+   "lat": 32.9265668,
+   "lng": -96.8960916,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/a1fa08a3746e8b7a/",
+   "source": "https://www.craigslist.org/view/d/dallas-dallas-estate-antique-armoires/469gEJ1irnDdsG1m5gPrbQ"
   },
   {
    "id": "8f1f05f32aeba10e",
@@ -2034,36 +2230,37 @@
    "source": "https://www.estatesales.net/TX/Mansfield/76063/5193474"
   },
   {
-   "id": "7ab7d77515f9b6d9",
-   "city": "austin",
-   "title": "Estate sale (fully furnished Airbnb—beds, chairs, linens, bbq)",
-   "company": "",
-   "categories": [
-    "furniture"
-   ],
+   "id": "eef073b9c2732653",
+   "city": "dallas-fort-worth",
+   "title": "A Lifetime of Discovery – Aviation, Asian Treasures, Antiques & Extraordinary Collections",
+   "company": "Bits And Pieces Estate Sales",
+   "categories": [],
    "keywords": [
-    "twin beds",
-    "blue dresser",
-    "nightstands",
-    "table lamps",
-    "daybed with drawers",
-    "desk chair",
-    "comforters",
-    "patio bench"
+    "tools",
+    "furniture",
+    "collectibles",
+    "kitchen",
+    "books",
+    "art",
+    "figurines",
+    "antiques",
+    "lamps",
+    "silver"
    ],
-   "contentsLine": "Two twin beds flank a blue dresser. A white daybed with two drawers sits beside a desk and a rolling chair.",
-   "digRating": "Worth a Look",
-   "photoCount": 15,
+   "contentsLine": "Tools, furniture, collectibles, kitchen and books.",
+   "digRating": "Deep Dig",
+   "photoCount": 197,
    "dates": [
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
    ],
-   "first": "2026-12-16",
-   "last": "2026-12-17",
-   "lat": 30.5736134,
-   "lng": -97.8567339,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/7ab7d77515f9b6d9/",
-   "source": "https://www.craigslist.org/view/d/leander-estate-sale-fully-furnished/rB4tWgQAi9N8RAE6GU44Um"
+   "first": "2026-12-31",
+   "last": "2027-01-02",
+   "lat": 32.8173792,
+   "lng": -97.1911636,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/eef073b9c2732653/",
+   "source": "https://www.estatesales.net/TX/Hurst/76053/5192469"
   },
   {
    "id": "edc319b09d804a1b",
@@ -2110,7 +2307,7 @@
    ],
    "contentsLine": "A table lamp has a swirled blue shade. One of five decorative boxes has a gold-colored lion on its lid.",
    "digRating": "Worth a Look",
-   "photoCount": 69,
+   "photoCount": 70,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -2190,9 +2387,16 @@
     "furniture"
    ],
    "keywords": [
-    "furniture"
+    "Samsung washer",
+    "Samsung dryer",
+    "cream sectional sofa",
+    "chaise lounge",
+    "floral dinner plates",
+    "teacups and saucers",
+    "gravy boat",
+    "sugar bowl"
    ],
-   "contentsLine": "Furniture.",
+   "contentsLine": "Photos show a Samsung washer and dryer, a cream sectional sofa with a chaise, and floral dinnerware.",
    "digRating": "Worth a Look",
    "photoCount": 20,
    "dates": [
@@ -2228,14 +2432,14 @@
    ],
    "contentsLine": "Red trays hold Christmas pins and beaded necklaces. Boxed snowflake ornaments, pocket watches and pens are also shown.",
    "digRating": "Worth a Look",
-   "photoCount": 58,
+   "photoCount": 60,
    "dates": [
     "2026-12-19"
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 30.5504457,
-   "lng": -97.7400302,
+   "lat": 30.489264,
+   "lng": -97.695462,
    "url": "https://rheinze08.github.io/the-dig-web/sale/8ffa9995b2c3ed82/",
    "source": "https://www.estatesales.net/TX/Round-Rock/78681/5194365"
   },
@@ -2262,8 +2466,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 30.3508343,
-   "lng": -97.7266436,
+   "lat": 30.3466645,
+   "lng": -97.723662,
    "url": "https://rheinze08.github.io/the-dig-web/sale/e8023df656150f69/",
    "source": "https://www.estatesales.net/TX/Austin/78757/5189838"
   },
@@ -2291,8 +2495,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 30.3222519,
-   "lng": -97.9716074,
+   "lat": 30.346836,
+   "lng": -97.981582,
    "url": "https://rheinze08.github.io/the-dig-web/sale/c7d467419bf0ef47/",
    "source": "https://www.estatesales.net/TX/Austin/78738/5193849"
   },
@@ -2320,8 +2524,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 30.3498579,
-   "lng": -97.4031534,
+   "lat": 30.330011,
+   "lng": -97.372533,
    "url": "https://rheinze08.github.io/the-dig-web/sale/0ca9f2428e1b6f8a/",
    "source": "https://www.estatesales.net/TX/Elgin/78621/5194512"
   },
@@ -2338,15 +2542,15 @@
    ],
    "contentsLine": "Furniture, clothing and electronics.",
    "digRating": "Worth a Look",
-   "photoCount": 2,
+   "photoCount": 95,
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 30.2883182,
-   "lng": -97.7650135,
+   "lat": 30.292533,
+   "lng": -97.767603,
    "url": "https://rheinze08.github.io/the-dig-web/sale/ab18109a9203acaf/",
    "source": "https://www.estatesales.net/TX/Austin/78703/5191797"
   },
@@ -2416,7 +2620,7 @@
   {
    "id": "fcc2befb11ebcc79",
    "city": "san-antonio",
-   "title": "ALL IS MERRY AND BRIGHT IN WINDCREST !! READ -AD AMAZING SALE",
+   "title": "25% OFF FRI.!! ALL IS MERRY & BRIGHT IN WINDCREST !! READ -AD AMAZING SALE",
    "company": "Always Remembered",
    "categories": [],
    "keywords": [
@@ -2442,6 +2646,37 @@
    "lng": -98.3748987,
    "url": "https://rheinze08.github.io/the-dig-web/sale/fcc2befb11ebcc79/",
    "source": "https://www.estatesales.net/TX/San-Antonio/78239/5187498"
+  },
+  {
+   "id": "0179f52b598faf5a",
+   "city": "san-antonio",
+   "title": "25% Off Liberace - Granny Galore - Bear Signs - Pear l- Jax - Pyrex - German",
+   "company": "About Face Estate Sales Service LLC",
+   "categories": [
+    "kitchen"
+   ],
+   "keywords": [
+    "Pearl Beer sign",
+    "Schlitz wall clock",
+    "Michelob mirror",
+    "Coors hanging light",
+    "box fans",
+    "tea kettle"
+   ],
+   "contentsLine": "A Pearl Beer sign, Schlitz clock, ship's wheel mirror and double Coors light are on display.",
+   "digRating": "Deep Dig",
+   "photoCount": 175,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 29.415364,
+   "lng": -98.659084,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/0179f52b598faf5a/",
+   "source": "https://www.estatesales.net/TX/San-Antonio/78227/5190105"
   },
   {
    "id": "7fb4787cb6fba6c6",
@@ -2509,37 +2744,6 @@
    "lng": -98.435256,
    "url": "https://rheinze08.github.io/the-dig-web/sale/a46bcae00e1aad0d/",
    "source": "https://www.estatesales.net/TX/San-Antonio/78209/5190561"
-  },
-  {
-   "id": "0179f52b598faf5a",
-   "city": "san-antonio",
-   "title": "Liberace - Granny Galore - Bear Signs - Pear l- Jax - Pyrex - German",
-   "company": "About Face Estate Sales Service LLC",
-   "categories": [
-    "kitchen"
-   ],
-   "keywords": [
-    "Pearl Beer sign",
-    "Schlitz wall clock",
-    "Michelob mirror",
-    "Coors hanging light",
-    "box fans",
-    "tea kettle"
-   ],
-   "contentsLine": "A Pearl Beer sign, Schlitz clock, ship's wheel mirror and double Coors light are on display.",
-   "digRating": "Deep Dig",
-   "photoCount": 175,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 29.415364,
-   "lng": -98.659084,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/0179f52b598faf5a/",
-   "source": "https://www.estatesales.net/TX/San-Antonio/78227/5190105"
   },
   {
    "id": "8a40e719bd24a15a",
@@ -2636,7 +2840,7 @@
   {
    "id": "cf7aae66ba3515ad",
    "city": "san-antonio",
-   "title": "Boerne Gate Code #5713",
+   "title": "Boerne Gate Code #7102",
    "company": "Southern Charm Estate Sales",
    "categories": [],
    "keywords": [
@@ -2800,7 +3004,7 @@
    ],
    "contentsLine": "Ladder-back chairs surround a round table. A cabinet holds blue and white plates, cups and a teapot.",
    "digRating": "Worth a Look",
-   "photoCount": 52,
+   "photoCount": 103,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -2886,7 +3090,7 @@
    ],
    "contentsLine": "A china cabinet displays floral teapots, green pitchers and red plates. Yankee Candle jars line two black shelves.",
    "digRating": "Deep Dig",
-   "photoCount": 268,
+   "photoCount": 316,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -2916,7 +3120,7 @@
    ],
    "contentsLine": "Shelves hold mugs shaped like faces, painted tankards, copper-colored teapots and a four-cup candelabra.",
    "digRating": "Worth a Look",
-   "photoCount": 46,
+   "photoCount": 71,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -2947,15 +3151,15 @@
    ],
    "contentsLine": "A brown armchair and ottoman sit beside a tall vase. Other photos show a mirrored cabinet and four abstract panels.",
    "digRating": "Deep Dig",
-   "photoCount": 320,
+   "photoCount": 323,
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 29.5726959,
-   "lng": -98.5395497,
+   "lat": 29.580741,
+   "lng": -98.549897,
    "url": "https://rheinze08.github.io/the-dig-web/sale/ea40e38dc7d4fabf/",
    "source": "https://www.estatesales.net/TX/San-Antonio/78231/5190717"
   },
@@ -2984,8 +3188,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 29.717573,
-   "lng": -98.4637654,
+   "lat": 29.653677,
+   "lng": -98.5131779,
    "url": "https://rheinze08.github.io/the-dig-web/sale/7bc2f5f0bb9b248a/",
    "source": "https://www.estatesales.net/TX/San-Antonio/78260/5192052"
   },
@@ -3050,6 +3254,95 @@
    "source": "https://www.estatesales.net/AZ/Sun-City-West/85375/5192817"
   },
   {
+   "id": "38483d52c1ae4693",
+   "city": "phoenix",
+   "title": "20% OFF Happy Holidays MCM Vintage Bikes Tools Polk Jewelry Furniture",
+   "company": "Fab Finds Moving & Estate Sales",
+   "categories": [
+    "tools",
+    "furniture",
+    "jewelry"
+   ],
+   "keywords": [
+    "Polk soundbar",
+    "DSW2 wireless subwoofer",
+    "wall-mounted speakers"
+   ],
+   "contentsLine": "A black Polk soundbar, a subwoofer labeled Polk DSW2 and two small wall-mounted speakers are shown.",
+   "digRating": "Worth a Look",
+   "photoCount": 121,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 33.6709975,
+   "lng": -112.3552134,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/38483d52c1ae4693/",
+   "source": "https://www.estatesales.net/AZ/Sun-City-West/85375/5183136"
+  },
+  {
+   "id": "3a9df971e417187c",
+   "city": "phoenix",
+   "title": "25% OFF Friday! Packed Sun City West Sale!",
+   "company": "Windsor Estate Services",
+   "categories": [],
+   "keywords": [
+    "White Clad cabinet",
+    "one-drawer nightstands",
+    "hexagonal end table",
+    "black curio cabinet"
+   ],
+   "contentsLine": "A White Clad cabinet has two shelves behind a paneled door. A black curio cabinet stands beside a hexagonal end table.",
+   "digRating": "Deep Dig",
+   "photoCount": 195,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 33.639969,
+   "lng": -112.3377265,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/3a9df971e417187c/",
+   "source": "https://www.estatesales.net/AZ/Sun-City-West/85375/5194470"
+  },
+  {
+   "id": "205ff0074795c62a",
+   "city": "phoenix",
+   "title": "25% OFF TODAY! Southwestern Splendor in Sun Lakes – Western Art, Sculptures, Beautiful Furnishings!",
+   "company": "Archeology Estate Sales, LLC",
+   "categories": [
+    "furniture",
+    "art"
+   ],
+   "keywords": [
+    "cowboy and horse statue",
+    "lift-top coffee table",
+    "sofa",
+    "armchair",
+    "wall clock",
+    "horse artwork"
+   ],
+   "contentsLine": "Photos show a statue of a cowboy on a bucking horse and a lift-top coffee table beside a pale sofa and armchair.",
+   "digRating": "Deep Dig",
+   "photoCount": 315,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 33.2223381,
+   "lng": -111.855482,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/205ff0074795c62a/",
+   "source": "https://www.estatesales.net/AZ/Chandler/85248/5186655"
+  },
+  {
    "id": "3bbb7f697b0edcee",
    "city": "phoenix",
    "title": "3 STORY HOME FULL OF COLLECTABLES PLUS HUGE GARAGE OF TOOLS IN FOUNTAIN HILLS!",
@@ -3082,6 +3375,34 @@
    "lng": -111.747748,
    "url": "https://rheinze08.github.io/the-dig-web/sale/3bbb7f697b0edcee/",
    "source": "https://estatesales.org/estate-sales/az/fountain-hills-/85268/3-story-home-full-of-2478430"
+  },
+  {
+   "id": "128b092744703193",
+   "city": "phoenix",
+   "title": "50% OFF SUN CITY 2 DAY SALE",
+   "company": "Imperial Estate Sales LLC",
+   "categories": [],
+   "keywords": [
+    "swan coffee table",
+    "floral upholstered bench",
+    "woven floor lamp",
+    "dresser",
+    "two-drawer nightstand",
+    "lattice-door cabinet"
+   ],
+   "contentsLine": "Swan figures support a round glass tabletop. A floral bench and a matching dresser and nightstand also appear.",
+   "digRating": "Worth a Look",
+   "photoCount": 146,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "lat": 33.6293485,
+   "lng": -112.2557551,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/128b092744703193/",
+   "source": "https://www.estatesales.net/AZ/Sun-City/85351/5170866"
   },
   {
    "id": "0d8469b7431d6b0f",
@@ -3199,64 +3520,7 @@
    "lat": 33.3605527,
    "lng": -111.8564177,
    "url": "https://rheinze08.github.io/the-dig-web/sale/83d52ee15cf3d7ad/",
-   "source": "https://estatesales.org/estate-sales/az/mesa/85210/sale-bonjour-estate-sales-packed-2478056"
-  },
-  {
-   "id": "d962063c862adefa",
-   "city": "phoenix",
-   "title": "Estate sale 61 yrs 50% off thursday december 17th .8 to 6 make offers",
-   "company": "",
-   "categories": [],
-   "keywords": [
-    "rings",
-    "blue pendant necklace",
-    "link bracelet",
-    "Huffy children's bicycle",
-    "horse figurine",
-    "coins"
-   ],
-   "contentsLine": "Rings, a blue pendant necklace, a link bracelet and a blue Huffy bike with pink rims are on display.",
-   "digRating": "Worth a Look",
-   "photoCount": 24,
-   "dates": [
-    "2026-12-17"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-17",
-   "lat": 33.3618814,
-   "lng": -112.1533861,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/d962063c862adefa/",
-   "source": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-off/nMkJymcHKeF3iPFGS2USYG"
-  },
-  {
-   "id": "38483d52c1ae4693",
-   "city": "phoenix",
-   "title": "Happy Holidays from Fab Finds MCM Vintage Bikes Tools Polk Jewelry Furniture",
-   "company": "Fab Finds Moving & Estate Sales",
-   "categories": [
-    "tools",
-    "furniture",
-    "jewelry"
-   ],
-   "keywords": [
-    "Polk soundbar",
-    "DSW2 wireless subwoofer",
-    "wall-mounted speakers"
-   ],
-   "contentsLine": "A black Polk soundbar, a subwoofer labeled Polk DSW2 and two small wall-mounted speakers are shown.",
-   "digRating": "Worth a Look",
-   "photoCount": 121,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 33.6709975,
-   "lng": -112.3552134,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/38483d52c1ae4693/",
-   "source": "https://www.estatesales.net/AZ/Sun-City-West/85375/5183136"
+   "source": "https://estatesales.org/estate-sales/az/mesa/85210/bonjour-estate-sales-packed-house-2478056"
   },
   {
    "id": "3a5e7c5a3cbdc453",
@@ -3324,23 +3588,27 @@
    "company": "Joan and Marty's Estate Sales",
    "categories": [],
    "keywords": [
-    "headboard",
-    "nightstands",
-    "floral table lamps",
-    "dresser",
-    "mirror",
-    "red bedspread",
-    "upholstered armchair"
+    "furniture",
+    "jewelry",
+    "collectibles",
+    "kitchen",
+    "clothing",
+    "art",
+    "figurines",
+    "mid-century",
+    "lamps",
+    "christmas decor"
    ],
-   "contentsLine": "A bed with a geometric headboard and red bedspread sits between matching nightstands with floral lamps.",
+   "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
    "digRating": "Worth a Look",
    "photoCount": 87,
    "dates": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "first": "2026-12-17",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "lat": 33.6718735,
    "lng": -112.336058,
    "url": "https://rheinze08.github.io/the-dig-web/sale/80de64fe34428e2c/",
@@ -3434,33 +3702,6 @@
    "source": "https://www.estatesales.net/AZ/Sun-City-West/85375/5169498"
   },
   {
-   "id": "3a9df971e417187c",
-   "city": "phoenix",
-   "title": "Packed Sun City West Sale!",
-   "company": "Windsor Estate Services",
-   "categories": [],
-   "keywords": [
-    "White Clad cabinet",
-    "one-drawer nightstands",
-    "hexagonal end table",
-    "black curio cabinet"
-   ],
-   "contentsLine": "A White Clad cabinet has two shelves behind a paneled door. A black curio cabinet stands beside a hexagonal end table.",
-   "digRating": "Deep Dig",
-   "photoCount": 195,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 33.639969,
-   "lng": -112.3377265,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/3a9df971e417187c/",
-   "source": "https://www.estatesales.net/AZ/Sun-City-West/85375/5194470"
-  },
-  {
    "id": "e24dfd39947ce7ca",
    "city": "phoenix",
    "title": "Sale by Penny Wise Estate Sales",
@@ -3490,66 +3731,6 @@
    "lng": -112.2783082,
    "url": "https://rheinze08.github.io/the-dig-web/sale/e24dfd39947ce7ca/",
    "source": "https://www.estatesales.net/AZ/Sun-City/85373/5192562"
-  },
-  {
-   "id": "205ff0074795c62a",
-   "city": "phoenix",
-   "title": "Southwestern Splendor in Sun Lakes – Western Art, Sculptures, Beautiful Furnishings & More!",
-   "company": "Archeology Estate Sales, LLC",
-   "categories": [
-    "furniture",
-    "art"
-   ],
-   "keywords": [
-    "cowboy and horse statue",
-    "lift-top coffee table",
-    "sofa",
-    "armchair",
-    "wall clock",
-    "horse artwork"
-   ],
-   "contentsLine": "Photos show a statue of a cowboy on a bucking horse and a lift-top coffee table beside a pale sofa and armchair.",
-   "digRating": "Deep Dig",
-   "photoCount": 315,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 33.2223381,
-   "lng": -111.855482,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/205ff0074795c62a/",
-   "source": "https://www.estatesales.net/AZ/Chandler/85248/5186655"
-  },
-  {
-   "id": "128b092744703193",
-   "city": "phoenix",
-   "title": "SUN CITY 2 DAY SALE",
-   "company": "Imperial Estate Sales LLC",
-   "categories": [],
-   "keywords": [
-    "swan coffee table",
-    "floral upholstered bench",
-    "woven floor lamp",
-    "dresser",
-    "two-drawer nightstand",
-    "lattice-door cabinet"
-   ],
-   "contentsLine": "Swan figures support a round glass tabletop. A floral bench and a matching dresser and nightstand also appear.",
-   "digRating": "Worth a Look",
-   "photoCount": 143,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "lat": 33.6293485,
-   "lng": -112.2557551,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/128b092744703193/",
-   "source": "https://www.estatesales.net/AZ/Sun-City/85351/5170866"
   },
   {
    "id": "21f03663dc745030",
@@ -3636,6 +3817,34 @@
    "source": "https://www.estatesales.net/AZ/Mesa/85206/5138682"
   },
   {
+   "id": "d38c38b3e46af28d",
+   "city": "phoenix",
+   "title": "Abandoned storage yard sale",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "kitchen",
+    "clothing",
+    "books",
+    "china",
+    "christmas decor"
+   ],
+   "contentsLine": "Kitchen, clothing, books, china and christmas decor.",
+   "digRating": "Worth a Look",
+   "photoCount": 12,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 33.4865272,
+   "lng": -112.1012925,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/d38c38b3e46af28d/",
+   "source": "https://www.craigslist.org/view/d/phoenix-abandoned-storage-yard-sale/11yJFDs6Jn4aHChJWY1aJc"
+  },
+  {
    "id": "171225008052f94c",
    "city": "phoenix",
    "title": "Amazing Finds Estate Sales",
@@ -3703,17 +3912,14 @@
    "company": "A to Z Estate Sales",
    "categories": [],
    "keywords": [
-    "tools",
-    "furniture",
-    "collectibles",
-    "kitchen",
-    "clothing",
-    "art",
-    "antiques",
-    "lamps",
-    "christmas decor"
+    "upholstered armchairs",
+    "round coffee table",
+    "table lamp",
+    "beaded lampshade",
+    "horse and rider plaques",
+    "round rug"
    ],
-   "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
+   "contentsLine": "A lamp with a beaded shade sits on a round coffee table between two cream armchairs.",
    "digRating": "Worth a Look",
    "photoCount": 178,
    "dates": [
@@ -3755,6 +3961,37 @@
    "source": "https://www.estatesales.net/AZ/Phoenix/85053/5192340"
   },
   {
+   "id": "0c72535e43e60be5",
+   "city": "phoenix",
+   "title": "Chandler sale by Magnolia",
+   "company": "Magnolia Estate Sales LLC.",
+   "categories": [],
+   "keywords": [
+    "tools",
+    "furniture",
+    "vinyl & records",
+    "kitchen",
+    "clothing",
+    "electronics",
+    "china",
+    "lamps",
+    "christmas decor"
+   ],
+   "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
+   "digRating": "Worth a Look",
+   "photoCount": 27,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-19",
+   "lat": 33.312616,
+   "lng": -111.940919,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/0c72535e43e60be5/",
+   "source": "https://www.estatesales.net/AZ/Chandler/85226/5194989"
+  },
+  {
    "id": "caa5f861a009d9d4",
    "city": "phoenix",
    "title": "Custom Couch/LoveSeat+Sleep Number Beds+Williams & Sonoma Dining Table + Patio Decor & more.....",
@@ -3772,11 +4009,10 @@
    "digRating": "Worth a Look",
    "photoCount": 46,
    "dates": [
-    "2026-12-18",
-    "2026-12-19"
+    "2026-12-18"
    ],
    "first": "2026-12-18",
-   "last": "2026-12-19",
+   "last": "2026-12-18",
    "lat": 33.228782,
    "lng": -111.8620799,
    "url": "https://rheinze08.github.io/the-dig-web/sale/caa5f861a009d9d4/",
@@ -3797,7 +4033,7 @@
    ],
    "contentsLine": "Six framed pictures show sailboats, waterfront buildings and palm trees in bright colors.",
    "digRating": "Worth a Look",
-   "photoCount": 33,
+   "photoCount": 59,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -3808,6 +4044,38 @@
    "lng": -112.055714,
    "url": "https://rheinze08.github.io/the-dig-web/sale/04ded5b720bcd162/",
    "source": "https://www.estatesales.net/AZ/Phoenix/85014/5193042"
+  },
+  {
+   "id": "1994f1ffaca74987",
+   "city": "phoenix",
+   "title": "Estate - Garage Sale by Owner",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "collectibles",
+    "clothing",
+    "books",
+    "electronics",
+    "toys & games",
+    "figurines",
+    "crystal",
+    "antiques",
+    "cameras"
+   ],
+   "contentsLine": "Furniture, collectibles, clothing, books and electronics.",
+   "digRating": "Worth a Look",
+   "photoCount": 0,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-19",
+   "lat": 33.4151005,
+   "lng": -111.831455,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/1994f1ffaca74987/",
+   "source": "https://www.craigslist.org/view/d/mesa-estate-garage-sale-by-owner/kNHQ4nywDpHzpm7hz7212c"
   },
   {
    "id": "1534ea43b2e9ca64",
@@ -3839,6 +4107,117 @@
    "lng": -111.8910185,
    "url": "https://rheinze08.github.io/the-dig-web/sale/1534ea43b2e9ca64/",
    "source": "https://www.craigslist.org/view/d/scottsdale-estate-sale-mccormick-ranch/jeVv3qjspRLBW1wJRWGnjF"
+  },
+  {
+   "id": "d962063c862adefa",
+   "city": "phoenix",
+   "title": "Estate sale 61 yrs 50% off friday december 18th .8 to 6 make offers",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "rings",
+    "blue pendant necklace",
+    "link bracelet",
+    "Huffy children's bicycle",
+    "horse figurine",
+    "coins"
+   ],
+   "contentsLine": "Rings, a blue pendant necklace, a link bracelet and a blue Huffy bike with pink rims are on display.",
+   "digRating": "Worth a Look",
+   "photoCount": 24,
+   "dates": [
+    "2026-12-18"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "lat": 33.3618814,
+   "lng": -112.1533861,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/d962063c862adefa/",
+   "source": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-off-friday/nMkJymcHKeF3iPFGS2USYG"
+  },
+  {
+   "id": "7ccba88a1e11629f",
+   "city": "phoenix",
+   "title": "Estate Sale Friday 12/18 (8-2)",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "kitchen",
+    "books",
+    "art"
+   ],
+   "contentsLine": "Furniture, kitchen, books and art.",
+   "digRating": "Worth a Look",
+   "photoCount": 0,
+   "dates": [
+    "2026-12-18"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "lat": 33.4151005,
+   "lng": -111.831455,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/7ccba88a1e11629f/",
+   "source": "https://www.craigslist.org/view/d/mesa-estate-sale-friday/pztdJPCg4Vtq1YzegNid24"
+  },
+  {
+   "id": "a9cf948418a22960",
+   "city": "phoenix",
+   "title": "Estate Sale Mesa!",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "tools",
+    "furniture",
+    "vinyl & records",
+    "jewelry",
+    "collectibles",
+    "toys & games",
+    "china",
+    "dolls"
+   ],
+   "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
+   "digRating": "Worth a Look",
+   "photoCount": 10,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-19",
+   "lat": 33.4151005,
+   "lng": -111.831455,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/a9cf948418a22960/",
+   "source": "https://www.craigslist.org/view/d/mesa-estate-sale-mesa/m1ycsBPTYyyT1rTEKAFJnr"
+  },
+  {
+   "id": "8186cb963af2bbde",
+   "city": "phoenix",
+   "title": "Estate sale new items every hour",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "kitchen",
+    "clothing",
+    "art",
+    "electronics",
+    "toys & games",
+    "christmas decor"
+   ],
+   "contentsLine": "Kitchen, clothing, art, electronics and toys & games.",
+   "digRating": "Worth a Look",
+   "photoCount": 23,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 33.4255117,
+   "lng": -111.940016,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/8186cb963af2bbde/",
+   "source": "https://www.craigslist.org/view/d/tempe-estate-sale-new-items-every-hour/vsp6ite1red3mJjFGEhCja"
   },
   {
    "id": "6961b15757299cb2",
@@ -3917,8 +4296,8 @@
     "bird panel"
    ],
    "contentsLine": "A round patio table and grill share a lemon and sunflower pattern. A yellow bench and a bird panel are also shown.",
-   "digRating": "Worth a Look",
-   "photoCount": 297,
+   "digRating": "Deep Dig",
+   "photoCount": 314,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -4071,7 +4450,7 @@
    ],
    "contentsLine": "A patchwork pouf sits under a console table by a red geometric runner. An open backgammon board rests on a chest.",
    "digRating": "Deep Dig",
-   "photoCount": 1174,
+   "photoCount": 1189,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -4082,6 +4461,57 @@
    "lng": -111.9254683,
    "url": "https://rheinze08.github.io/the-dig-web/sale/a64148d196e0cd25/",
    "source": "https://www.estatesales.net/AZ/Scottsdale/85250/5187450"
+  },
+  {
+   "id": "859591da33eaf91d",
+   "city": "phoenix",
+   "title": "Estate/Moving Sale",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "clothing"
+   ],
+   "contentsLine": "Furniture and clothing.",
+   "digRating": "Worth a Look",
+   "photoCount": 20,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-19",
+   "last": "2026-12-20",
+   "lat": 33.4027871,
+   "lng": -112.3081933,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/859591da33eaf91d/",
+   "source": "https://www.craigslist.org/view/d/cashion-estate-moving-sale/iNV5ExzQ65LQPbtPH4FEFB"
+  },
+  {
+   "id": "5586f6fd371099f5",
+   "city": "phoenix",
+   "title": "Hoarders Paradise",
+   "company": "The Encore Rummage Estate & Garage Clearance",
+   "categories": [],
+   "keywords": [
+    "furniture",
+    "jewelry",
+    "clothing",
+    "books",
+    "rugs"
+   ],
+   "contentsLine": "Furniture, jewelry, clothing, books and rugs.",
+   "digRating": "Worth a Look",
+   "photoCount": 22,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-19",
+   "last": "2026-12-20",
+   "lat": 33.466036,
+   "lng": -112.262713,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/5586f6fd371099f5/",
+   "source": "https://www.estatesales.net/AZ/Phoenix/85037/5194845"
   },
   {
    "id": "f2880beee37d16e6",
@@ -4100,17 +4530,44 @@
    ],
    "contentsLine": "A patterned armchair has a matching footstool. A lamp with a wavy drum shade and a cat picture are also shown.",
    "digRating": "Worth a Look",
-   "photoCount": 180,
+   "photoCount": 173,
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 33.3255635,
-   "lng": -111.875376,
+   "lat": 33.3123775,
+   "lng": -111.863922,
    "url": "https://rheinze08.github.io/the-dig-web/sale/f2880beee37d16e6/",
    "source": "https://www.estatesales.net/AZ/Chandler/85224/5142696"
+  },
+  {
+   "id": "080ab6f5526b8198",
+   "city": "phoenix",
+   "title": "Estate Sale",
+   "company": "",
+   "categories": [],
+   "keywords": [
+    "kitchen",
+    "books",
+    "art",
+    "antiques",
+    "rugs",
+    "lamps"
+   ],
+   "contentsLine": "Kitchen, books, art, antiques and rugs.",
+   "digRating": "Worth a Look",
+   "photoCount": 0,
+   "dates": [
+    "2026-12-20"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "lat": 33.4484367,
+   "lng": -112.074141,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/080ab6f5526b8198/",
+   "source": "https://www.craigslist.org/view/d/phoenix-estate-sale/vAda4VbhgYFxC7i6cAHh1v"
   },
   {
    "id": "51dabcaf723752f2",
@@ -4172,7 +4629,7 @@
   {
    "id": "7b54bb47126cd3c7",
    "city": "atlanta",
-   "title": "25% off Thursday! Buckhead Luxury Outerwear Liquidation-Leather & Fur for Women, Men and Kids!",
+   "title": "50% off Friday! Buckhead Luxury Outerwear Liquidation-Leather & Fur for Women, Men and Kids!",
    "company": "Peachtree Battle Estate Sales",
    "categories": [
     "clothing"
@@ -4200,9 +4657,41 @@
    "source": "https://www.estatesales.net/GA/Atlanta/30324/5190483"
   },
   {
+   "id": "9212c9f61fe9de7d",
+   "city": "atlanta",
+   "title": "50% OFF FRIDAY! GILDED NEST IN BROOKHAVEN! FURNITURE, HOUSEHOLDS, SHOES, CLOTHES AND GYM ITEMS!",
+   "company": "Gilded Nest Estate Sales",
+   "categories": [
+    "furniture",
+    "clothing"
+   ],
+   "keywords": [
+    "dining table",
+    "dining chairs",
+    "round wall mirror",
+    "console table",
+    "purple table lamps",
+    "armchairs",
+    "sofa"
+   ],
+   "contentsLine": "A round mirror hangs above a console table. Other photos show a dining set and a pair of purple lamps.",
+   "digRating": "Worth a Look",
+   "photoCount": 222,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "lat": 33.865953,
+   "lng": -84.328014,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/9212c9f61fe9de7d/",
+   "source": "https://www.estatesales.net/GA/Atlanta/30319/5188737"
+  },
+  {
    "id": "c780c6249f289e5a",
    "city": "atlanta",
-   "title": "Benson Estate Sales: Huge Marietta Lifetime Estate & Disney Sale",
+   "title": "Benson Estate Sales: 20% off Friday! Huge Marietta Lifetime Estate & Disney Sale",
    "company": "Benson Estate Sales & Liquidations",
    "categories": [],
    "keywords": [
@@ -4263,68 +4752,6 @@
    "source": "https://www.estatesales.net/GA/Atlanta/30318/5191224"
   },
   {
-   "id": "0e4f992cf067034f",
-   "city": "atlanta",
-   "title": "Designer Furniture in Dunwoody",
-   "company": "Dunwoody Estate Treasures",
-   "categories": [
-    "furniture"
-   ],
-   "keywords": [
-    "pedestal dining table",
-    "dining chairs",
-    "six-drawer sideboard",
-    "area rug",
-    "chest of drawers",
-    "wall mirror"
-   ],
-   "contentsLine": "Chairs with cutout backs and padded seats surround a pedestal dining table near a six-drawer sideboard.",
-   "digRating": "Worth a Look",
-   "photoCount": 12,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "lat": 33.9441071,
-   "lng": -84.321633,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/0e4f992cf067034f/",
-   "source": "https://www.estatesales.net/GA/Atlanta/30338/5191794"
-  },
-  {
-   "id": "1ee0339953df788d",
-   "city": "atlanta",
-   "title": "Dining Sets, Bedroom Sets, Marble furniture, Decor and more!",
-   "company": "Dunwoody Estate Treasures",
-   "categories": [
-    "furniture"
-   ],
-   "keywords": [
-    "grand piano",
-    "piano bench",
-    "sideboard",
-    "console table",
-    "dresser with mirror",
-    "floral table lamp",
-    "plant stand"
-   ],
-   "contentsLine": "A black grand piano and bench, a sideboard with turned legs, a mirrored dresser and a lamp with a rose-patterned shade.",
-   "digRating": "Deep Dig",
-   "photoCount": 150,
-   "dates": [
-    "2026-12-17",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-20",
-   "lat": 33.9441071,
-   "lng": -84.321633,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/1ee0339953df788d/",
-   "source": "https://www.estatesales.net/GA/Atlanta/30338/5170545"
-  },
-  {
    "id": "c7d4d1cdb2851a5b",
    "city": "atlanta",
    "title": "Father of all Treasure Hunts",
@@ -4352,38 +4779,6 @@
    "lng": -84.792629,
    "url": "https://rheinze08.github.io/the-dig-web/sale/c7d4d1cdb2851a5b/",
    "source": "https://www.estatesales.net/GA/Douglasville/30135/5193027"
-  },
-  {
-   "id": "9212c9f61fe9de7d",
-   "city": "atlanta",
-   "title": "GILDED NEST IN BROOKHAVEN WITH FURNITURE, HOUSEHOLDS, DESIGNER SHOES, CLOTHES AND GYM EQUIPMENT!",
-   "company": "Gilded Nest Estate Sales",
-   "categories": [
-    "furniture",
-    "clothing"
-   ],
-   "keywords": [
-    "dining table",
-    "dining chairs",
-    "round wall mirror",
-    "console table",
-    "purple table lamps",
-    "armchairs",
-    "sofa"
-   ],
-   "contentsLine": "A round mirror hangs above a console table. Other photos show a dining set and a pair of purple lamps.",
-   "digRating": "Worth a Look",
-   "photoCount": 222,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "lat": 33.865953,
-   "lng": -84.328014,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/9212c9f61fe9de7d/",
-   "source": "https://www.estatesales.net/GA/Atlanta/30319/5188737"
   },
   {
    "id": "e2cee097d4826207",
@@ -4439,6 +4834,100 @@
    "lng": -84.238341,
    "url": "https://rheinze08.github.io/the-dig-web/sale/4b0c32c6312c16f0/",
    "source": "https://www.estatesales.net/GA/Atlanta/30341/5175642"
+  },
+  {
+   "id": "f0e4445f58e56612",
+   "city": "atlanta",
+   "title": "50% OFF! Huge Morningside/Virginia-Highland Estate Sale – Beautiful, Large, Home STILL Packed Full!",
+   "company": "Melody Estate Sales",
+   "categories": [],
+   "keywords": [
+    "tools",
+    "furniture",
+    "jewelry",
+    "collectibles",
+    "vehicles",
+    "kitchen",
+    "clothing",
+    "books",
+    "art",
+    "electronics"
+   ],
+   "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+   "digRating": "Worth a Look",
+   "photoCount": 199,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-19",
+   "lat": 33.7904377,
+   "lng": -84.3496316,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/f0e4445f58e56612/",
+   "source": "https://www.craigslist.org/view/d/atlanta-huge-morningside-estate-sale/hbtJyisCmo2rRbGzLr285w"
+  },
+  {
+   "id": "0e4f992cf067034f",
+   "city": "atlanta",
+   "title": "Designer Furniture in Dunwoody",
+   "company": "Dunwoody Estate Treasures",
+   "categories": [
+    "furniture"
+   ],
+   "keywords": [
+    "pedestal dining table",
+    "dining chairs",
+    "six-drawer sideboard",
+    "area rug",
+    "chest of drawers",
+    "wall mirror"
+   ],
+   "contentsLine": "Chairs with cutout backs and padded seats surround a pedestal dining table near a six-drawer sideboard.",
+   "digRating": "Worth a Look",
+   "photoCount": 12,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-19",
+   "lat": 33.9441071,
+   "lng": -84.321633,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/0e4f992cf067034f/",
+   "source": "https://www.estatesales.net/GA/Atlanta/30338/5191794"
+  },
+  {
+   "id": "1ee0339953df788d",
+   "city": "atlanta",
+   "title": "Dining Sets, Bedroom Sets, Marble furniture, Decor and more!",
+   "company": "Dunwoody Estate Treasures",
+   "categories": [
+    "furniture"
+   ],
+   "keywords": [
+    "grand piano",
+    "piano bench",
+    "sideboard",
+    "console table",
+    "dresser with mirror",
+    "floral table lamp",
+    "plant stand"
+   ],
+   "contentsLine": "A black grand piano and bench, a sideboard with turned legs, a mirrored dresser and a lamp with a rose-patterned shade.",
+   "digRating": "Worth a Look",
+   "photoCount": 148,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 33.9441071,
+   "lng": -84.321633,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/1ee0339953df788d/",
+   "source": "https://www.estatesales.net/GA/Atlanta/30338/5170545"
   },
   {
    "id": "7e990cadd2e530cd",
@@ -4558,13 +5047,50 @@
    "source": "https://www.estatesales.net/GA/Peachtree-City/30269/5185785"
   },
   {
+   "id": "66869e927a18e977",
+   "city": "atlanta",
+   "title": "Picker’s Paradise Estate Sale | Antiques, Primitives, Vintage Kitchenware, Tools & More",
+   "company": "",
+   "categories": [
+    "tools",
+    "kitchen"
+   ],
+   "keywords": [
+    "tools",
+    "furniture",
+    "collectibles",
+    "vehicles",
+    "kitchen",
+    "toys & games",
+    "crystal",
+    "antiques",
+    "mid-century",
+    "lamps"
+   ],
+   "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
+   "digRating": "Worth a Look",
+   "photoCount": 29,
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 33.701567,
+   "lng": -84.737008,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/66869e927a18e977/",
+   "source": "https://www.estatesales.net/GA/Douglasville/30135/5195085"
+  },
+  {
    "id": "451265b3aba6b2e3",
    "city": "atlanta",
-   "title": "Smokerise Area Treasures Collectibles and Fine Furnishings",
+   "title": "Vintage Treasures, Ornate Furniture, Atlanta Olympics Collectibles & Packed Kitchen!",
    "company": "Professional Estate Sales, LLC",
    "categories": [
     "furniture",
-    "collectibles"
+    "collectibles",
+    "kitchen"
    ],
    "keywords": [
     "kitchen canisters",
@@ -4575,7 +5101,7 @@
     "decorative tin"
    ],
    "contentsLine": "The shelves hold four lidded canisters, a kettle, a box grater, pitchers and an elephant carrying a basket.",
-   "digRating": "Worth a Look",
+   "digRating": "Deep Dig",
    "photoCount": 217,
    "dates": [
     "2026-12-18",
@@ -4607,7 +5133,7 @@
    ],
    "contentsLine": "Spotted dog figurines stand in front of books. Two matching floral chairs flank a pedestal table.",
    "digRating": "Worth a Look",
-   "photoCount": 141,
+   "photoCount": 145,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -4646,8 +5172,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 33.940102,
-   "lng": -84.607778,
+   "lat": 33.9683663,
+   "lng": -84.5458104,
    "url": "https://rheinze08.github.io/the-dig-web/sale/4733ef72d461e2eb/",
    "source": "https://www.estatesales.net/GA/Marietta/30064/5191926"
   },
@@ -4704,51 +5230,17 @@
    ],
    "contentsLine": "Glass cases hold quilted handbags with chain straps, pendant necklaces, rings, earrings and beaded bracelets.",
    "digRating": "Worth a Look",
-   "photoCount": 15,
+   "photoCount": 25,
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 33.8147146,
-   "lng": -84.3584602,
+   "lat": 33.841828,
+   "lng": -84.347627,
    "url": "https://rheinze08.github.io/the-dig-web/sale/94ac2968f22b9369/",
    "source": "https://www.estatesales.net/GA/Atlanta/30324/5191266"
-  },
-  {
-   "id": "83a477d9891bfb32",
-   "city": "atlanta",
-   "title": "Easy Peasy... A Musical Estate Sale with Appliances, Art, Music & Tool Bargains in ~Riverdale~ Vinyl Jazz, R&B Classic LP's, Turn Tables, Amps, TOOLS, Vintage Decor, Antique Furnishings and Much More!",
-   "company": "ESTATE SALE SOLUTIONS LLC",
-   "categories": [
-    "tools",
-    "furniture",
-    "vinyl-records",
-    "art"
-   ],
-   "keywords": [
-    "dresser with mirror",
-    "nightstand",
-    "table lamp",
-    "bookcase",
-    "bed frame",
-    "mattress",
-    "framed art"
-   ],
-   "contentsLine": "A dresser with an arched mirror, a bookcase with lower doors and a nightstand with a shaded lamp furnish the bedroom.",
-   "digRating": "Worth a Look",
-   "photoCount": 20,
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "first": "2026-12-19",
-   "last": "2026-12-20",
-   "lat": 33.5671688,
-   "lng": -84.4620526,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/83a477d9891bfb32/",
-   "source": "https://estatesales.org/estate-sales/ga/riverdale/30296/easy-peasy-a-musical-estate-2478680"
   },
   {
    "id": "40fe5d2305f3e5ee",
@@ -4776,8 +5268,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 33.7273675,
-   "lng": -84.4233455,
+   "lat": 33.7374738,
+   "lng": -84.4401934,
    "url": "https://rheinze08.github.io/the-dig-web/sale/40fe5d2305f3e5ee/",
    "source": "https://www.estatesales.net/GA/Atlanta/30310/5193882"
   },
@@ -4835,8 +5327,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 33.846057,
-   "lng": -84.2877262,
+   "lat": 33.837855,
+   "lng": -84.27161,
    "url": "https://rheinze08.github.io/the-dig-web/sale/9c8309387b2e76aa/",
    "source": "https://estatesales.org/estate-sales/ga/atlanta/30345/huge-blue-moon-holiday-estate-2475825"
   },
@@ -4864,34 +5356,6 @@
    "source": "https://estatesales.org/estate-sales/ga/smyrna/30082/huge-estate-sale-high-end-2478065"
   },
   {
-   "id": "814a77dc82825538",
-   "city": "atlanta",
-   "title": "ONE DAY STONE MOUNTAIN ESTATE EVERYTHING IS FREE",
-   "company": "B&B Estate Sales and Appraisals",
-   "categories": [],
-   "keywords": [
-    "china hutch",
-    "display cabinet",
-    "dining chairs",
-    "round pink vase",
-    "dining table",
-    "cat tower",
-    "mixing bowls"
-   ],
-   "contentsLine": "A round pink vase sits on the dining table near a hutch with diamond-patterned doors and a smaller display cabinet.",
-   "digRating": "Worth a Look",
-   "photoCount": 22,
-   "dates": [
-    "2026-12-19"
-   ],
-   "first": "2026-12-19",
-   "last": "2026-12-19",
-   "lat": 33.8098256,
-   "lng": -84.1292972,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/814a77dc82825538/",
-   "source": "https://estatesales.org/estate-sales/ga/stone-mountain/30087/one-day-stone-mountain-estate-2478308"
-  },
-  {
    "id": "7d5deb35f359fd46",
    "city": "atlanta",
    "title": "SPORTS CARDS & COLLECTIBLES ESTATE SALE – LILBURN, GA!",
@@ -4916,34 +5380,38 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 33.8731136,
-   "lng": -84.1186563,
+   "lat": 33.881054,
+   "lng": -84.116959,
    "url": "https://rheinze08.github.io/the-dig-web/sale/7d5deb35f359fd46/",
-   "source": "https://www.estatesales.net/GA/Lilburn/30047/5194503"
+   "source": "https://estatesales.org/estate-sales/ga/lilburn/30047/sports-cards-collectibles-estate-sale-2478654"
   },
   {
-   "id": "a7c29fea77b4ec37",
+   "id": "814a77dc82825538",
    "city": "atlanta",
-   "title": "SPORTS CARDS & COLLECTIBLES ESTATE SALE – LILBURN, GA!",
-   "company": "",
-   "categories": [
-    "collectibles"
-   ],
+   "title": "THIS SATURDAY EVERYTHING IN THIS STONE MOUNTAIN HOUSE IS FREE",
+   "company": "B & B Estate Sales & Appraisals",
+   "categories": [],
    "keywords": [
-    "collectibles"
+    "china hutch",
+    "display cabinet",
+    "dining chairs",
+    "round pink vase",
+    "dining table",
+    "cat tower",
+    "mixing bowls"
    ],
-   "contentsLine": "Collectibles.",
-   "digRating": "Slim Pickings",
-   "photoCount": 0,
+   "contentsLine": "A round pink vase sits on the dining table near a hutch with diamond-patterned doors and a smaller display cabinet.",
+   "digRating": "Worth a Look",
+   "photoCount": 22,
    "dates": [
     "2026-12-19"
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 33.8731136,
-   "lng": -84.1186563,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/a7c29fea77b4ec37/",
-   "source": "https://estatesales.org/estate-sales/ga/lilburn/30047/sports-cards-collectibles-estate-sale-2478654"
+   "lat": 33.842207,
+   "lng": -84.190831,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/814a77dc82825538/",
+   "source": "https://estatesales.org/estate-sales/ga/stone-mountain/30087/one-day-stone-mountain-estate-2478308"
   },
   {
    "id": "7af10b90b073515d",
@@ -4971,8 +5439,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 33.6278179,
-   "lng": -83.9874274,
+   "lat": 33.626317,
+   "lng": -84.006469,
    "url": "https://rheinze08.github.io/the-dig-web/sale/7af10b90b073515d/",
    "source": "https://www.estatesales.net/GA/Conyers/30013/5188899"
   },
@@ -5004,64 +5472,108 @@
    "source": "https://www.craigslist.org/view/d/atlanta-eclectic-finds-unique-treasures/1ce3M7L4nnWBUitK8qoxZi"
   },
   {
-   "id": "1d5600b2fb1c4633",
-   "city": "denver",
-   "title": "Furnished Home in Storage Unit",
-   "company": "",
-   "categories": [],
+   "id": "83a477d9891bfb32",
+   "city": "atlanta",
+   "title": "A Musical Estate Sale - Appliances, Art, Music & Tools in ~Riverdale~ Vinyl Jazz, Blues, R&B Classic LP's, Turn Tables, Amps, TOOLS, Vintage Decor, Antique Furnishings and Much More!",
+   "company": "ESTATE SALE SOLUTIONS LLC",
+   "categories": [
+    "tools",
+    "furniture",
+    "vinyl-records",
+    "art"
+   ],
    "keywords": [
-    "beige sofa",
-    "floral chair",
+    "dresser with mirror",
+    "nightstand",
+    "table lamp",
+    "bookcase",
+    "bed frame",
     "mattress",
-    "two-door cabinet",
-    "plant stand",
-    "storage bins"
+    "framed art"
    ],
-   "contentsLine": "A beige sofa stands on end near a plant stand, a small two-door cabinet and a floral chair.",
+   "contentsLine": "A dresser with an arched mirror, a bookcase with lower doors and a nightstand with a shaded lamp furnish the bedroom.",
    "digRating": "Worth a Look",
-   "photoCount": 7,
+   "photoCount": 19,
    "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
-   "first": "2026-12-14",
-   "last": "2026-12-17",
-   "lat": 39.619696,
-   "lng": -104.819385,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/1d5600b2fb1c4633/",
-   "source": "https://www.estatesales.net/CO/Aurora/80015/5191149"
+   "first": "2026-12-20",
+   "last": "2026-12-23",
+   "lat": 33.5671688,
+   "lng": -84.4620526,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/83a477d9891bfb32/",
+   "source": "https://estatesales.org/estate-sales/ga/riverdale/30296/easy-peasy-a-musical-estate-2478680"
   },
   {
-   "id": "8eb0418e1dd9f637",
-   "city": "denver",
-   "title": "Pretties, 50% off Thur, SportsCards, Massage Chair, Sauna, Sporting Goods, Vntg Elect, House Full!",
-   "company": "Colorado Estate Sales",
-   "categories": [],
-   "keywords": [
-    "massage chair",
-    "reclining loveseat",
-    "pocket trumpet",
-    "flugelhorn",
-    "instrument cases",
-    "mouthpieces",
-    "abstract wall art"
+   "id": "4f26533047999fa7",
+   "city": "atlanta",
+   "title": "TOOLS! TOOLS! Mechanics, Landscapers, Welcome! Also LP's, Vintage",
+   "company": "",
+   "categories": [
+    "tools",
+    "vinyl-records"
    ],
-   "contentsLine": "Photos show a massage chair, a reclining loveseat with cup holders and three brass instruments in open cases.",
+   "keywords": [
+    "tools",
+    "furniture",
+    "vinyl & records",
+    "collectibles",
+    "books",
+    "art",
+    "electronics",
+    "antiques",
+    "mid-century",
+    "christmas decor"
+   ],
+   "contentsLine": "Tools, furniture, vinyl & records, collectibles and books.",
    "digRating": "Worth a Look",
-   "photoCount": 89,
+   "photoCount": 1,
+   "dates": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "first": "2026-12-20",
+   "last": "2026-12-22",
+   "lat": 33.5726113,
+   "lng": -84.4132594,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/4f26533047999fa7/",
+   "source": "https://www.craigslist.org/view/d/riverdale-tools-tools-mechanics/4Fm2HYEL1vDdz6iBcrkgyV"
+  },
+  {
+   "id": "e953deb2ccbbc404",
+   "city": "denver",
+   "title": "Mid-Century Modern, Vintage Audio/Camera & Eclectic Home Decor Estate Auction",
+   "company": "",
+   "categories": [
+    "electronics"
+   ],
+   "keywords": [
+    "blue and white plates",
+    "serving platters",
+    "gravy boat",
+    "teacups",
+    "women's hats",
+    "Dr Pepper bottles",
+    "wire puzzles",
+    "decorative tins"
+   ],
+   "contentsLine": "Blue and white dishes, a gravy boat, five hats, four Dr Pepper bottles and wire puzzles are on display.",
+   "digRating": "Worth a Look",
+   "photoCount": 50,
    "dates": [
     "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
+    "2026-12-18"
    ],
    "first": "2026-12-15",
-   "last": "2026-12-17",
-   "lat": 39.8073182,
-   "lng": -105.0933806,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/8eb0418e1dd9f637/",
-   "source": "https://www.estatesales.net/CO/Arvada/80004/5190879"
+   "last": "2026-12-18",
+   "lat": 39.691165,
+   "lng": -105.081056,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/e953deb2ccbbc404/",
+   "source": "https://www.estatesales.net/CO/Denver/80232/5190126"
   },
   {
    "id": "272b8a5092755b8f",
@@ -5083,7 +5595,7 @@
    ],
    "contentsLine": "A beige loveseat sits between end tables near a statue of a woman in a green dress with a lyre.",
    "digRating": "Worth a Look",
-   "photoCount": 96,
+   "photoCount": 116,
    "dates": [
     "2026-12-17",
     "2026-12-18",
@@ -5312,41 +5824,39 @@
    "source": "https://estatesales.org/estate-sales/co/littleton/80126/woodworking-dvds-and-carvings-in-2477030"
   },
   {
-   "id": "e953deb2ccbbc404",
+   "id": "d5a00e2f5c043628",
    "city": "denver",
-   "title": "Mid-Century Modern, Vintage Audio/Camera & Eclectic Home Decor Estate Auction",
-   "company": "",
-   "categories": [
-    "electronics"
-   ],
+   "title": "All mile high estates",
+   "company": "All Mile High Estates LLC",
+   "categories": [],
    "keywords": [
-    "blue and white plates",
-    "serving platters",
-    "gravy boat",
-    "teacups",
-    "women's hats",
-    "Dr Pepper bottles",
-    "wire puzzles",
-    "decorative tins"
+    "furniture",
+    "jewelry",
+    "kitchen",
+    "clothing",
+    "art",
+    "silver",
+    "christmas decor"
    ],
-   "contentsLine": "Blue and white dishes, a gravy boat, five hats, four Dr Pepper bottles and wire puzzles are on display.",
-   "digRating": "Worth a Look",
-   "photoCount": 50,
+   "contentsLine": "Furniture, jewelry, kitchen, clothing and art.",
+   "digRating": "Deep Dig",
+   "photoCount": 246,
    "dates": [
-    "2026-12-15",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "first": "2026-12-15",
-   "last": "2026-12-18",
-   "lat": 39.691165,
-   "lng": -105.081056,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/e953deb2ccbbc404/",
-   "source": "https://www.estatesales.net/CO/Denver/80232/5190126"
+   "first": "2026-12-18",
+   "last": "2026-12-20",
+   "lat": 39.7867356,
+   "lng": -105.0195936,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/d5a00e2f5c043628/",
+   "source": "https://estatesales.org/estate-sales/co/denver-/80221/all-mile-high-estates-2478708"
   },
   {
    "id": "0c33ab13ec698374",
    "city": "denver",
-   "title": "16415 Grays Way",
+   "title": "Anthem Ranch Estate Sale",
    "company": "Family Nest Of Boulder",
    "categories": [],
    "keywords": [
@@ -5361,7 +5871,7 @@
    ],
    "contentsLine": "Photos show Tolkien books, a desk with a rolling chair, a dining table and chairs, and a black armchair with an ottoman.",
    "digRating": "Worth a Look",
-   "photoCount": 62,
+   "photoCount": 180,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -5371,7 +5881,7 @@
    "lat": 39.991358,
    "lng": -105.050679,
    "url": "https://rheinze08.github.io/the-dig-web/sale/0c33ab13ec698374/",
-   "source": "https://www.estatesales.net/CO/Broomfield/80023/5193582"
+   "source": "https://estatesales.org/estate-sales/co/broomfield/80023/anthem-ranch-estate-sale-2478741"
   },
   {
    "id": "877767a082a3d1d5",
@@ -5396,8 +5906,8 @@
    ],
    "first": "2026-12-18",
    "last": "2026-12-19",
-   "lat": 39.4672939,
-   "lng": -104.8860917,
+   "lat": 39.4238075,
+   "lng": -104.7949673,
    "url": "https://rheinze08.github.io/the-dig-web/sale/877767a082a3d1d5/",
    "source": "https://www.estatesales.net/CO/Castle-Rock/80108/5179779"
   },
@@ -5431,10 +5941,10 @@
    ],
    "first": "2026-12-18",
    "last": "2026-12-20",
-   "lat": 39.5791842,
-   "lng": -104.888804,
+   "lat": 39.5775185,
+   "lng": -104.9159758,
    "url": "https://rheinze08.github.io/the-dig-web/sale/0f144cacf0ff5c31/",
-   "source": "https://www.estatesales.net/CO/Englewood/80112/5192652"
+   "source": "https://www.craigslist.org/view/d/littleton-estate-sale-in-homestead-farm/spiHZF2iX4K4SfkPnQhbSN"
   },
   {
    "id": "b019820b98b03a27",
@@ -5511,7 +6021,7 @@
    ],
    "contentsLine": "A green John Deere riding mower, a paneled sauna, a case of patches and several handled baskets are pictured.",
    "digRating": "Worth a Look",
-   "photoCount": 106,
+   "photoCount": 104,
    "dates": [
     "2026-12-18",
     "2026-12-19",
@@ -5573,7 +6083,7 @@
    ],
    "contentsLine": "Photos show a Hot Wheels car, a red toy tractor, a Cornhuskers license plate and a candlestick phone.",
    "digRating": "Worth a Look",
-   "photoCount": 175,
+   "photoCount": 162,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -5584,6 +6094,35 @@
    "lng": -104.8818221,
    "url": "https://rheinze08.github.io/the-dig-web/sale/a15abe946506c5c7/",
    "source": "https://www.estatesales.net/CO/Denver/80231/5190969"
+  },
+  {
+   "id": "e4fd01225a20c0bf",
+   "city": "denver",
+   "title": "50% OFF 2-DAY CHRISTMAS CLEARANCE SALE",
+   "company": "Caring Transitions of Northwest Denver",
+   "categories": [],
+   "keywords": [
+    "tools",
+    "furniture",
+    "vehicles",
+    "clothing",
+    "electronics",
+    "toys & games",
+    "christmas decor"
+   ],
+   "contentsLine": "Tools, furniture, vehicles, clothing and electronics.",
+   "digRating": "Worth a Look",
+   "photoCount": 160,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "first": "2026-12-19",
+   "last": "2026-12-20",
+   "lat": 39.9898501,
+   "lng": -105.1184072,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/e4fd01225a20c0bf/",
+   "source": "https://estatesales.org/estate-sales/co/lafayette/80026/50-off-2day-christmas-clearance-2478740"
   },
   {
    "id": "d024f5dffbbf9184",
@@ -5697,8 +6236,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 39.7393612,
-   "lng": -104.8648676,
+   "lat": 39.7521388,
+   "lng": -104.8749812,
    "url": "https://rheinze08.github.io/the-dig-web/sale/8b39774ee2585a5b/",
    "source": "https://estatesales.org/estate-sales/co/aurora/80010/final-days-of-pre-christmas-2478245"
   },
@@ -5729,8 +6268,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-19",
-   "lat": 39.6962822,
-   "lng": -104.7002893,
+   "lat": 39.7128596,
+   "lng": -104.6948146,
    "url": "https://rheinze08.github.io/the-dig-web/sale/85377c9f59e79058/",
    "source": "https://www.estatesales.net/CO/Aurora/80018/5191407"
   },
@@ -5752,7 +6291,7 @@
    ],
    "contentsLine": "Four nesting tables, a desk with a hutch, a bed and an orange leaf-patterned armchair are shown.",
    "digRating": "Worth a Look",
-   "photoCount": 39,
+   "photoCount": 47,
    "dates": [
     "2026-12-19",
     "2026-12-20"
@@ -5821,72 +6360,9 @@
    "source": "https://estatesales.org/estate-sales/tn/pleasant-view/37146/1838-farmhouse-burr-sisters-art-2476775"
   },
   {
-   "id": "5755790fa81512b3",
-   "city": "nashville",
-   "title": "A Collector’s Century in Belle Meade. Dec. 17, 18, 19!",
-   "company": "Collectors Estate Sales",
-   "categories": [
-    "collectibles"
-   ],
-   "keywords": [
-    "oval dining table",
-    "dining chairs",
-    "molded shell chairs",
-    "area rugs",
-    "square side tables",
-    "cream sofas",
-    "tobacco pipes"
-   ],
-   "contentsLine": "Cream sofas surround square tables on a patterned rug. A separate wall display holds rows of tobacco pipes.",
-   "digRating": "Deep Dig",
-   "photoCount": 310,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-19",
-   "lat": 36.069793,
-   "lng": -86.870697,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/5755790fa81512b3/",
-   "source": "https://estatesales.org/estate-sales/tn/nashville/37215/a-collectors-century-in-belle-2475477"
-  },
-  {
-   "id": "5ee4f89f207d60f7",
-   "city": "nashville",
-   "title": "APPT ONLY! Franklin furniture sale! House sold and all must go!",
-   "company": "The Great Estate",
-   "categories": [
-    "furniture"
-   ],
-   "keywords": [
-    "round pedestal tables",
-    "sofa",
-    "coffee table",
-    "end table",
-    "striped armchair",
-    "ottoman",
-    "floral rug"
-   ],
-   "contentsLine": "A tan sofa, a square coffee table, round pedestal tables and a striped armchair with a matching ottoman.",
-   "digRating": "Worth a Look",
-   "photoCount": 40,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "first": "2026-12-17",
-   "last": "2026-12-18",
-   "lat": 35.9277988,
-   "lng": -86.8034417,
-   "url": "https://rheinze08.github.io/the-dig-web/sale/5ee4f89f207d60f7/",
-   "source": "https://www.estatesales.net/TN/Franklin/37067/5187288"
-  },
-  {
    "id": "699b0ea5da7fc3af",
    "city": "nashville",
-   "title": "Berry Hill, TN Estate Sale | M.A. Hadley, Avon Cape Cod, Antiques, Toys, Levi's",
+   "title": "20% off Friday! Berry Hill, TN Estate Sale | M.A. Hadley, Avon Cape Cod, Antiques, Toys, Levi's",
    "company": "Estate Greats",
    "categories": [
     "toys-games"
@@ -5920,7 +6396,7 @@
   {
    "id": "63215618ce09e2c3",
    "city": "nashville",
-   "title": "Grasons of Nashville - Mt. Juliet - Old Hickory Lake Estate Sale",
+   "title": "25% OFF - Grasons of Nashville - Mt. Juliet - Old Hickory Lake Estate Sale",
    "company": "Grasons Of Nashville, TN",
    "categories": [],
    "keywords": [
@@ -5942,7 +6418,70 @@
    "lat": 36.313691,
    "lng": -86.54669,
    "url": "https://rheinze08.github.io/the-dig-web/sale/63215618ce09e2c3/",
-   "source": "https://estatesales.org/estate-sales/tn/mt-juliet/37122/grasons-of-nashville-mt-juliet-2472535"
+   "source": "https://estatesales.org/estate-sales/tn/mount-juliet/37122/25-off-grasons-of-nashville-2472535"
+  },
+  {
+   "id": "5755790fa81512b3",
+   "city": "nashville",
+   "title": "30+% OFF Collector’s Estate Sale in Belle Meade. Dec.18!",
+   "company": "Collectors Estate Sales",
+   "categories": [
+    "collectibles"
+   ],
+   "keywords": [
+    "oval dining table",
+    "dining chairs",
+    "molded shell chairs",
+    "area rugs",
+    "square side tables",
+    "cream sofas",
+    "tobacco pipes"
+   ],
+   "contentsLine": "Cream sofas surround square tables on a patterned rug. A separate wall display holds rows of tobacco pipes.",
+   "digRating": "Deep Dig",
+   "photoCount": 310,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-19",
+   "lat": 36.070613,
+   "lng": -86.871604,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/5755790fa81512b3/",
+   "source": "https://estatesales.org/estate-sales/tn/nashville/37215/30-off-collectors-estate-sale-2475477"
+  },
+  {
+   "id": "5ee4f89f207d60f7",
+   "city": "nashville",
+   "title": "APPT ONLY! Franklin furniture sale! House sold and all must go!",
+   "company": "The Great Estate",
+   "categories": [
+    "furniture"
+   ],
+   "keywords": [
+    "round pedestal tables",
+    "sofa",
+    "coffee table",
+    "end table",
+    "striped armchair",
+    "ottoman",
+    "floral rug"
+   ],
+   "contentsLine": "A tan sofa, a square coffee table, round pedestal tables and a striped armchair with a matching ottoman.",
+   "digRating": "Worth a Look",
+   "photoCount": 40,
+   "dates": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-18",
+   "lat": 35.9277988,
+   "lng": -86.8034417,
+   "url": "https://rheinze08.github.io/the-dig-web/sale/5ee4f89f207d60f7/",
+   "source": "https://www.estatesales.net/TN/Franklin/37067/5187288"
   },
   {
    "id": "f2ae6bd828eb8301",
@@ -6082,7 +6621,7 @@
    ],
    "contentsLine": "A black belted jacket with zippered pockets and six model cars, including a pale blue Beetle and two convertibles.",
    "digRating": "Deep Dig",
-   "photoCount": 748,
+   "photoCount": 943,
    "dates": [
     "2026-12-18",
     "2026-12-19"
@@ -6144,16 +6683,16 @@
     "desk lamp"
    ],
    "contentsLine": "Two globes and lamps sit atop a rolltop desk. Stacked boxes include Quarto, Bob Ross Art of Chill and jigsaw puzzles.",
-   "digRating": "Worth a Look",
-   "photoCount": 20,
+   "digRating": "Deep Dig",
+   "photoCount": 455,
    "dates": [
     "2026-12-19",
     "2026-12-20"
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 36.0614328,
-   "lng": -86.6478139,
+   "lat": 36.035334,
+   "lng": -86.707609,
    "url": "https://rheinze08.github.io/the-dig-web/sale/2c43a1cbaf0bc17d/",
    "source": "https://estatesales.org/estate-sales/tn/nashville/37013/collectors-south-nashville-estate-sale-2476308"
   },
@@ -6174,7 +6713,7 @@
     "dresser mirror"
    ],
    "contentsLine": "Photos show two four-poster beds, a patchwork quilt, matching lamps and wall-mounted deer and pronghorn heads.",
-   "digRating": "Worth a Look",
+   "digRating": "Deep Dig",
    "photoCount": 486,
    "dates": [
     "2026-12-19",
@@ -6182,8 +6721,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 36.1843077,
-   "lng": -86.4967726,
+   "lat": 36.2276033,
+   "lng": -86.5258314,
    "url": "https://rheinze08.github.io/the-dig-web/sale/a849b04660c7aca6/",
    "source": "https://estatesales.org/estate-sales/tn/mt-juliet/37122/marvelous-mt-juliet-estate-sale-2476298"
   },
@@ -6212,8 +6751,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 36.0975857,
-   "lng": -86.8212725,
+   "lat": 36.068331,
+   "lng": -86.849239,
    "url": "https://rheinze08.github.io/the-dig-web/sale/0a1b159817466a95/",
    "source": "https://estatesales.org/estate-sales/tn/nashville/37215/original-pottery-more-nashville-estate-2478634"
   },
@@ -6240,8 +6779,8 @@
    ],
    "first": "2026-12-19",
    "last": "2026-12-20",
-   "lat": 36.1815112,
-   "lng": -86.7426948,
+   "lat": 36.183062,
+   "lng": -86.719155,
    "url": "https://rheinze08.github.io/the-dig-web/sale/8d9953910bb7c170/",
    "source": "https://estatesales.org/estate-sales/tn/nashville/37206/phase-3-wonderful-east-nashville-2476311"
   },

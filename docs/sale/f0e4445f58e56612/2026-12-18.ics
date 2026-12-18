@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0e4445f58e56612-2026-12-18@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261218T140000Z
+DTEND:20261218T230000Z
+SUMMARY:50% OFF! Huge Morningside/Virginia-Highland Estate Sale – Beauti
+ ful\, Large\, Home STILL Packed Full!
+LOCATION:1301 Lanier Blvd NE\, Atlanta\, GA 30306
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 6 PM (Friday\, December 18\, local to Atlanta).\nRun by Melod
+ y Estate Sales.\nOriginal listing (Craigslist Atlanta): https://www.craig
+ slist.org/view/d/atlanta-huge-morningside-estate-sale/hbtJyisCmo2rRbGzLr2
+ 85w\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f
+ 0e4445f58e56612/\nConfirm the address and hours on the original listing b
+ efore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f0e4445f58e56612/
+END:VEVENT
+END:VCALENDAR

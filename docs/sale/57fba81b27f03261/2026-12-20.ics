@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57fba81b27f03261-2026-12-20@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261220T140000Z
+DTEND:20261220T230000Z
+SUMMARY:6169 Berwyn ln Dallas
+LOCATION:6169 Berwyn Ln\, Dallas\, TX 75214
+DESCRIPTION:Hours: 8 AM – 5 PM (Sunday\, December 20\, local to Dallas
+ –Fort Worth).\nOriginal listing (EstateSales.org): https://estatesales.
+ org/estate-sales/tx/dallas/75214/be-ready-to-pick-2478736\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/57fba81b27f03261/\nC
+ onfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/57fba81b27f03261/
+END:VEVENT
+END:VCALENDAR

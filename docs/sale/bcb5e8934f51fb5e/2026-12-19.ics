@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bcb5e8934f51fb5e-2026-12-19@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
-SUMMARY:Christmas Estate Sale In Prestonwood
+SUMMARY:25% Off Christmas Estate Sale In Prestonwood
 LOCATION:16126 Red Cedar Trail\, Dallas\, TX 75248 near Amberwood Dr\, Dal
  las\, TX
 DESCRIPTION:A white patio table has matching chairs and a bench. Other pho
  tos show wedge sandals\, sneakers and a wire reindeer.\nHours: 9 AM – 4
   PM (Saturday\, December 19\, local to Dallas–Fort Worth).\nOriginal li
  sting (Craigslist Dallas / Fort Worth): https://www.craigslist.org/view/d
- /dallas-christmas-estate-sale-in/mN4XZNQoMSc14MyY7wHGgF\nSale page on The
-  Dig: https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5e/\nCon
- firm the address and hours on the original listing before you travel.
+ /dallas-25-off-christmas-estate-sale-in/mN4XZNQoMSc14MyY7wHGgF\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5
+ e/\nConfirm the address and hours on the original listing before you trav
+ el.
 URL:https://rheinze08.github.io/the-dig-web/sale/bcb5e8934f51fb5e/
 END:VEVENT
 END:VCALENDAR

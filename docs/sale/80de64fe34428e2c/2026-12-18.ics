@@ -5,18 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:80de64fe34428e2c-2026-12-18@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261218T150000Z
-DTEND:20261218T190000Z
+DTEND:20261218T200000Z
 SUMMARY:Joan and Marty’s Estate Sale
 LOCATION:12706 W Crystal Lake Drive\, Sun City West\, AZ 85375
-DESCRIPTION:A bed with a geometric headboard and red bedspread sits betwee
- n matching nightstands with floral lamps.\nHours: 8 AM – 12 PM (Friday\
- , December 18\, local to Phoenix).\nRun by Joan and Marty's Estate Sales.
- \nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun-
- City-West/85375/5191329\nSale page on The Dig: https://rheinze08.github.i
- o/the-dig-web/sale/80de64fe34428e2c/\nConfirm the address and hours on th
- e original listing before you travel.
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 8 AM – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by Joa
+ n and Marty's Estate Sales.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/AZ/Sun-City-West/85375/5191329\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/80de64fe34428e2c/\nConfirm 
+ the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/80de64fe34428e2c/
 END:VEVENT
 END:VCALENDAR

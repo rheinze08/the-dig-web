@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a13a57c96f1a4cc-2026-12-20@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261220T150000Z
+DTEND:20261220T230000Z
+SUMMARY:Everything Must go!!
+LOCATION:307 Chasemore lane\, Arlington\, TX 76018
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 9 AM – 5 PM (Sunday\, December 20\, local to Dallas–Fort Wo
+ rth).\nRun by Triguytreasures.\nOriginal listing (EstateSales.net): https
+ ://www.estatesales.net/TX/Arlington/76018/5194815\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/
+END:VEVENT
+END:VCALENDAR

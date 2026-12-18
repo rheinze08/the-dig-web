@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9cf948418a22960-2026-12-19@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Estate Sale Mesa!
+LOCATION:620 S. Bermuda Circle near Val Vista\, Mesa\, AZ
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: Opens 8 AM (Saturday\, December 19\, local to Phoenix).\nOrigin
+ al listing (Craigslist Phoenix): https://www.craigslist.org/view/d/mesa-e
+ state-sale-mesa/m1ycsBPTYyyT1rTEKAFJnr\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/a9cf948418a22960/\nConfirm the address 
+ and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a9cf948418a22960/
+END:VEVENT
+END:VCALENDAR

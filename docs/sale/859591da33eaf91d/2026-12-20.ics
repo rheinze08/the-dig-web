@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:859591da33eaf91d-2026-12-20@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Estate/Moving Sale
+LOCATION:11605 W Levi Dr\, Avondale\, AZ
+DESCRIPTION:Furniture and clothing.\nHours: Opens 9 AM (Sunday\, December 
+ 20\, local to Phoenix).\nOriginal listing (Craigslist Phoenix): https://w
+ ww.craigslist.org/view/d/cashion-estate-moving-sale/iNV5ExzQ65LQPbtPH4FEF
+ B\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/859
+ 591da33eaf91d/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/859591da33eaf91d/
+END:VEVENT
+END:VCALENDAR

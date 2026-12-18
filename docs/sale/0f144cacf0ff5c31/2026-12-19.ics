@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0f144cacf0ff5c31-2026-12-19@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261219T160000Z
 DTEND:20261219T230000Z
 SUMMARY:Centennial Estate Sale: Antique Oak\, Fiestaware\, Hummels\, Wedgw
  ood\, Trains\, Jukebox\, Original Art
-LOCATION:Centennial\, CO 80112 (Address releases Thursday 9:00 AM)
+LOCATION:6333 E Jamison Circle\, Centennial\, CO 80112
 DESCRIPTION:Colorful plates\, bowls and a gravy boat fill the counter. She
  lves hold Santa figurines and a Christmas gnome.\nHours: 9 AM – 4 PM (S
  aturday\, December 19\, local to Denver).\nRun by Next Chapter Estate Sal
- es LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/
- CO/Englewood/80112/5192652\nSale page on The Dig: https://rheinze08.githu
- b.io/the-dig-web/sale/0f144cacf0ff5c31/\nConfirm the address and hours on
-  the original listing before you travel.
+ es LLC.\nOriginal listing (Craigslist Denver): https://www.craigslist.org
+ /view/d/littleton-estate-sale-in-homestead-farm/spiHZF2iX4K4SfkPnQhbSN\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0f144ca
+ cf0ff5c31/\nConfirm the address and hours on the original listing before 
+ you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0f144cacf0ff5c31/
 END:VEVENT
 END:VCALENDAR

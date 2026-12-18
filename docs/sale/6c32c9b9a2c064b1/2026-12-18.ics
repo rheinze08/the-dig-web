@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6c32c9b9a2c064b1-2026-12-18@rheinze08.github.io
-DTSTAMP:20261217T171958Z
+DTSTAMP:20261218T165445Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
-SUMMARY:Vintage and New Holiday Extravaganza in Plano
+SUMMARY:25% Off Friday\, December 18th - Vintage and New Holiday Extravaga
+ nza in Plano
 LOCATION:4029 Boren Court\, Plano\, TX 75023
 DESCRIPTION:Framed pieces show a cowboy in a red neckerchief\, horses by a
   stream\, an eagle and a humorous bathroom scene.\nHours: 9 AM – 4 PM (
  Friday\, December 18\, local to Dallas–Fort Worth).\nRun by Treasures O
  nce More\, LLC.\nOriginal listing (EstateSales.org): https://estatesales.
- org/estate-sales/tx/plano/75023/vintage-and-new-holiday-extravaganza-2476
- 053\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/6
- c32c9b9a2c064b1/\nConfirm the address and hours on the original listing b
- efore you travel.
+ org/estate-sales/tx/plano/75023/25-off-friday-december-18th-2476053\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/6c32c9b9a2
+ c064b1/\nConfirm the address and hours on the original listing before you
+  travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6c32c9b9a2c064b1/
 END:VEVENT
 END:VCALENDAR

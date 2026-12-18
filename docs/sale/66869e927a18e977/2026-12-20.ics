@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66869e927a18e977-2026-12-20@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261220T130000Z
+DTEND:20261220T203000Z
+SUMMARY:Picker’s Paradise Estate Sale | Antiques\, Primitives\, Vintage 
+ Kitchenware\, Tools & More
+LOCATION:4943 BETH st\, Douglasville\, GA 30135
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 8 AM – 3:30 PM (Sunday\, December 20\, local to Atlanta).\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/GA/Douglasville/30
+ 135/5195085\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/66869e927a18e977/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/66869e927a18e977/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:72c53b894acff248-2026-12-19@rheinze08.github.io
+DTSTAMP:20261218T165445Z
+DTSTART:20261219T140000Z
+DTEND:20261219T180000Z
+SUMMARY:Warehouse/Storage Home Decor Cleanout
+LOCATION:1401 Link Rd\, League City\, TX 77573
+DESCRIPTION:Hours: 8 AM – 12 PM (Saturday\, December 19\, local to Houst
+ on).\nRun by Vintage Rose Of League City.\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/TX/League-City/77573/5194773\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/72c53b894acff24
+ 8/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/72c53b894acff248/
+END:VEVENT
+END:VCALENDAR
