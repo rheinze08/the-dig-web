@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7181a2a8509ec4b0-2026-12-20@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:Hidden Gem
+LOCATION:2208 Buttercup\, Anna\, TX 75409
+DESCRIPTION:Hours: 9 AM – 4 PM (Sunday\, December 20\, local to Dallas
+ –Fort Worth).\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/TX/Anna/75409/5195829\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/7181a2a8509ec4b0/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7181a2a8509ec4b0/
+END:VEVENT
+END:VCALENDAR

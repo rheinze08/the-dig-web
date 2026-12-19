@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3a13a57c96f1a4cc-2026-12-19@rheinze08.github.io
-DTSTAMP:20261218T165445Z
+DTSTAMP:20261219T160206Z
 DTSTART:20261219T150000Z
 DTEND:20261219T230000Z
 SUMMARY:Everything Must go!!
 LOCATION:307 Chasemore lane\, Arlington\, TX 76018
 DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
  .\nHours: 9 AM – 5 PM (Saturday\, December 19\, local to Dallas–Fort 
- Worth).\nRun by Triguytreasures.\nOriginal listing (EstateSales.net): htt
- ps://www.estatesales.net/TX/Arlington/76018/5194815\nSale page on The Dig
- : https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/\nConfirm
-  the address and hours on the original listing before you travel.
+ Worth).\nRun by Triguytreasures.\nOriginal listing (EstateSales.org): htt
+ ps://estatesales.org/estate-sales/tx/arlington/76018/everything-must-go-2
+ 478815\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/3a13a57c96f1a4cc/\nConfirm the address and hours on the original listin
+ g before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/
 END:VEVENT
 END:VCALENDAR

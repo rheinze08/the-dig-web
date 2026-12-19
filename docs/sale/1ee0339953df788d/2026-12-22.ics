@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ee0339953df788d-2026-12-22@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:HUGE MARKDOWNS! Dining Sets\, Bedroom Sets\, Marble furniture\, De
+ cor and more!
+LOCATION:Atlanta\, GA 30338 (Address releases Friday 9:00 AM)
+DESCRIPTION:A black grand piano and bench\, a sideboard with turned legs\,
+  a mirrored dresser and a lamp with a rose-patterned shade.\nHours: Opens
+  12:30 PM (Tuesday\, December 22\, local to Atlanta).\nRun by Dunwoody Es
+ tate Treasures.\nOriginal listing (EstateSales.net): https://www.estatesa
+ les.net/GA/Atlanta/30338/5170545\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/1ee0339953df788d/\nConfirm the address and ho
+ urs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1ee0339953df788d/
+END:VEVENT
+END:VCALENDAR

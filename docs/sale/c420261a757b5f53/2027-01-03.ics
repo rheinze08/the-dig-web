@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c420261a757b5f53-2027-01-03@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART:20270103T160000Z
+DTEND:20270103T210000Z
+SUMMARY:A Signature WPF January Event
+LOCATION:Dallas\, TX 75207 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 10 AM – 3 PM (Sunday\, January 3\, local to Dallas–Fort Worth).\
+ nRun by When Pigs Fly Estate\, Consignment & Auctions.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/TX/Dallas/75207/5165568\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c420261
+ a757b5f53/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c420261a757b5f53/
+END:VEVENT
+END:VCALENDAR

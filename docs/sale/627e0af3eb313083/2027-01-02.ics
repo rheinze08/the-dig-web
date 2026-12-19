@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:627e0af3eb313083-2027-01-02@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART:20270102T170000Z
+DTEND:20270102T210000Z
+SUMMARY:Littleton Historical Prints and Ephemera\, Art\, SW Decor and More
+  Blue Moon Estate Sale
+LOCATION:Littleton\, CO 80120 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and clothing.\nH
+ ours: 10 AM – 2 PM (Saturday\, January 2\, local to Denver).\nRun by Bl
+ ue Moon Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/CO/Littleton/80120/5192742\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/627e0af3eb313083/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/627e0af3eb313083/
+END:VEVENT
+END:VCALENDAR

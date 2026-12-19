@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06605be2ad495fb9-2026-12-19@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vintage Art & Artifacts & Art Books Estate Sale
+LOCATION:3211 Walnut Street near 32nd Street\, Boulder\, CO
+DESCRIPTION:Jewelry\, collectibles\, books and art.\nHours: Hours not list
+ ed (Saturday\, December 19\, local to Denver).\nOriginal listing (Craigsl
+ ist Denver): https://www.craigslist.org/view/d/boulder-vintage-art-artifa
+ cts-art-books/88PsZ9wnaZeVNEhsZT9c4H\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/06605be2ad495fb9/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/06605be2ad495fb9/
+END:VEVENT
+END:VCALENDAR

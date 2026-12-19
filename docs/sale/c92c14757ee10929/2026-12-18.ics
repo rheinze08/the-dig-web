@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c92c14757ee10929-2026-12-18@rheinze08.github.io
-DTSTAMP:20261218T165445Z
+DTSTAMP:20261219T160206Z
 DTSTART:20261218T160000Z
 DTEND:20261218T220000Z
-SUMMARY:Galveston Pirates Beach Estate Sale
+SUMMARY:Galveston Pirates Cove Estate Sale
 LOCATION:3433 Petite Cir.\, Galveston\, TX 77554
 DESCRIPTION:Two lamps with black shades sit on a console table. A long blu
  e bench stands beside a bed with a patchwork quilt.\nHours: 10 AM – 4 P
  M (Friday\, December 18\, local to Houston).\nRun by Patrice's Estate Sal
  es.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
- ales/tx/galveston/77554/galveston-pirates-beach-estate-sale-2478367\nSale
-  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c92c14757e
- e10929/\nConfirm the address and hours on the original listing before you
-  travel.
+ ales/tx/galveston/77554/galveston-pirates-cove-estate-sale-2478367\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c92c14757ee
+ 10929/\nConfirm the address and hours on the original listing before you 
+ travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c92c14757ee10929/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55b0a509e89b5227-2026-12-31@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART:20261231T150000Z
+DTEND:20261231T220000Z
+SUMMARY:NORTHLAKE ESTATE SALE!
+LOCATION:Justin\, TX 76247 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Thursday\, December 31\, local to Dallas
+ –Fort Worth).\nRun by Pranton Estate Sales.\nOriginal listing (EstateSa
+ les.net): https://www.estatesales.net/TX/Justin/76247/5195637\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/55b0a509e89b5227
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/55b0a509e89b5227/
+END:VEVENT
+END:VCALENDAR

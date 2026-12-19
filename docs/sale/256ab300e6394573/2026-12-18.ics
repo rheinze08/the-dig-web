@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:256ab300e6394573-2026-12-18@rheinze08.github.io
-DTSTAMP:20261218T165445Z
+DTSTAMP:20261219T160206Z
 DTSTART:20261218T140000Z
 DTEND:20261218T230000Z
-SUMMARY:GREAT SOUTH NASHVILLE ESTATE SALE!!!
+SUMMARY:50% OFF SATURDAY!!! GREAT SOUTH NASHVILLE ESTATE SALE!!!
 LOCATION:292 ELYSIAN FIELDS ROAD\, Nashville\, TN 37211
 DESCRIPTION:A black belted jacket with zippered pockets and six model cars
  \, including a pale blue Beetle and two convertibles.\nHours: 8 AM – 5 
  PM (Friday\, December 18\, local to Nashville).\nRun by Estate Sales By S
  heila.\nOriginal listing (EstateSales.org): https://estatesales.org/estat
- e-sales/tn/nashville/37211/great-south-nashville-estate-sale-2476305\nSal
- e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/256ab300e
- 6394573/\nConfirm the address and hours on the original listing before yo
- u travel.
+ e-sales/tn/nashville/37211/50-off-sunday-great-south-2476305\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/256ab300e6394573/
+ \nConfirm the address and hours on the original listing before you travel
+ .
 URL:https://rheinze08.github.io/the-dig-web/sale/256ab300e6394573/
 END:VEVENT
 END:VCALENDAR

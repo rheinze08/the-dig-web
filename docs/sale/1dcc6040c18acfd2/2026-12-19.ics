@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1dcc6040c18acfd2-2026-12-19@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART:20261219T150000Z
+DTEND:20261219T100000Z
+SUMMARY:HUGE ESTATE SALE – Vintage Finds\, Collectibles\, Jewelry & So M
+ uch More!
+LOCATION:3190 Sandy Plains Rd\, Marietta\, GA 30066
+DESCRIPTION:Jewelry and collectibles.\nHours: 10 AM – 5 AM (Saturday\, D
+ ecember 19\, local to Atlanta).\nOriginal listing (EstateSales.org): http
+ s://estatesales.org/estate-sales/ga/marietta/30066/huge-estate-sale-vinta
+ ge-finds-2478868\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/1dcc6040c18acfd2/\nConfirm the address and hours on the origi
+ nal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1dcc6040c18acfd2/
+END:VEVENT
+END:VCALENDAR

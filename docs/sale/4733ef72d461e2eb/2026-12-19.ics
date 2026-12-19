@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4733ef72d461e2eb-2026-12-19@rheinze08.github.io
-DTSTAMP:20261218T165445Z
+DTSTAMP:20261219T160206Z
 DTSTART:20261219T150000Z
-DTEND:20261219T180000Z
+DTEND:20261219T170000Z
 SUMMARY:20 DOLLAR FILL A BIN\, BOX OR IKEA BAG! All FURNITURE FREE EXCEPT 
  CURIO CABINET AND CHANDELIER
 LOCATION:690 Etowah Drive\, Marietta\, GA 30064
 DESCRIPTION:Coca-Cola bottles and Pepsi cups line the counter. A china cab
- inet holds stacks of dishes.\nHours: 10 AM – 1 PM (Saturday\, December 
- 19\, local to Atlanta).\nRun by B & B Estate Sales & Appraisals.\nOrigina
- l listing (EstateSales.net): https://www.estatesales.net/GA/Marietta/3006
- 4/5191926\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
- sale/4733ef72d461e2eb/\nConfirm the address and hours on the original lis
- ting before you travel.
+ inet holds stacks of dishes.\nHours: 10 AM – 12 PM (Saturday\, December
+  19\, local to Atlanta).\nRun by B & B Estate Sales & Appraisals.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/GA/Marietta/300
+ 64/5191926\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/4733ef72d461e2eb/\nConfirm the address and hours on the original li
+ sting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4733ef72d461e2eb/
 END:VEVENT
 END:VCALENDAR

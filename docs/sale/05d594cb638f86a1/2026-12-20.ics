@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05d594cb638f86a1-2026-12-20@rheinze08.github.io
+DTSTAMP:20261219T160206Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:One day sale ~ dealer reduction of eclectic/vintage inventory
+LOCATION:2412 Holcombe Blvd.\, Houston\, TX 77030
+DESCRIPTION:Furniture\, clothing\, antiques\, mid-century and rugs.\nHours
+ : 9 AM – 4 PM (Sunday\, December 20\, local to Houston).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/Houston/77030/51957
+ 39\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/05
+ d594cb638f86a1/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/05d594cb638f86a1/
+END:VEVENT
+END:VCALENDAR

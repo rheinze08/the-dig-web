@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a15abe946506c5c7-2026-12-19@rheinze08.github.io
-DTSTAMP:20261218T165445Z
+DTSTAMP:20261219T160206Z
 DTSTART:20261219T160000Z
 DTEND:20261219T210000Z
 SUMMARY:SANTA'S COMING to our vintage lantern\,tools & collectibles estate
@@ -14,10 +14,10 @@ LOCATION:9147 e floyd place\, Denver\, CO 80231
 DESCRIPTION:Photos show a Hot Wheels car\, a red toy tractor\, a Cornhuske
  rs license plate and a candlestick phone.\nHours: 9 AM – 2 PM (Saturday
  \, December 19\, local to Denver).\nRun by Front Porch Estate Sales.\nOri
- ginal listing (EstateSales.net): https://www.estatesales.net/CO/Denver/80
- 231/5190969\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
- b/sale/a15abe946506c5c7/\nConfirm the address and hours on the original l
- isting before you travel.
+ ginal listing (Craigslist Denver): https://www.craigslist.org/view/d/denv
+ er-estate-sale-in-denver-come-take/k9KPHRMhZkVUc3BcYQkbNY\nSale page on T
+ he Dig: https://rheinze08.github.io/the-dig-web/sale/a15abe946506c5c7/\nC
+ onfirm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a15abe946506c5c7/
 END:VEVENT
 END:VCALENDAR
