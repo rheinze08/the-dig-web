@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7a4921cfc72bf649-2026-12-18@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Estate sale in Deer Park
 LOCATION:713 bayou vista de.\, Deer park\, TX
-DESCRIPTION:Hours: Hours not listed (Friday\, December 18\, local to Houst
- on).\nOriginal listing (Craigslist Houston): https://www.craigslist.org/v
- iew/d/deer-park-estate-sale-in-deer-park/rnyrqThHmCoMcDNJtaYGwn\nSale pag
- e on The Dig: https://rheinze08.github.io/the-dig-web/sale/7a4921cfc72bf6
- 49/\nConfirm the address and hours on the original listing before you tra
- vel.
+DESCRIPTION:A basket of dolls\, handheld stereoscopes\, a tray of perfume 
+ bottles and colorful hen-shaped dishes.\nHours: Hours not listed (Friday\
+ , December 18\, local to Houston).\nOriginal listing (Craigslist Houston)
+ : https://www.craigslist.org/view/d/deer-park-estate-sale-in-deer-park/rn
+ yrqThHmCoMcDNJtaYGwn\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/7a4921cfc72bf649/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7a4921cfc72bf649/
 END:VEVENT
 END:VCALENDAR

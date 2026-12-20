@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:859591da33eaf91d-2026-12-19@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Estate/Moving Sale
 LOCATION:11605 W Levi Dr\, Avondale\, AZ
-DESCRIPTION:Furniture and clothing.\nHours: Opens 9 AM (Saturday\, Decembe
- r 19\, local to Phoenix).\nOriginal listing (Craigslist Phoenix): https:/
- /www.craigslist.org/view/d/cashion-estate-moving-sale/iNV5ExzQ65LQPbtPH4F
- EFB\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/8
- 59591da33eaf91d/\nConfirm the address and hours on the original listing b
- efore you travel.
+DESCRIPTION:Five bar stools line a counter\, and a wall-mounted TCL Roku T
+ V shows its language menu.\nHours: Opens 9 AM (Saturday\, December 19\, l
+ ocal to Phoenix).\nOriginal listing (Craigslist Phoenix): https://www.cra
+ igslist.org/view/d/cashion-estate-moving-sale/iNV5ExzQ65LQPbtPH4FEFB\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/859591da3
+ 3eaf91d/\nConfirm the address and hours on the original listing before yo
+ u travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/859591da33eaf91d/
 END:VEVENT
 END:VCALENDAR

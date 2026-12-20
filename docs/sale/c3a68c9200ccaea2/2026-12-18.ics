@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c3a68c9200ccaea2-2026-12-18@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261218T150000Z
 DTEND:20261218T230000Z
 SUMMARY:Year-End Designer Showroom Sale
 LOCATION:5501 W. Lovers Lane\, Dallas\, TX 75209
-DESCRIPTION:Furniture\, books\, art\, antiques and mirrors.\nHours: 9 AM 
- – 5 PM (Friday\, December 18\, local to Dallas–Fort Worth).\nOriginal
-  listing (EstateSales.net): https://www.estatesales.net/TX/Dallas/75209/5
- 194830\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
- e/c3a68c9200ccaea2/\nConfirm the address and hours on the original listin
- g before you travel.
+DESCRIPTION:Black chairs surround a dining table with books and lamps. A c
+ ream sofa with round pillows faces a low coffee table.\nHours: 9 AM – 5
+  PM (Friday\, December 18\, local to Dallas–Fort Worth).\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/Dallas/75209/519483
+ 0\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c3a
+ 68c9200ccaea2/\nConfirm the address and hours on the original listing bef
+ ore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c3a68c9200ccaea2/
 END:VEVENT
 END:VCALENDAR

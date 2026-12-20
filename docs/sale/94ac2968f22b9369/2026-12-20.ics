@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:94ac2968f22b9369-2026-12-20@rheinze08.github.io
-DTSTAMP:20261219T160206Z
-DTSTART:20261220T150000Z
-DTEND:20261220T210000Z
-SUMMARY:Designer Handbag\, Jewelry & Home Decor Sale in Buckhead
+DTSTAMP:20261220T161852Z
+DTSTART:20261220T143000Z
+DTEND:20261220T220000Z
+SUMMARY:Up to 50% off\, Designer Handbag\, Jewelry & Home Decor Sale in Bu
+ ckhead
 LOCATION:1231 Woods Cir NE\, Atlanta\, GA 30324
 DESCRIPTION:Glass cases hold quilted handbags with chain straps\, pendant 
- necklaces\, rings\, earrings and beaded bracelets.\nHours: 10 AM – 4 PM
-  (Sunday\, December 20\, local to Atlanta).\nOriginal listing (EstateSale
- s.net): https://www.estatesales.net/GA/Atlanta/30324/5191266\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/94ac2968f22b9369/
- \nConfirm the address and hours on the original listing before you travel
- .
+ necklaces\, rings\, earrings and beaded bracelets.\nHours: 9:30 AM – 5 
+ PM (Sunday\, December 20\, local to Atlanta).\nOriginal listing (EstateSa
+ les.net): https://www.estatesales.net/GA/Atlanta/30324/5191266\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/94ac2968f22b936
+ 9/\nConfirm the address and hours on the original listing before you trav
+ el.
 URL:https://rheinze08.github.io/the-dig-web/sale/94ac2968f22b9369/
 END:VEVENT
 END:VCALENDAR

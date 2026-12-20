@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:15b67090a98fc0c5-2026-12-18@rheinze08.github.io
-DTSTAMP:20261219T160206Z
-DTSTART:20261218T140000Z
-DTEND:20261218T220000Z
-SUMMARY:25% off SAT ... Beauty of an Estate Sale ... Collectibles & Gifts 
- \,Tools & More by Get Rid of It\,\,
+DTSTAMP:20261220T161852Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:50% off SUNDAY... Beauty of an Estate Sale ... Collectibles & Gift
+ s \,Tools & More by Get Rid of It
 LOCATION:503 N Clear Creek\, Friendswood\, TX 77546
 DESCRIPTION:Photos show bins of wrenches and pliers\, patterned tumblers\,
-  framed bird pictures and a lamp with a green shade.\nHours: 8 AM – 4 P
- M (Friday\, December 18\, local to Houston).\nRun by Get Rid Of It.\nOrig
- inal listing (EstateSales.net): https://www.estatesales.net/TX/Friendswoo
- d/77546/5188587\nSale page on The Dig: https://rheinze08.github.io/the-di
- g-web/sale/15b67090a98fc0c5/\nConfirm the address and hours on the origin
- al listing before you travel.
+  framed bird pictures and a lamp with a green shade.\nHours: Opens 8 AM (
+ Friday\, December 18\, local to Houston).\nRun by Get Rid Of It.\nOrigina
+ l listing (EstateSales.net): https://www.estatesales.net/TX/Friendswood/7
+ 7546/5188587\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/15b67090a98fc0c5/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/15b67090a98fc0c5/
 END:VEVENT
 END:VCALENDAR

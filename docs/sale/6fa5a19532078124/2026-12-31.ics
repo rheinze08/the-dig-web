@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6fa5a19532078124-2026-12-31@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261231T160000Z
 DTEND:20261231T220000Z
 SUMMARY:New Years Great Estate by Family Tree Estates
 LOCATION:Pasadena\, TX 77502 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Thursday\, December 31\, local to Houst
- on).\nRun by Family Tree Estate Sales.\nOriginal listing (EstateSales.net
- ): https://www.estatesales.net/TX/Pasadena/77502/5163621\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/6fa5a19532078124/\nCo
- nfirm the address and hours on the original listing before you travel.
+DESCRIPTION:A clear dome covers a clock with a diamond-shaped face. A blue
+  globe sits on a gold-colored stand.\nHours: 10 AM – 4 PM (Thursday\, D
+ ecember 31\, local to Houston).\nRun by Family Tree Estate Sales.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TX/Pasadena/775
+ 02/5163621\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/6fa5a19532078124/\nConfirm the address and hours on the original li
+ sting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6fa5a19532078124/
 END:VEVENT
 END:VCALENDAR

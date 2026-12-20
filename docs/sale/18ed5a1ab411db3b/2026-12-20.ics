@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18ed5a1ab411db3b-2026-12-20@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20261220T160000Z
+DTEND:20261220T190000Z
+SUMMARY:KISMET ESTATE SALES! Fill a bag for $20 (we will provide bag) - Su
+ nday\, 12/20...9am to Noon ONLY!
+LOCATION:905 Laurel Street\, Broomfield\, CO 80020
+DESCRIPTION:Furniture\, collectibles and vehicles.\nHours: 9 AM – 12 PM 
+ (Sunday\, December 20\, local to Denver).\nRun by Kismet Estate Sales.\nO
+ riginal listing (EstateSales.net): https://www.estatesales.net/CO/Broomfi
+ eld/80020/5190621\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/18ed5a1ab411db3b/\nConfirm the address and hours on the orig
+ inal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/18ed5a1ab411db3b/
+END:VEVENT
+END:VCALENDAR

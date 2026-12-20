@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:72c53b894acff248-2026-12-19@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261219T140000Z
 DTEND:20261219T180000Z
 SUMMARY:Warehouse/Storage Home Decor Cleanout
 LOCATION:1401 Link Rd\, League City\, TX 77573
-DESCRIPTION:Hours: 8 AM – 12 PM (Saturday\, December 19\, local to Houst
- on).\nRun by Vintage Rose Of League City.\nOriginal listing (EstateSales.
- net): https://www.estatesales.net/TX/League-City/77573/5194773\nSale page
-  on The Dig: https://rheinze08.github.io/the-dig-web/sale/72c53b894acff24
- 8/\nConfirm the address and hours on the original listing before you trav
- el.
+DESCRIPTION:A Home Sweet Home sign leans against a framed landscape with t
+ rees and sailboats.\nHours: 8 AM – 12 PM (Saturday\, December 19\, loca
+ l to Houston).\nRun by Vintage Rose Of League City.\nOriginal listing (Es
+ tateSales.net): https://www.estatesales.net/TX/League-City/77573/5194773\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/72c53
+ b894acff248/\nConfirm the address and hours on the original listing befor
+ e you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/72c53b894acff248/
 END:VEVENT
 END:VCALENDAR

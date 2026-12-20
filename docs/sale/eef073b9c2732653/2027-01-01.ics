@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eef073b9c2732653-2027-01-01@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20270101T150000Z
 DTEND:20270101T210000Z
 SUMMARY:A Lifetime of Discovery – Aviation\, Asian Treasures\, Antiques 
  & Extraordinary Collections
 LOCATION:Hurst\, TX 76053 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and books.\nHours: 
- 9 AM – 3 PM (Friday\, January 1\, local to Dallas–Fort Worth).\nRun b
- y Bits And Pieces Estate Sales.\nOriginal listing (EstateSales.net): http
- s://www.estatesales.net/TX/Hurst/76053/5192469\nSale page on The Dig: htt
- ps://rheinze08.github.io/the-dig-web/sale/eef073b9c2732653/\nConfirm the 
- address and hours on the original listing before you travel.
+DESCRIPTION:Two elephant stands with patterned saddles\, a red and black k
+ imono and shelves of animal figurines.\nHours: 9 AM – 3 PM (Friday\, Ja
+ nuary 1\, local to Dallas–Fort Worth).\nRun by Bits And Pieces Estate S
+ ales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Hurst/76053/5192469\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/eef073b9c2732653/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/eef073b9c2732653/
 END:VEVENT
 END:VCALENDAR

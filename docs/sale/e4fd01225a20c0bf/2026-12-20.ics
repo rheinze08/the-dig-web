@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e4fd01225a20c0bf-2026-12-20@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261220T170000Z
 DTEND:20261220T230000Z
 SUMMARY:50% OFF 2-DAY CHRISTMAS CLEARANCE SALE
 LOCATION:901 Sage Ct.\, Lafayette\, CO 80026
-DESCRIPTION:Tools\, furniture\, vehicles\, clothing and electronics.\nHour
- s: 10 AM – 4 PM (Sunday\, December 20\, local to Denver).\nRun by Carin
- g Transitions of Northwest Denver.\nOriginal listing (EstateSales.org): h
- ttps://estatesales.org/estate-sales/co/lafayette/80026/50-off-2day-christ
- mas-clearance-2478740\nSale page on The Dig: https://rheinze08.github.io/
- the-dig-web/sale/e4fd01225a20c0bf/\nConfirm the address and hours on the 
- original listing before you travel.
+DESCRIPTION:A cream sectional faces a coffee table near a flat-screen TV. 
+ A large abstract picture hangs on the wall.\nHours: 10 AM – 4 PM (Sunda
+ y\, December 20\, local to Denver).\nRun by Caring Transitions of Northwe
+ st Denver.\nOriginal listing (EstateSales.org): https://estatesales.org/e
+ state-sales/co/lafayette/80026/50-off-2day-christmas-clearance-2478740\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e4fd012
+ 25a20c0bf/\nConfirm the address and hours on the original listing before 
+ you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/e4fd01225a20c0bf/
 END:VEVENT
 END:VCALENDAR

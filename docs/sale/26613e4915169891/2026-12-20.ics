@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26613e4915169891-2026-12-20@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20261220T160000Z
+DTEND:20261220T200000Z
+SUMMARY:Best sale ever!! 50% off
+LOCATION:520 Queensbury Turn\, Southlake\, TX 76092
+DESCRIPTION:Model cars and Super Bowl footballs appear alongside a helmet\
+ , upholstered stools and a round glass-top table.\nHours: 10 AM – 2 PM 
+ (Sunday\, December 20\, local to Dallas–Fort Worth).\nRun by Sarah Sell
+ s It.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Southlake/76092/5167911\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/26613e4915169891/\nConfirm the address and hours on t
+ he original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/26613e4915169891/
+END:VEVENT
+END:VCALENDAR

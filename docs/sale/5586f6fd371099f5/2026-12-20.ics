@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5586f6fd371099f5-2026-12-20@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261220T160000Z
 DTEND:20261220T210000Z
 SUMMARY:Hoarders Paradise
 LOCATION:9414 W Eaton Rd\, Phoenix\, AZ 85037
-DESCRIPTION:Furniture\, jewelry\, clothing\, books and rugs.\nHours: 9 AM 
- – 2 PM (Sunday\, December 20\, local to Phoenix).\nRun by The Encore Ru
- mmage Estate & Garage Clearance.\nOriginal listing (EstateSales.net): htt
- ps://www.estatesales.net/AZ/Phoenix/85037/5194845\nSale page on The Dig: 
- https://rheinze08.github.io/the-dig-web/sale/5586f6fd371099f5/\nConfirm t
- he address and hours on the original listing before you travel.
+DESCRIPTION:A butterfly-decorated box and a bag of blue pens sit beside gr
+ ay and pink Reebok sneakers.\nHours: 9 AM – 2 PM (Sunday\, December 20\
+ , local to Phoenix).\nRun by The Encore Rummage Estate & Garage Clearance
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Pho
+ enix/85037/5194845\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/5586f6fd371099f5/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5586f6fd371099f5/
 END:VEVENT
 END:VCALENDAR

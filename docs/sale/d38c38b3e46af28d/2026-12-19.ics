@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d38c38b3e46af28d-2026-12-19@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Abandoned storage yard sale
 LOCATION:1929 W. Mulberry Dr\, Phoenix\, AZ
-DESCRIPTION:Kitchen\, clothing\, books\, china and christmas decor.\nHours
- : Opens 7 AM (Saturday\, December 19\, local to Phoenix).\nOriginal listi
- ng (Craigslist Phoenix): https://www.craigslist.org/view/d/phoenix-abando
- ned-storage-yard-sale/11yJFDs6Jn4aHChJWY1aJc\nSale page on The Dig: https
- ://rheinze08.github.io/the-dig-web/sale/d38c38b3e46af28d/\nConfirm the ad
- dress and hours on the original listing before you travel.
+DESCRIPTION:Tables hold stacks of pans and baking dishes\, a black fan\, a
+ ngel figurines\, snowmen and colorful Christmas ornaments.\nHours: Opens 
+ 7 AM (Saturday\, December 19\, local to Phoenix).\nOriginal listing (Crai
+ gslist Phoenix): https://www.craigslist.org/view/d/phoenix-abandoned-stor
+ age-yard-sale/11yJFDs6Jn4aHChJWY1aJc\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/d38c38b3e46af28d/\nConfirm the address an
+ d hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d38c38b3e46af28d/
 END:VEVENT
 END:VCALENDAR

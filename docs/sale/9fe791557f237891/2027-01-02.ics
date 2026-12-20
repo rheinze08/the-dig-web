@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9fe791557f237891-2027-01-02@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20270102T160000Z
+DTEND:20270102T210000Z
+SUMMARY:TOO MUCH CHAMPANGE 75% OFF SALE
+LOCATION:1304 Leander Dr Ste 630\, Leander\, TX 78641
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and antiques.\nHours:
+  10 AM – 3 PM (Saturday\, January 2\, local to Austin).\nRun by Next Ch
+ apter Co. Estate Sales.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TX/Leander/78641/5162631\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/9fe791557f237891/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9fe791557f237891/
+END:VEVENT
+END:VCALENDAR

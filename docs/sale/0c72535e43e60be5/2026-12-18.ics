@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0c72535e43e60be5-2026-12-18@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261218T153000Z
 DTEND:20261218T200000Z
 SUMMARY:Chandler Sale by Magnolia
 LOCATION:5711 W Del Rio\, Chandler\, AZ 85226
-DESCRIPTION:Tools\, furniture\, vinyl & records\, kitchen and clothing.\nH
- ours: 8:30 AM – 1 PM (Friday\, December 18\, local to Phoenix).\nRun by
-  Magnolia Estate Sales LLC..\nOriginal listing (EstateSales.net): https:/
- /www.estatesales.net/AZ/Chandler/85226/5194989\nSale page on The Dig: htt
- ps://rheinze08.github.io/the-dig-web/sale/0c72535e43e60be5/\nConfirm the 
- address and hours on the original listing before you travel.
+DESCRIPTION:A footed fruit bowl sits on a dark dining table. Four rolling 
+ chairs surround a lighter eight-sided table.\nHours: 8:30 AM – 1 PM (Fr
+ iday\, December 18\, local to Phoenix).\nRun by Magnolia Estate Sales LLC
+ ..\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Ch
+ andler/85226/5194989\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/0c72535e43e60be5/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0c72535e43e60be5/
 END:VEVENT
 END:VCALENDAR

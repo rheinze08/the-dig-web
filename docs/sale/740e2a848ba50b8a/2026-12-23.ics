@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:740e2a848ba50b8a-2026-12-23@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:High End Designer Home Full of Must See Treasures
+LOCATION:Atlanta\, GA 30338 (Address releases Sunday 9:00 AM)
+DESCRIPTION:A black Mason & Hamlin grand piano and bench\, a plaid armchai
+ r\, a brown sofa and a desk with a lamp.\nHours: Opens 10 AM (Wednesday\,
+  December 23\, local to Atlanta).\nRun by Dunwoody Estate Treasures.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/3
+ 0338/5193297\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/740e2a848ba50b8a/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/740e2a848ba50b8a/
+END:VEVENT
+END:VCALENDAR

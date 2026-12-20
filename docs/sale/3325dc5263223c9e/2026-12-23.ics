@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3325dc5263223c9e-2026-12-23@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20261223T140000Z
+DTEND:20261223T180000Z
+SUMMARY:WONDERFUL WEDNESDAY VINTAGE SALE! ( MORE PICS TODAY)
+LOCATION:Decatur\, GA 30032 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, clothing and art.\nHours: 9 AM – 1 PM 
+ (Wednesday\, December 23\, local to Atlanta).\nRun by Blue Dot Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/D
+ ecatur/30032/5196027\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/3325dc5263223c9e/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3325dc5263223c9e/
+END:VEVENT
+END:VCALENDAR

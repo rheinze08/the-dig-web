@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:431e1a62f8cd9b82-2026-12-19@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20261219T150000Z
+DTEND:20261219T210000Z
+SUMMARY:Designer Home Furnishings & Estate Sale – Serena & Lily\, Lulu &
+  Georgia & More!
+LOCATION:2806 Atwood Rd NE\, Atlanta\, GA 30305
+DESCRIPTION:Furniture and kitchen.\nHours: 10 AM – 4 PM (Saturday\, Dece
+ mber 19\, local to Atlanta).\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/GA/Atlanta/30305/5195898\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/431e1a62f8cd9b82/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/431e1a62f8cd9b82/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ab18109a9203acaf-2026-12-20@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20261220T170000Z
 DTEND:20261220T210000Z
 SUMMARY:This sale is in Tarrytown! This Saturday and Sunday!
 LOCATION:2415 Griswold\, Austin\, TX 78703
-DESCRIPTION:Furniture\, clothing and electronics.\nHours: 11 AM – 3 PM (
- Sunday\, December 20\, local to Austin).\nRun by Estate Services of Austi
- n.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/Au
- stin/78703/5191797\nSale page on The Dig: https://rheinze08.github.io/the
- -dig-web/sale/ab18109a9203acaf/\nConfirm the address and hours on the ori
- ginal listing before you travel.
+DESCRIPTION:A closet holds a plaid shirt and striped tops. A lamp with a p
+ leated shade sits on a red table.\nHours: 11 AM – 3 PM (Sunday\, Decemb
+ er 20\, local to Austin).\nRun by Estate Services of Austin.\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TX/Austin/78703/5191
+ 797\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a
+ b18109a9203acaf/\nConfirm the address and hours on the original listing b
+ efore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/ab18109a9203acaf/
 END:VEVENT
 END:VCALENDAR

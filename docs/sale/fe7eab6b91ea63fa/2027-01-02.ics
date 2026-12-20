@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fe7eab6b91ea63fa-2027-01-02@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20270102T160000Z
 DTEND:20270102T210000Z
 SUMMARY:Feels Like The Most Beautiful Table Ever @ Babcock
 LOCATION:San Antonio\, TX 78240 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, clothing\, books and art.\nHours: 10 AM 
- – 3 PM (Saturday\, January 2\, local to San Antonio).\nRun by Estates B
- y Emilee LLC.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/TX/San-Antonio/78240/5125305\nSale page on The Dig: https://rheinze
- 08.github.io/the-dig-web/sale/fe7eab6b91ea63fa/\nConfirm the address and 
- hours on the original listing before you travel.
+DESCRIPTION:Slat-back chairs surround a long dining table. Framed pictures
+  and books sit on a four-drawer sideboard.\nHours: 10 AM – 3 PM (Saturd
+ ay\, January 2\, local to San Antonio).\nRun by Estates By Emilee LLC.\nO
+ riginal listing (EstateSales.net): https://www.estatesales.net/TX/San-Ant
+ onio/78240/5125305\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/fe7eab6b91ea63fa/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/fe7eab6b91ea63fa/
 END:VEVENT
 END:VCALENDAR

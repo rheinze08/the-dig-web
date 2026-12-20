@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e72b4f299d86c7cd-2027-01-01@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20270101T160000Z
+DTEND:20270101T230000Z
+SUMMARY:Clocks\, Vinyls\, Plates\, Spoon\, Lighters\, Bells\, Ashtray!
+LOCATION:Saginaw\, TX 76179 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, collectibles\, clothing and book
+ s.\nHours: 10 AM – 5 PM (Friday\, January 1\, local to Dallas–Fort Wo
+ rth).\nRun by Christopher Carter Enterprise.\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/Fort-Worth/76179/5187132\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/e72b4f299d86c
+ 7cd/\nConfirm the address and hours on the original listing before you tr
+ avel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e72b4f299d86c7cd/
+END:VEVENT
+END:VCALENDAR

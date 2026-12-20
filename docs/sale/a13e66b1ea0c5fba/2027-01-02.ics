@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a13e66b1ea0c5fba-2027-01-02@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20270102T150000Z
+DTEND:20270102T200000Z
+SUMMARY:FANTASTIC FORT WORTH ESTATE SALE
+LOCATION:Fort Worth\, TX 76137 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 2 PM (Saturday\, January 2\, local to Dallas
+ –Fort Worth).\nRun by Serenade Estate Sales.\nOriginal listing (EstateS
+ ales.net): https://www.estatesales.net/TX/Fort-Worth/76137/5193366\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a13e66b1ea0
+ c5fba/\nConfirm the address and hours on the original listing before you 
+ travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a13e66b1ea0c5fba/
+END:VEVENT
+END:VCALENDAR

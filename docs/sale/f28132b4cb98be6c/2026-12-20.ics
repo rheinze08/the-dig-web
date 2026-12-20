@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f28132b4cb98be6c-2026-12-20@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Estate Sale CleanOut!! $20 fill-a-bag!!
+LOCATION:10th Ave near Laurel Street\, Broomfield\, CO
+DESCRIPTION:Hours: Opens 9 AM (Sunday\, December 20\, local to Denver).\nO
+ riginal listing (Craigslist Denver): https://www.craigslist.org/view/d/br
+ oomfield-estate-sale-cleanout-20-fill/7vBvUL6thBDHyNn82eXqre\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/f28132b4cb98be6c/
+ \nConfirm the address and hours on the original listing before you travel
+ .
+URL:https://rheinze08.github.io/the-dig-web/sale/f28132b4cb98be6c/
+END:VEVENT
+END:VCALENDAR

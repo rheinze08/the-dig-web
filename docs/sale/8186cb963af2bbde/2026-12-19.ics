@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8186cb963af2bbde-2026-12-19@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Estate sale new items every hour
 LOCATION:501 e pegasus dr 85283 near Rural Rd/Guadalupe Rd\, Tempe\, AZ
-DESCRIPTION:Kitchen\, clothing\, art\, electronics and toys & games.\nHour
- s: Hours not listed (Saturday\, December 19\, local to Phoenix).\nOrigina
- l listing (Craigslist Phoenix): https://www.craigslist.org/view/d/tempe-e
- state-sale-new-items-every-hour/vsp6ite1red3mJjFGEhCja\nSale page on The 
- Dig: https://rheinze08.github.io/the-dig-web/sale/8186cb963af2bbde/\nConf
- irm the address and hours on the original listing before you travel.
+DESCRIPTION:Boxes of colorful Christmas ornaments\, Santa and snowman deco
+ rations\, an RC truck\, framed art and an arcade cabinet.\nHours: Hours n
+ ot listed (Saturday\, December 19\, local to Phoenix).\nOriginal listing 
+ (Craigslist Phoenix): https://www.craigslist.org/view/d/tempe-estate-sale
+ -new-items-every-hour/vsp6ite1red3mJjFGEhCja\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/8186cb963af2bbde/\nConfirm the ad
+ dress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8186cb963af2bbde/
 END:VEVENT
 END:VCALENDAR

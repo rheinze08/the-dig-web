@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b113970120a7a093-2027-01-02@rheinze08.github.io
+DTSTAMP:20261220T161852Z
+DTSTART:20270102T160000Z
+DTEND:20270102T200000Z
+SUMMARY:Cave Creek Estate Sale
+LOCATION:Cave Creek\, AZ 85331 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture.\nHours: 9 AM – 1 PM (Saturday\, January 2\, local
+  to Phoenix).\nRun by Fresh Start Estate Sales LLC.\nOriginal listing (Es
+ tateSales.org): https://estatesales.org/estate-sales/az/cave-creek/85331/
+ cave-creek-estate-sale-2478735\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/b113970120a7a093/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b113970120a7a093/
+END:VEVENT
+END:VCALENDAR

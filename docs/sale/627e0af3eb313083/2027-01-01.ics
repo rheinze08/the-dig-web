@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:627e0af3eb313083-2027-01-01@rheinze08.github.io
-DTSTAMP:20261219T160206Z
+DTSTAMP:20261220T161852Z
 DTSTART:20270101T160000Z
 DTEND:20270101T220000Z
 SUMMARY:Littleton Historical Prints and Ephemera\, Art\, SW Decor and More
   Blue Moon Estate Sale
 LOCATION:Littleton\, CO 80120 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and clothing.\nH
- ours: 9 AM – 3 PM (Friday\, January 1\, local to Denver).\nRun by Blue 
- Moon Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
- esales.net/CO/Littleton/80120/5192742\nSale page on The Dig: https://rhei
- nze08.github.io/the-dig-web/sale/627e0af3eb313083/\nConfirm the address a
- nd hours on the original listing before you travel.
+DESCRIPTION:A painted figurine holding smaller figures\, framed purple flo
+ ral art and a Lincoln and Johnson campaign poster.\nHours: 9 AM – 3 PM 
+ (Friday\, January 1\, local to Denver).\nRun by Blue Moon Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/CO/Little
+ ton/80120/5192742\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/627e0af3eb313083/\nConfirm the address and hours on the orig
+ inal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/627e0af3eb313083/
 END:VEVENT
 END:VCALENDAR
