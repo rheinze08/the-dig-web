@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c6c2b1e68a23fece-2027-01-02@rheinze08.github.io
-DTSTAMP:20261220T161852Z
+DTSTAMP:20261221T202626Z
 DTSTART:20270102T150000Z
 DTEND:20270102T200000Z
 SUMMARY:Tumbleweed Estate Sales- Fun& Funky Glendale sale
 LOCATION:Glendale\, AZ 85303 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture\, art and patio furniture.\nHours: 8 AM – 1 PM (Sa
- turday\, January 2\, local to Phoenix).\nRun by Tumbleweed Estate Sales.\
- nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Glend
- ale/85303/5168985\nSale page on The Dig: https://rheinze08.github.io/the-
- dig-web/sale/c6c2b1e68a23fece/\nConfirm the address and hours on the orig
- inal listing before you travel.
+DESCRIPTION:Kitchen wall decor includes a red oval clock\, an oversized fo
+ rk and spoon\, a rooster sign and a framed pork cuts chart.\nHours: 8 AM 
+ – 1 PM (Saturday\, January 2\, local to Phoenix).\nRun by Tumbleweed Es
+ tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/AZ/Glendale/85303/5168985\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/c6c2b1e68a23fece/\nConfirm the address and hours
+  on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c6c2b1e68a23fece/
 END:VEVENT
 END:VCALENDAR

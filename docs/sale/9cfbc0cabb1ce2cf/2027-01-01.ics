@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9cfbc0cabb1ce2cf-2027-01-01@rheinze08.github.io
+DTSTAMP:20261221T202626Z
+DTSTART:20270101T150000Z
+DTEND:20270101T190000Z
+SUMMARY:4 DAYS OF CRAZY NEW YEAR'S MADNESS! MASSIVE SALE!
+LOCATION:Sun City West\, AZ 85375 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 8 AM – 12 PM (Friday\, January 1\, local to Phoenix).\nRun by Fab Fi
+ nds Moving & Estate Sales.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/AZ/Sun-City-West/85375/5187636\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/9cfbc0cabb1ce2cf/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/9cfbc0cabb1ce2cf/
+END:VEVENT
+END:VCALENDAR

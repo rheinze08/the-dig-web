@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14939fc200698f07-2026-12-31@rheinze08.github.io
+DTSTAMP:20261221T202626Z
+DTSTART:20261231T170000Z
+DTEND:20261231T210000Z
+SUMMARY:We can’t have a sale…so\, By-appointment-only in North Dallas 
+ Mansion!
+LOCATION:Dallas\, TX 75252 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Hours: 11 AM – 3 PM (Thursday\, December 31\, local to Dalla
+ s–Fort Worth).\nRun by Robert Bilberry Estate Sales.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/TX/Dallas/75252/5196504\nS
+ ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/14939fc
+ 200698f07/\nConfirm the address and hours on the original listing before 
+ you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/14939fc200698f07/
+END:VEVENT
+END:VCALENDAR

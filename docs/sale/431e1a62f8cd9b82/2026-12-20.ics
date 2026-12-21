@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:431e1a62f8cd9b82-2026-12-20@rheinze08.github.io
-DTSTAMP:20261220T161852Z
+DTSTAMP:20261221T202626Z
 DTSTART:20261220T150000Z
 DTEND:20261220T210000Z
 SUMMARY:Designer Home Furnishings & Estate Sale – Serena & Lily\, Lulu &
   Georgia & More!
 LOCATION:2806 Atwood Rd NE\, Atlanta\, GA 30305
-DESCRIPTION:Furniture and kitchen.\nHours: 10 AM – 4 PM (Sunday\, Decemb
- er 20\, local to Atlanta).\nOriginal listing (EstateSales.net): https://w
- ww.estatesales.net/GA/Atlanta/30305/5195898\nSale page on The Dig: https:
- //rheinze08.github.io/the-dig-web/sale/431e1a62f8cd9b82/\nConfirm the add
- ress and hours on the original listing before you travel.
+DESCRIPTION:A white skirted sofa with tasseled pillows\, a three-drawer co
+ nsole table and a dresser with ring pulls.\nHours: 10 AM – 4 PM (Sunday
+ \, December 20\, local to Atlanta).\nOriginal listing (EstateSales.net): 
+ https://www.estatesales.net/GA/Atlanta/30305/5195898\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/431e1a62f8cd9b82/\nConfir
+ m the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/431e1a62f8cd9b82/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80344e37de6b2b25-2026-12-24@rheinze08.github.io
+DTSTAMP:20261221T202626Z
+DTSTART:20261224T190000Z
+DTEND:20261225T010000Z
+SUMMARY:HUGE WHOLE HOUSE MOVING SALE – EVERYTHING MUST GO!
+LOCATION:810 Glen Hollow Dr\, Garland\, TX 75044
+DESCRIPTION:A reclining sofa has a fold-down tray with cup holders. Bedroo
+ m furniture includes a canopy bed and mirrored dressers.\nHours: 1 PM –
+  7 PM (Thursday\, December 24\, local to Dallas–Fort Worth).\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/TX/Garland/75044/5
+ 192784\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/80344e37de6b2b25/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/80344e37de6b2b25/
+END:VEVENT
+END:VCALENDAR

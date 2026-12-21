@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eafce9e523813648-2026-12-22@rheinze08.github.io
+DTSTAMP:20261221T202626Z
+DTSTART:20261222T220000Z
+DTEND:20261223T010000Z
+SUMMARY:FREE ESTATE SALE DAY – EVERYTHING MUST GO!
+LOCATION:Centennial\, CO 80112 (Address releases Monday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, vehicles and kitchen.\nHo
+ urs: 3 PM – 6 PM (Tuesday\, December 22\, local to Denver).\nRun by Nex
+ t Chapter Estate Sales LLC.\nOriginal listing (EstateSales.net): https://
+ www.estatesales.net/CO/Englewood/80112/5196408\nSale page on The Dig: htt
+ ps://rheinze08.github.io/the-dig-web/sale/eafce9e523813648/\nConfirm the 
+ address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/eafce9e523813648/
+END:VEVENT
+END:VCALENDAR

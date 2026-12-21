@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3a13a57c96f1a4cc-2026-12-18@rheinze08.github.io
-DTSTAMP:20261220T161852Z
+DTSTAMP:20261221T202626Z
 DTSTART:20261218T150000Z
 DTEND:20261218T230000Z
 SUMMARY:Everything Must go!!
@@ -13,10 +13,10 @@ LOCATION:307 Chasemore lane\, Arlington\, TX 76018
 DESCRIPTION:A Whirlpool dryer and Samsung top-loading washer\, a bicycle\,
   a folding ladder and a chest topped with teddy bears.\nHours: 9 AM – 5
   PM (Friday\, December 18\, local to Dallas–Fort Worth).\nRun by Triguy
- treasures.\nOriginal listing (EstateSales.org): https://estatesales.org/e
- state-sales/tx/arlington/76018/everything-must-go-2478815\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/\nC
- onfirm the address and hours on the original listing before you travel.
+ treasures.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/Arlington/76018/5194815\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/3a13a57c96f1a4cc/\nConfirm the address and hours
+  on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3a13a57c96f1a4cc/
 END:VEVENT
 END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3c6026e74de39c83-2027-01-02@rheinze08.github.io
-DTSTAMP:20261220T161852Z
+DTSTAMP:20261221T202626Z
 DTSTART:20270102T160000Z
 DTEND:20270102T200000Z
 SUMMARY:Cave Creek Estate Sale
 LOCATION:Cave Creek\, AZ 85331 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
- .\nHours: 9 AM – 1 PM (Saturday\, January 2\, local to Phoenix).\nRun b
- y Fresh Start Estate Sales.\nOriginal listing (EstateSales.net): https://
- www.estatesales.net/AZ/Cave-Creek/85331/5167224\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/3c6026e74de39c83/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:A tall corner cabinet\, elephant bookends\, cameras\, binocula
+ rs and a green cabbage tureen with a platter.\nHours: 9 AM – 1 PM (Satu
+ rday\, January 2\, local to Phoenix).\nRun by Fresh Start Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/AZ/Cave-C
+ reek/85331/5167224\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/3c6026e74de39c83/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/3c6026e74de39c83/
 END:VEVENT
 END:VCALENDAR

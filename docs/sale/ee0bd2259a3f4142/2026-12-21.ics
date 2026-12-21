@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee0bd2259a3f4142-2026-12-21@rheinze08.github.io
+DTSTAMP:20261221T202626Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Estate sale everything for sale garland eastern shores
+LOCATION:Garland\, TX (Address releases Saturday 9:00 AM)
+DESCRIPTION:Tools\, kitchen\, clothing\, electronics and toys & games.\nHo
+ urs: Hours not listed (Monday\, December 21\, local to Dallas–Fort Wort
+ h).\nOriginal listing (Craigslist Dallas / Fort Worth): https://www.craig
+ slist.org/view/d/garland-estate-sale-everything-for-sale/jwamr8qHTBRE7Ppu
+ FErLea\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/ee0bd2259a3f4142/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ee0bd2259a3f4142/
+END:VEVENT
+END:VCALENDAR
