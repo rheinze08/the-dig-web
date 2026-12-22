@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb9191bedee19f9c-2026-12-26@rheinze08.github.io
+DTSTAMP:20261222T114139Z
+DTSTART:20261226T150000Z
+DTEND:20261226T210000Z
+SUMMARY:One-Day Glendale Estate Sale – Jewelry\, Furniture\, Collectible
+ s\, Holiday Décor & More
+LOCATION:6374 W Firebird Dr\, Glendale\, AZ 85308
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 8 AM – 2 PM (Saturday\, December 26\, local to Phoenix).\nRun by L
+ inden Estate Sales.\nOriginal listing (Craigslist Phoenix): https://www.c
+ raigslist.org/view/d/glendale-glendale-estate-sale-jewelry/sVTUXSdktcbPZS
+ gAu3kYPi\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/cb9191bedee19f9c/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/cb9191bedee19f9c/
+END:VEVENT
+END:VCALENDAR
