@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d962063c862adefa-2026-12-23@rheinze08.github.io
+DTSTAMP:20261223T114206Z
+DTSTART:20261223T160000Z
+DTEND:20261224T010000Z
+SUMMARY:Estate sale 61 yrs 50% off Wednesday cember 23rd .9 to 6 make offe
+ rs
+LOCATION:51st ave. . near Komatke lane\, Laveen\, AZ
+DESCRIPTION:Collectibles\, vehicles\, kitchen\, toys & games and antiques.
+ \nHours: 9 AM – 6 PM (Wednesday\, December 23\, local to Phoenix).\nOri
+ ginal listing (Craigslist Phoenix): https://www.craigslist.org/view/d/lav
+ een-estate-sale-61-yrs-50-off/nMkJymcHKeF3iPFGS2USYG\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/d962063c862adefa/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d962063c862adefa/
+END:VEVENT
+END:VCALENDAR

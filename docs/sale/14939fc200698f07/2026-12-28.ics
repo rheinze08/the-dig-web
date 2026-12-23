@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:14939fc200698f07-2026-12-28@rheinze08.github.io
-DTSTAMP:20261222T114139Z
+DTSTAMP:20261223T114206Z
 DTSTART:20261228T170000Z
 DTEND:20261228T210000Z
 SUMMARY:We can’t have a sale…so\, By-appointment-only in North Dallas 
  Mansion!
 LOCATION:Dallas\, TX 75252 (Address releases Sunday 9:00 AM)
-DESCRIPTION:Hours: 11 AM – 3 PM (Monday\, December 28\, local to Dallas
- –Fort Worth).\nRun by Robert Bilberry Estate Sales.\nOriginal listing (
- EstateSales.net): https://www.estatesales.net/TX/Dallas/75252/5196504\nSa
- le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/14939fc2
- 00698f07/\nConfirm the address and hours on the original listing before y
- ou travel.
+DESCRIPTION:An oval coffee table sits between two green chaise lounges. Ot
+ her pieces include a secretary desk and a floor mirror.\nHours: 11 AM –
+  3 PM (Monday\, December 28\, local to Dallas–Fort Worth).\nRun by Robe
+ rt Bilberry Estate Sales.\nOriginal listing (EstateSales.net): https://ww
+ w.estatesales.net/TX/Dallas/75252/5196504\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/14939fc200698f07/\nConfirm the addre
+ ss and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/14939fc200698f07/
 END:VEVENT
 END:VCALENDAR

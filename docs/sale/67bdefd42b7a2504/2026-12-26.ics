@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67bdefd42b7a2504-2026-12-26@rheinze08.github.io
+DTSTAMP:20261223T114206Z
+DTSTART:20261226T150000Z
+DTEND:20261226T220000Z
+SUMMARY:85% off Estate Sale Saturday!
+LOCATION:Bedford\, TX 76021 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 9 AM – 4 PM (Saturday\, December 26\, local to Dallas–Fort Worth).
+ \nRun by L & L Estate Liquidation Dfw.\nOriginal listing (EstateSales.net
+ ): https://www.estatesales.net/TX/Bedford/76021/5197605\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/67bdefd42b7a2504/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/67bdefd42b7a2504/
+END:VEVENT
+END:VCALENDAR

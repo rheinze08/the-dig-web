@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0cdfda31c5105b4b-2026-12-30@rheinze08.github.io
+DTSTAMP:20261223T114206Z
+DTSTART:20261230T140000Z
+DTEND:20261230T210000Z
+SUMMARY:With Loving Cate Estate Liquidators
+LOCATION:Sun City\, AZ 85373 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
+ s: 7 AM – 2 PM (Wednesday\, December 30\, local to Phoenix).\nRun by Wi
+ th Loving Care Estate Liquidators.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/AZ/Sun-City/85373/5119932\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/0cdfda31c5105b4b/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0cdfda31c5105b4b/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:617dc4a860bdab5b-2027-01-01@rheinze08.github.io
+DTSTAMP:20261223T114206Z
+DTSTART:20270101T150000Z
+DTEND:20270101T220000Z
+SUMMARY:Ring it in\, in Richardson
+LOCATION:Richardson\, TX 75082 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, books and electronics.\nHours
+ : 9 AM – 4 PM (Friday\, January 1\, local to Dallas–Fort Worth).\nRun
+  by Chickadee Lane Estate And Moving Sales\, LLC.\nOriginal listing (Esta
+ teSales.org): https://estatesales.org/estate-sales/tx/richardson/75082/ri
+ ng-it-in-in-richardson-2479131\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/617dc4a860bdab5b/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/617dc4a860bdab5b/
+END:VEVENT
+END:VCALENDAR
