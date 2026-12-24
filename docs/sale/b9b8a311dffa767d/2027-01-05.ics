@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b9b8a311dffa767d-2027-01-05@rheinze08.github.io
+DTSTAMP:20261224T114137Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:High End Designer Home Full of Must See Treasures
+LOCATION:Atlanta\, GA 30338 (Address releases Monday 9:00 AM)
+DESCRIPTION:Furniture\, vehicles\, antiques\, mirrors and pianos.\nHours: 
+ Opens 12:30 PM (Tuesday\, January 5\, local to Atlanta).\nRun by Dunwoody
+  Estate Treasures.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/GA/Atlanta/30338/5198010\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/b9b8a311dffa767d/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b9b8a311dffa767d/
+END:VEVENT
+END:VCALENDAR

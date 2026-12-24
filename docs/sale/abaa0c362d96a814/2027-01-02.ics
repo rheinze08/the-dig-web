@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abaa0c362d96a814-2027-01-02@rheinze08.github.io
+DTSTAMP:20261224T114137Z
+DTSTART:20270102T150000Z
+DTEND:20270102T210000Z
+SUMMARY:Christmas - Crafts - Collectables Galore
+LOCATION:Austin\, TX 78759 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, toys & games and antique
+ s.\nHours: 9 AM – 3 PM (Saturday\, January 2\, local to Austin).\nRun b
+ y Freedom Estate Services.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/Austin/78759/5198127\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/abaa0c362d96a814/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/abaa0c362d96a814/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:575d497f43d9275a-2027-01-05@rheinze08.github.io
+DTSTAMP:20261224T114137Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Estate sale - same family for over 50 years\, variety of treasures
+LOCATION:Austin\, TX (Address releases Monday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : Hours not listed (Tuesday\, January 5\, local to Austin).\nOriginal lis
+ ting (Craigslist Austin): https://www.craigslist.org/view/d/austin-estate
+ -sale-same-family-for-over/hoYrikYH8D6ZsgPzZ9jZid\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/575d497f43d9275a/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/575d497f43d9275a/
+END:VEVENT
+END:VCALENDAR

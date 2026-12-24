@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c420261a757b5f53-2027-01-02@rheinze08.github.io
-DTSTAMP:20261223T114206Z
+DTSTAMP:20261224T114137Z
 DTSTART:20270102T150000Z
 DTEND:20270102T210000Z
 SUMMARY:A Signature WPF January Event
 LOCATION:Dallas\, TX 75207 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
- urs: 9 AM – 3 PM (Saturday\, January 2\, local to Dallas–Fort Worth).
- \nRun by When Pigs Fly Estate\, Consignment & Auctions.\nOriginal listing
-  (EstateSales.net): https://www.estatesales.net/TX/Dallas/75207/5165568\n
- Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c42026
- 1a757b5f53/\nConfirm the address and hours on the original listing before
-  you travel.
+DESCRIPTION:Orange vases have raised faces\, and two shallow bowls feature
+  fish and a coiled snake.\nHours: 9 AM – 3 PM (Saturday\, January 2\, l
+ ocal to Dallas–Fort Worth).\nRun by When Pigs Fly Estate\, Consignment 
+ & Auctions.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Dallas/75207/5165568\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/c420261a757b5f53/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c420261a757b5f53/
 END:VEVENT
 END:VCALENDAR

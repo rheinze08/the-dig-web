@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:351a44428c526766-2026-12-24@rheinze08.github.io
-DTSTAMP:20261223T114206Z
+DTSTAMP:20261224T114137Z
 DTSTART:20261224T150000Z
 DTEND:20261224T200000Z
 SUMMARY:Holiday Warehouse Estate Sale Blowout!
 LOCATION:1301 Custer #706 (Directly behind the Tee Time Bar Plano and Kiri
  n Court Chinese Restaurant Plano)\, Plano\, TX 75075
-DESCRIPTION:Hours: 9 AM – 2 PM (Thursday\, December 24\, local to Dallas
- –Fort Worth).\nRun by Crush Estate Sales.\nOriginal listing (EstateSale
- s.net): https://www.estatesales.net/TX/Plano/75075/5197530\nSale page on 
- The Dig: https://rheinze08.github.io/the-dig-web/sale/351a44428c526766/\n
- Confirm the address and hours on the original listing before you travel.
+DESCRIPTION:Stuffed bears sit on a tan sofa. Elephant figurines line a cab
+ inet in front of racks of high heels.\nHours: 9 AM – 2 PM (Thursday\, D
+ ecember 24\, local to Dallas–Fort Worth).\nRun by Crush Estate Sales.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Plano/
+ 75075/5197530\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/351a44428c526766/\nConfirm the address and hours on the original
+  listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/351a44428c526766/
 END:VEVENT
 END:VCALENDAR

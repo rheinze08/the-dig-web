@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f3a99d3e14483a80-2027-01-02@rheinze08.github.io
-DTSTAMP:20261223T114206Z
+DTSTAMP:20261224T114137Z
 DTSTART:20270102T150000Z
 DTEND:20270102T220000Z
 SUMMARY:Last Call Y'all - New Year's Style!
 LOCATION:Plano\, TX 75093 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and art.\nHours: 
- 9 AM – 4 PM (Saturday\, January 2\, local to Dallas–Fort Worth).\nRun
-  by Chickadee Lane Estate And Moving Sales\, LLC.\nOriginal listing (Esta
- teSales.org): https://estatesales.org/estate-sales/tx/plano/75093/last-ca
- ll-yall-new-years-2479132\nSale page on The Dig: https://rheinze08.github
- .io/the-dig-web/sale/f3a99d3e14483a80/\nConfirm the address and hours on 
- the original listing before you travel.
+DESCRIPTION:A wagon wheel leans against a side table. Red goblets and hear
+ t-shaped dishes cover a dining table.\nHours: 9 AM – 4 PM (Saturday\, J
+ anuary 2\, local to Dallas–Fort Worth).\nRun by Chickadee Lane Estate A
+ nd Moving Sales\, LLC.\nOriginal listing (EstateSales.org): https://estat
+ esales.org/estate-sales/tx/plano/75093/last-call-yall-new-years-2479132\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f3a99d
+ 3e14483a80/\nConfirm the address and hours on the original listing before
+  you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f3a99d3e14483a80/
 END:VEVENT
 END:VCALENDAR

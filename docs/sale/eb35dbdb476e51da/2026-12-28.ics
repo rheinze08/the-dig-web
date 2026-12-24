@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb35dbdb476e51da-2026-12-28@rheinze08.github.io
+DTSTAMP:20261224T114137Z
+DTSTART:20261228T153000Z
+DTEND:20261228T220000Z
+SUMMARY:Just Marked Down: Tons of Furniture\, Bikes\, Signed Swatch Collec
+ tions and More!
+LOCATION:Peachtree Corners\, GA 30092 (Address releases Sunday 9:00 AM)
+DESCRIPTION:A sleigh bed and nightstands\, a curved-front dresser\, a two-
+ door sideboard and a gray armchair.\nHours: 10:30 AM – 5 PM (Monday\, D
+ ecember 28\, local to Atlanta).\nRun by Dunwoody Estate Treasures.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/GA/Peachtree-C
+ orners/30092/5195856\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/eb35dbdb476e51da/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/eb35dbdb476e51da/
+END:VEVENT
+END:VCALENDAR

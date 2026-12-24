@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:83a477d9891bfb32-2026-12-27@rheinze08.github.io
+DTSTAMP:20261224T114137Z
+DTSTART:20261227T150000Z
+DTEND:20261227T200000Z
+SUMMARY:50% Off Riverdale Estate Sale! TOOLS & More Tools\, Vintage\, Anti
+ ques\, LPs\, Music & More!!
+LOCATION:1333 King Road\, Riverdale\, GA 30296
+DESCRIPTION:A dresser with an arched mirror\, a bookcase with lower doors 
+ and a nightstand with a shaded lamp furnish the bedroom.\nHours: 10 AM 
+ – 3 PM (Sunday\, December 27\, local to Atlanta).\nRun by Estate Sale S
+ olutions LLC.\nOriginal listing (EstateSales.org): https://estatesales.or
+ g/estate-sales/ga/riverdale/30296/50-off-appliances-art-furniture-2478680
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/83a4
+ 77d9891bfb32/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/83a477d9891bfb32/
+END:VEVENT
+END:VCALENDAR

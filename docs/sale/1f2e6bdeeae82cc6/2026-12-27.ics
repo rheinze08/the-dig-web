@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1f2e6bdeeae82cc6-2026-12-27@rheinze08.github.io
+DTSTAMP:20261224T114137Z
+DTSTART:20261227T143000Z
+DTEND:20261227T203000Z
+SUMMARY:50% Off Persian Rugs\, Marble Topped Furniture
+LOCATION:Fort Worth\, TX 76112 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture and rugs.\nHours: 8:30 AM – 2:30 PM (Sunday\, Dece
+ mber 27\, local to Dallas–Fort Worth).\nRun by Dixie Chatham.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/TX/Fort-Worth/761
+ 12/5197203\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/1f2e6bdeeae82cc6/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1f2e6bdeeae82cc6/
+END:VEVENT
+END:VCALENDAR
