@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eedd379d82cb948d-2027-01-07@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270107T150000Z
+DTEND:20270107T220000Z
+SUMMARY:VINTAGE ASIAN WORLD TRAVELERS TREASURES FURNITURE ESTATE SALE BY A
+ LAMO AZTEK ESTATE SALES DFW
+LOCATION:Richardson\, TX 75081 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and books.\nHours: 9 AM
+  – 4 PM (Thursday\, January 7\, local to Dallas–Fort Worth).\nRun by 
+ Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): https://es
+ tatesales.org/estate-sales/tx/richardson/75081/vintage-asian-world-travel
+ ers-treasures-2477548\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/eedd379d82cb948d/\nConfirm the address and hours on the 
+ original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/eedd379d82cb948d/
+END:VEVENT
+END:VCALENDAR

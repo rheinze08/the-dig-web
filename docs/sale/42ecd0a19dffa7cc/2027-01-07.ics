@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42ecd0a19dffa7cc-2027-01-07@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270107T150000Z
+DTEND:20270107T220000Z
+SUMMARY:Maple Street Estate Sales: Johns Creek Estate Sale - Vintage Toys
+LOCATION:Alpharetta\, GA 30022 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and books.\nHour
+ s: 10 AM – 5 PM (Thursday\, January 7\, local to Atlanta).\nRun by Mapl
+ e Street Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/GA/Alpharetta/30022/5176749\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/42ecd0a19dffa7cc/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/42ecd0a19dffa7cc/
+END:VEVENT
+END:VCALENDAR

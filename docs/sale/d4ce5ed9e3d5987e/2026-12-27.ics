@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4ce5ed9e3d5987e-2026-12-27@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20261227T160000Z
+DTEND:20261227T210000Z
+SUMMARY:Blow Out- The Hills
+LOCATION:Austin\, TX 78738 (Address releases Saturday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Sunday\, December 27\, local to Austin)
+ .\nRun by Bartolini Estate Sales Texas.\nOriginal listing (EstateSales.ne
+ t): https://www.estatesales.net/TX/Austin/78738/5198343\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/d4ce5ed9e3d5987e/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d4ce5ed9e3d5987e/
+END:VEVENT
+END:VCALENDAR

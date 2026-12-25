@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff04479d41666ed5-2027-01-02@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270102T160000Z
+DTEND:20270102T220000Z
+SUMMARY:The AVENGERS MOVIE SUCKED\, BUT THIS ESTATE SALE WON’T! FIRST SA
+ LE OF THE YEAR!
+LOCATION:Austin\, TX 78737 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles and art.\nHours: 10 AM – 4 PM (Satu
+ rday\, January 2\, local to Austin).\nRun by My Estate To Liquidate.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/Austin/78
+ 737/5198439\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/ff04479d41666ed5/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ff04479d41666ed5/
+END:VEVENT
+END:VCALENDAR

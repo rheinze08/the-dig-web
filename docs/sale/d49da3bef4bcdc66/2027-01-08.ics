@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d49da3bef4bcdc66-2027-01-08@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270108T150000Z
+DTEND:20270108T210000Z
+SUMMARY:A Crafter’s Dream & Treasure Hunter’s Paradise in Round Rock
+LOCATION:Round Rock\, TX 78681 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, books and art.\nHours: 9 
+ AM – 3 PM (Friday\, January 8\, local to Austin).\nRun by Heirloom Harv
+ esters.\nOriginal listing (EstateSales.net): https://www.estatesales.net/
+ TX/Round-Rock/78681/5197212\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/d49da3bef4bcdc66/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d49da3bef4bcdc66/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:427d86ca5a14579c-2027-01-09@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270109T150000Z
+DTEND:20270109T200000Z
+SUMMARY:TNT in Richardson
+LOCATION:Richardson\, TX 75080 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, clothing\, art and electronics.\nHours: 9 AM
+  – 2 PM (Saturday\, January 9\, local to Dallas–Fort Worth).\nRun by 
+ TNT Estate Sale Services.\nOriginal listing (EstateSales.net): https://ww
+ w.estatesales.net/TX/Richardson/75080/5194944\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/427d86ca5a14579c/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/427d86ca5a14579c/
+END:VEVENT
+END:VCALENDAR

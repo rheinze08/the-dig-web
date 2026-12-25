@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b9b8a311dffa767d-2027-01-06@rheinze08.github.io
-DTSTAMP:20261224T114137Z
+DTSTAMP:20261225T114208Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:High End Designer Home Full of Must See Treasures
 LOCATION:Atlanta\, GA 30338 (Address releases Monday 9:00 AM)
-DESCRIPTION:Furniture\, vehicles\, antiques\, mirrors and pianos.\nHours: 
- Opens 3 PM (Wednesday\, January 6\, local to Atlanta).\nRun by Dunwoody E
- state Treasures.\nOriginal listing (EstateSales.net): https://www.estates
- ales.net/GA/Atlanta/30338/5198010\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/b9b8a311dffa767d/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:Photos show a black Mason & Hamlin grand piano and bench\, two
+  desks\, a brown sofa and a plaid armchair.\nHours: Opens 3 PM (Wednesday
+ \, January 6\, local to Atlanta).\nRun by Dunwoody Estate Treasures.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/3
+ 0338/5198010\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/b9b8a311dffa767d/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/b9b8a311dffa767d/
 END:VEVENT
 END:VCALENDAR

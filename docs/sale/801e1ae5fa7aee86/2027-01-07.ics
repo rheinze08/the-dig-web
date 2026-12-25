@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:801e1ae5fa7aee86-2027-01-07@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270107T150000Z
+DTEND:20270107T210000Z
+SUMMARY:Spectacular Sandy Springs Estate Sale – Exceptional Finds!
+LOCATION:Atlanta\, GA 30327 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, art and toys & games.\nHours:
+  10 AM – 4 PM (Thursday\, January 7\, local to Atlanta).\nRun by Powers
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/GA/Atlanta/30327/5197479\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/801e1ae5fa7aee86/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/801e1ae5fa7aee86/
+END:VEVENT
+END:VCALENDAR

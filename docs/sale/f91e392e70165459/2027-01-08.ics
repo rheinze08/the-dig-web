@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f91e392e70165459-2027-01-08@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270108T150000Z
+DTEND:20270108T220000Z
+SUMMARY:RESTORATION HARDWARE POTTERY BARN DREAMS ELEGANCE ESTATE SALE BY A
+ LAMO AZTEK ESTATE SALES DFW
+LOCATION:Dallas\, TX 75231 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, books and art.\nHours: 9 AM – 
+ 4 PM (Friday\, January 8\, local to Dallas–Fort Worth).\nRun by Alamo A
+ ztek Estate Sales.\nOriginal listing (EstateSales.org): https://estatesal
+ es.org/estate-sales/tx/dallas/75231/restoration-hardware-pottery-barn-fur
+ niture-2479052\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/f91e392e70165459/\nConfirm the address and hours on the origina
+ l listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f91e392e70165459/
+END:VEVENT
+END:VCALENDAR

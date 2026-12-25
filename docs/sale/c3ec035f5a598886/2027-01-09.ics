@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c3ec035f5a598886-2027-01-09@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270109T160000Z
+DTEND:20270109T200000Z
+SUMMARY:Large home in Sun City\, everything must go!
+LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
+ s: 9 AM – 1 PM (Saturday\, January 9\, local to Phoenix).\nRun by Settl
+ e Simply.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/AZ/Sun-City/85351/5183421\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/c3ec035f5a598886/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c3ec035f5a598886/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3595725e3badd11e-2027-01-01@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270101T150000Z
+DTEND:20270101T210000Z
+SUMMARY:***AGELESS ESTATE SALE IN AVONDALE***
+LOCATION:Avondale\, AZ 85323 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture.\nHours: 8 AM – 2 PM (Friday\, January 1\, local t
+ o Phoenix).\nRun by Anderson Family Estate Sales & Services\, LLC.\nOrigi
+ nal listing (EstateSales.org): https://estatesales.org/estate-sales/az/av
+ ondale/85323/ageless-estate-sale-in-avondale-2479324\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/3595725e3badd11e/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3595725e3badd11e/
+END:VEVENT
+END:VCALENDAR

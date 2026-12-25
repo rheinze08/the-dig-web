@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c38ae006fed127bb-2026-12-26@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20261226T160000Z
+DTEND:20261226T220000Z
+SUMMARY:EPOCA ESTATE SALES AFTER XMAS!
+LOCATION:5100 Thurston Rd. River Oaks\, Texas\, 76114\, Fort Worth\, TX 76
+ 114
+DESCRIPTION:Furniture\, jewelry\, collectibles and antiques.\nHours: 10 AM
+  – 4 PM (Saturday\, December 26\, local to Dallas–Fort Worth).\nRun b
+ y Epoca Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/TX/Fort-Worth/76114/5198448\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/c38ae006fed127bb/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c38ae006fed127bb/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:61c736ab35331a8d-2027-01-08@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270108T160000Z
+DTEND:20270108T200000Z
+SUMMARY:Grasons of Nashville - Fabulous Whole Home Estate Sale in Franklin
+ !
+LOCATION:Franklin\, TN 37067 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, clothing\, art and rugs.\nHours: 10 AM –
+  2 PM (Friday\, January 8\, local to Nashville).\nRun by Grasons Of Nashv
+ ille\, TN.\nOriginal listing (EstateSales.org): https://estatesales.org/e
+ state-sales/tn/franklin/37067/grasons-of-nashville-fabulous-whole-2476195
+ \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/61c7
+ 36ab35331a8d/\nConfirm the address and hours on the original listing befo
+ re you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/61c736ab35331a8d/
+END:VEVENT
+END:VCALENDAR

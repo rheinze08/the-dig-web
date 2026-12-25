@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bb0e324b75e2a3c7-2026-12-26@rheinze08.github.io
-DTSTAMP:20261224T114137Z
+DTSTAMP:20261225T114208Z
 DTSTART:20261226T160000Z
 DTEND:20261226T210000Z
 SUMMARY:LUXURY COLLEYVILLE ESTATE SALE
 LOCATION:Colleyville\, TX 76034 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
- : 10 AM – 3 PM (Saturday\, December 26\, local to Dallas–Fort Worth).
- \nRun by Dusty Gold Estate Sales.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/TX/Colleyville/76034/5197455\nSale page on The 
- Dig: https://rheinze08.github.io/the-dig-web/sale/bb0e324b75e2a3c7/\nConf
- irm the address and hours on the original listing before you travel.
+DESCRIPTION:Photos show two pairs of white sneakers\, a black bifold walle
+ t and a perfume bottle beside a Cartier Pur Muguet box.\nHours: 10 AM –
+  3 PM (Saturday\, December 26\, local to Dallas–Fort Worth).\nRun by Du
+ sty Gold Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/TX/Colleyville/76034/5197455\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/bb0e324b75e2a3c7/\nConfirm the add
+ ress and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/bb0e324b75e2a3c7/
 END:VEVENT
 END:VCALENDAR

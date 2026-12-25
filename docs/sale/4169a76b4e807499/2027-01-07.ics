@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4169a76b4e807499-2027-01-07@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270107T150000Z
+DTEND:20270107T210000Z
+SUMMARY:Premier Woodstock Estate Sale
+LOCATION:130 Cornerstone Place\, Woodstock\, GA 30188
+DESCRIPTION:Hours: 10 AM – 4 PM (Thursday\, January 7\, local to Atlanta
+ ).\nRun by Estate Sales Over Georgia LLC.\nOriginal listing (EstateSales.
+ net): https://www.estatesales.net/GA/Woodstock/30188/5156028\nSale page o
+ n The Dig: https://rheinze08.github.io/the-dig-web/sale/4169a76b4e807499/
+ \nConfirm the address and hours on the original listing before you travel
+ .
+URL:https://rheinze08.github.io/the-dig-web/sale/4169a76b4e807499/
+END:VEVENT
+END:VCALENDAR

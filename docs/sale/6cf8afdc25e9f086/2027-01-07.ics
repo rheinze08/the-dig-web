@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cf8afdc25e9f086-2027-01-07@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270107T150000Z
+DTEND:20270107T210000Z
+SUMMARY:Brentwood Estate Sale
+LOCATION:Brentwood\, TN 37027 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Thursday\, January 7\, local to Nashvill
+ e).\nRun by Marigold Estate Sales - TN.\nOriginal listing (EstateSales.ne
+ t): https://www.estatesales.net/TN/Brentwood/37027/5195196\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/6cf8afdc25e9f086/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6cf8afdc25e9f086/
+END:VEVENT
+END:VCALENDAR

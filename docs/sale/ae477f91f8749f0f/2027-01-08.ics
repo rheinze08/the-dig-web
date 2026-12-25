@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae477f91f8749f0f-2027-01-08@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270108T170000Z
+DTEND:20270108T220000Z
+SUMMARY:Ring in the New Year with this Lovely Littleton Sale!
+LOCATION:Littleton\, CO 80120 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, vehicles\, kitchen and electronics.
+ \nHours: 10 AM – 3 PM (Friday\, January 8\, local to Denver).\nRun by M
+ eadowlark Estate Services.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/CO/Littleton/80120/5197578\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/ae477f91f8749f0f/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ae477f91f8749f0f/
+END:VEVENT
+END:VCALENDAR

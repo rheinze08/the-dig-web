@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:96e9d3e07dd3966f-2027-01-09@rheinze08.github.io
-DTSTAMP:20261224T114137Z
+DTSTAMP:20261225T114208Z
 DTSTART:20270109T150000Z
 DTEND:20270109T210000Z
 SUMMARY:Picture Perfect Paradise with Busy Bees
 LOCATION:Sun City\, AZ 85351 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, vehicles\, books and art.\nHours: 8
-  AM – 2 PM (Saturday\, January 9\, local to Phoenix).\nRun by Busy Bees
-  Concierge & Home Services of AZ\, LLC.\nOriginal listing (EstateSales.ne
- t): https://www.estatesales.net/AZ/Sun-City/85351/5193123\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/96e9d3e07dd3966f/\nC
- onfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Framed pictures show a bull rider\, two riders on horseback an
+ d striped hot air balloons.\nHours: 8 AM – 2 PM (Saturday\, January 9\,
+  local to Phoenix).\nRun by Busy Bees Concierge & Home Services of AZ\, L
+ LC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/S
+ un-City/85351/5193123\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/96e9d3e07dd3966f/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/96e9d3e07dd3966f/
 END:VEVENT
 END:VCALENDAR

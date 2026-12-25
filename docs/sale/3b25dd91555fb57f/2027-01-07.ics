@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b25dd91555fb57f-2027-01-07@rheinze08.github.io
+DTSTAMP:20261225T114208Z
+DTSTART:20270107T150000Z
+DTEND:20270107T220000Z
+SUMMARY:Estate Sale hosted by Forever Treasures
+LOCATION:Bedford\, TX 76021 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Jewelry\, clothing\, books\, toys & games and dolls.\nHours: 9
+  AM – 4 PM (Thursday\, January 7\, local to Dallas–Fort Worth).\nRun 
+ by Forever Treasures Estate Liquidators LLC.\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/Bedford/76021/5198238\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/3b25dd91555fb57f
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/3b25dd91555fb57f/
+END:VEVENT
+END:VCALENDAR
