@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c38ae006fed127bb-2026-12-27@rheinze08.github.io
-DTSTAMP:20261225T114208Z
+DTSTAMP:20261226T114151Z
 DTSTART:20261227T163000Z
 DTEND:20261227T220000Z
 SUMMARY:EPOCA ESTATE SALES AFTER XMAS!
-LOCATION:5100 Thurston Rd. River Oaks\, Texas\, 76114\, Fort Worth\, TX 76
- 114
-DESCRIPTION:Furniture\, jewelry\, collectibles and antiques.\nHours: 10:30
-  AM – 4 PM (Sunday\, December 27\, local to Dallas–Fort Worth).\nRun 
- by Epoca Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
- statesales.net/TX/Fort-Worth/76114/5198448\nSale page on The Dig: https:/
- /rheinze08.github.io/the-dig-web/sale/c38ae006fed127bb/\nConfirm the addr
- ess and hours on the original listing before you travel.
+LOCATION:River Oaks\, TX 76114 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Two Coca-Cola cookbooks\, an airplane-shaped bottle opener and
+  a brush in a footed dish sit on a red soda crate.\nHours: 10:30 AM – 4
+  PM (Sunday\, December 27\, local to Dallas–Fort Worth).\nRun by Epoca 
+ Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/TX/Fort-Worth/76114/5198448\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/c38ae006fed127bb/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c38ae006fed127bb/
 END:VEVENT
 END:VCALENDAR

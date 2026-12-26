@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fcf889298a0a9643-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T200000Z
+SUMMARY:Creedmoor Blue Moon Estate Sale | Tractor Wheels & Model Train Dea
+ ls
+LOCATION:Buda\, TX 78610 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, vehicles and kitchen.\nHour
+ s: 9 AM – 2 PM (Saturday\, January 9\, local to Austin).\nRun by Blue M
+ oon Estate Sales of Hill Country/Greater Austin.\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TX/Buda/78610/5172972\nSale page
+  on The Dig: https://rheinze08.github.io/the-dig-web/sale/fcf889298a0a964
+ 3/\nConfirm the address and hours on the original listing before you trav
+ el.
+URL:https://rheinze08.github.io/the-dig-web/sale/fcf889298a0a9643/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8d9dd7ed7264c1ef-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:TIMELESS IN TANGLEWOOD
+LOCATION:San Antonio\, TX 78249 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and figurines.\nHou
+ rs: 9 AM – 4 PM (Saturday\, January 9\, local to San Antonio).\nRun by 
+ Estate Sales By K&D\, LLC.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/San-Antonio/78249/5120697\nSale page on The Dig: ht
+ tps://rheinze08.github.io/the-dig-web/sale/8d9dd7ed7264c1ef/\nConfirm the
+  address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/8d9dd7ed7264c1ef/
+END:VEVENT
+END:VCALENDAR

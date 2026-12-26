@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5296820d3df835c-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T210000Z
+SUMMARY:Franklin\, TN Estate Sale | Modern Furniture\, Outdoor Living\, Di
+ ning\, Décor & Home Furnishings
+LOCATION:Franklin\, TN 37064 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, art\, mid-century\, rugs and lamps.\nHours: 9 AM 
+ – 3 PM (Saturday\, January 9\, local to Nashville).\nRun by Estate Grea
+ ts.\nOriginal listing (EstateSales.org): https://estatesales.org/estate-s
+ ales/tn/franklin/37064/franklin-tn-estate-sale-modern-2478994\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/e5296820d3df835c
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/e5296820d3df835c/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3b26a0322a405ea-2027-01-10@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270110T140000Z
+DTEND:20270110T190000Z
+SUMMARY:Powder Springs - Furniture\, UGA\, Civil War & NASCAR Collectibles
+ \, Gardening\, Artwork\, Jewelry & More
+LOCATION:Powder Springs\, GA 30127 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 2 PM (Sunday\, January 10\, local to Atlanta).\nRun by Bull
+ dog Estate Sales.\nOriginal listing (EstateSales.org): https://estatesale
+ s.org/estate-sales/ga/powder-springs/30127/powder-springs-civil-war-artwo
+ rk-2475356\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/b3b26a0322a405ea/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b3b26a0322a405ea/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47142f113cc00334-2027-01-08@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270108T150000Z
+DTEND:20270108T200000Z
+SUMMARY:Jonesborough/Fayetteville Modern Living New Years Estate Sale! Mak
+ e Your New Year's Resolution To Shop Estate Sales for Deeper Discounts (C
+ heck)!
+LOCATION:Jonesboro\, GA 30238 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Friday\, January 8\, local to Atlanta).
+ \nRun by ESTATE SALE SOLUTIONS LLC.\nOriginal listing (EstateSales.org): 
+ https://estatesales.org/estate-sales/ga/jonesboro/30238/jonesboroughfayet
+ teville-modern-living-new-years-2476957\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/47142f113cc00334/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/47142f113cc00334/
+END:VEVENT
+END:VCALENDAR

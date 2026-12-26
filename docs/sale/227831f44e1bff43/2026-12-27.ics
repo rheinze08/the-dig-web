@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:227831f44e1bff43-2026-12-27@rheinze08.github.io
-DTSTAMP:20261225T114208Z
+DTSTAMP:20261226T114151Z
 DTSTART:20261227T150000Z
 DTEND:20261227T210000Z
 SUMMARY:Berry Hill Estate Sale - Phase 2
-LOCATION:Nashville\, TN 37204 (Address releases Friday 9:00 AM)
+LOCATION:644 W Iris Drive\, Nashville\, TN 37204
 DESCRIPTION:Nested mixing bowls\, orange casserole dishes\, dog figurines\
  , a Christmas tree jar and a ship-shaped coin bank.\nHours: 9 AM – 3 PM
   (Sunday\, December 27\, local to Nashville).\nRun by Estate Greats.\nOri
- ginal listing (EstateSales.net): https://www.estatesales.net/TN/Nashville
- /37204/5193237\nSale page on The Dig: https://rheinze08.github.io/the-dig
- -web/sale/227831f44e1bff43/\nConfirm the address and hours on the origina
- l listing before you travel.
+ ginal listing (EstateSales.org): https://estatesales.org/estate-sales/tn/
+ nashville/37204/berry-hill-estate-sale-friendly-2478453\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/227831f44e1bff43/\nCon
+ firm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/227831f44e1bff43/
 END:VEVENT
 END:VCALENDAR

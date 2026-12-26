@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:697ed0a9dc3a90ce-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:Pre Sale contact Gina 832-353-8600-River Oaks Luxury & Couture Est
+ ate Sale
+LOCATION:3006 Eastside St\, Houston\, TX 77098
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 4 PM (Saturday\, January 9\, local to Houston).\nRun by HTX
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Houston/77098/5147016\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/697ed0a9dc3a90ce/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/697ed0a9dc3a90ce/
+END:VEVENT
+END:VCALENDAR

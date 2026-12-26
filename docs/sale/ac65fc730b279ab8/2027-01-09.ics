@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac65fc730b279ab8-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T210000Z
+SUMMARY:New Year\, New Style: WESTLAKE Estate Sale!
+LOCATION:Austin\, TX 78746 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture.\nHours: 9 AM – 3 PM (Saturday\, January 9\, local
+  to Austin).\nRun by Simply Felicia Estate Sales.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Austin/78746/5197029\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/ac65fc730b27
+ 9ab8/\nConfirm the address and hours on the original listing before you t
+ ravel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ac65fc730b279ab8/
+END:VEVENT
+END:VCALENDAR

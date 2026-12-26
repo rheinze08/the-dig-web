@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:642c3450f6b4a60f-2027-01-08@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270108T150000Z
+DTEND:20270108T200000Z
+SUMMARY:Ruth’s Reselling in Atlanta— Danish Furniture\, MCM decor and 
+ more!
+LOCATION:Atlanta\, GA 30345 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture and mid-century.\nHours: 10 AM – 3 PM (Friday\, Ja
+ nuary 8\, local to Atlanta).\nRun by Ruth's Reselling.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30345/5197074\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/642c34
+ 50f6b4a60f/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/642c3450f6b4a60f/
+END:VEVENT
+END:VCALENDAR

@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:801e1ae5fa7aee86-2027-01-10@rheinze08.github.io
-DTSTAMP:20261225T114208Z
+DTSTAMP:20261226T114151Z
 DTSTART:20270110T150000Z
 DTEND:20270110T210000Z
 SUMMARY:Spectacular Sandy Springs Estate Sale – Exceptional Finds!
 LOCATION:Atlanta\, GA 30327 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, art and toys & games.\nHours:
-  10 AM – 4 PM (Sunday\, January 10\, local to Atlanta).\nRun by Powers 
- Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
- s.net/GA/Atlanta/30327/5197479\nSale page on The Dig: https://rheinze08.g
- ithub.io/the-dig-web/sale/801e1ae5fa7aee86/\nConfirm the address and hour
- s on the original listing before you travel.
+DESCRIPTION:Stacks of plates sit on a round dining table\, and two yellow 
+ gingham chairs flank a small table with a lamp.\nHours: 10 AM – 4 PM (S
+ unday\, January 10\, local to Atlanta).\nRun by Powers Estate Sales.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/GA/Atlanta/3
+ 0327/5197479\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/801e1ae5fa7aee86/\nConfirm the address and hours on the original 
+ listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/801e1ae5fa7aee86/
 END:VEVENT
 END:VCALENDAR

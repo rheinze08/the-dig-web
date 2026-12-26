@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49d8ae87832dd428-2027-01-01@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:HUGE FIRST OF THE YEAR ESTATE SALE!
+LOCATION:9101 Tara Lane\, Austin\, TX
+DESCRIPTION:Tools\, furniture\, collectibles\, books and art.\nHours: Open
+ s 10 AM (Friday\, January 1\, local to Austin).\nOriginal listing (Craigs
+ list Austin): https://www.craigslist.org/view/d/austin-huge-first-of-the-
+ year-estate/dgbfhafjfGvkrXknDeuRYF\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/49d8ae87832dd428/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/49d8ae87832dd428/
+END:VEVENT
+END:VCALENDAR

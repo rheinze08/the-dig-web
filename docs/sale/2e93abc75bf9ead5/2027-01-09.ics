@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e93abc75bf9ead5-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T193000Z
+SUMMARY:LITCHFIELD PACKED HOUSE
+LOCATION:Litchfield Park\, AZ 85340 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, books\, art and electronics.\nHours: 8 A
+ M – 12:30 PM (Saturday\, January 9\, local to Phoenix).\nRun by Imperia
+ l Estate Sales LLC.\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/AZ/Litchfield-Park/85340/5190330\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/2e93abc75bf9ead5/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2e93abc75bf9ead5/
+END:VEVENT
+END:VCALENDAR

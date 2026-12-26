@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0fdb9b37b3747d9-2027-01-08@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270108T150000Z
+DTEND:20270108T220000Z
+SUMMARY:~Incredible Lewisville Estate Sale! More info coming soon!
+LOCATION:Lewisville\, TX 75067 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, January 8\, local to Dallas–F
+ ort Worth).\nRun by DFW Estate Liquidators.\nOriginal listing (EstateSale
+ s.net): https://www.estatesales.net/TX/Lewisville/75067/5165505\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/f0fdb9b37b3747
+ d9/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f0fdb9b37b3747d9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:70902d4c781e75de-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T140000Z
+DTEND:20270109T230000Z
+SUMMARY:SPLENDID SOUTH NASHVILLE ESTATE SALE!!!
+LOCATION:Nashville\, TN 37211 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, clothing\, books and art.\nHours: 8 AM –
+  5 PM (Saturday\, January 9\, local to Nashville).\nRun by Estate Sales B
+ y Sheila.\nOriginal listing (EstateSales.org): https://estatesales.org/es
+ tate-sales/tn/nashville/37211/splendid-south-nashville-estate-sale-247730
+ 5\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/709
+ 02d4c781e75de/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/70902d4c781e75de/
+END:VEVENT
+END:VCALENDAR

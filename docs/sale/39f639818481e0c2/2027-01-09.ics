@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39f639818481e0c2-2027-01-09@rheinze08.github.io
+DTSTAMP:20261226T114151Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:~Incredible Frisco Estate Sale! More info coming soon!
+LOCATION:Frisco\, TX 75034 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Saturday\, January 9\, local to Dallas
+ –Fort Worth).\nRun by DFW Estate Liquidators.\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/TX/Frisco/75034/5167470\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/39f639818481e0
+ c2/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/39f639818481e0c2/
+END:VEVENT
+END:VCALENDAR
