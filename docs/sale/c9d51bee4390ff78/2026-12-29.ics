@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c9d51bee4390ff78-2026-12-29@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20261229T150000Z
+DTEND:20261230T010000Z
+SUMMARY:YARD SALE/VINTAGE ESTATE\, SAVE SUN-MON! BULK DEALS!
+LOCATION:Fort Worth\, TX 76148 (Address releases Saturday 9:00 AM)
+DESCRIPTION:Jewelry and antiques.\nHours: 9 AM – 7 PM (Tuesday\, Decembe
+ r 29\, local to Dallas–Fort Worth).\nRun by Three Sisters.\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TX/Fort-Worth/76148/
+ 5198898\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/c9d51bee4390ff78/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c9d51bee4390ff78/
+END:VEVENT
+END:VCALENDAR

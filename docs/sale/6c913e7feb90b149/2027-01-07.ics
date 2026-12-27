@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c913e7feb90b149-2027-01-07@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270107T153000Z
+DTEND:20270107T210000Z
+SUMMARY:Payton Gin area Estate sale
+LOCATION:Austin\, TX 78758 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:The wall unit has open shelves\, drawers and a drop-front cabi
+ net with stemware inside.\nHours: 9:30 AM – 3 PM (Thursday\, January 7\
+ , local to Austin).\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/TX/Austin/78758/5182407\nSale page on The Dig: https://rheinz
+ e08.github.io/the-dig-web/sale/6c913e7feb90b149/\nConfirm the address and
+  hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6c913e7feb90b149/
+END:VEVENT
+END:VCALENDAR

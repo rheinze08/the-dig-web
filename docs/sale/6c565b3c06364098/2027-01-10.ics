@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6c565b3c06364098-2027-01-10@rheinze08.github.io
-DTSTAMP:20261226T114151Z
+DTSTAMP:20261227T114146Z
 DTSTART:20270110T160000Z
 DTEND:20270110T210000Z
 SUMMARY:Estate Sale by Family Tree Estates
 LOCATION:Houston\, TX 77059 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 3 PM (Sunday\, January 10\, local to Houston)
- .\nRun by Family Tree Estate Sales.\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/TX/Houston/77059/5186670\nSale page on The Di
- g: https://rheinze08.github.io/the-dig-web/sale/6c565b3c06364098/\nConfir
- m the address and hours on the original listing before you travel.
+DESCRIPTION:A padded bench sits at a two-keyboard organ. A round papasan c
+ hair has a rust-colored cushion.\nHours: 10 AM – 3 PM (Sunday\, January
+  10\, local to Houston).\nRun by Family Tree Estate Sales.\nOriginal list
+ ing (EstateSales.net): https://www.estatesales.net/TX/Houston/77059/51866
+ 70\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/6c
+ 565b3c06364098/\nConfirm the address and hours on the original listing be
+ fore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6c565b3c06364098/
 END:VEVENT
 END:VCALENDAR

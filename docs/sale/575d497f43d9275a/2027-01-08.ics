@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:575d497f43d9275a-2027-01-08@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Estate sale - same family for over 50 years\, variety of treasures
+LOCATION:Austin\, TX (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A wall unit has shelves\, cabinets and drawers. Other photos s
+ how a beige sofa\, a blue vase and a tabletop globe.\nHours: Hours not li
+ sted (Friday\, January 8\, local to Austin).\nOriginal listing (Craigslis
+ t Austin): https://www.craigslist.org/view/d/austin-estate-sale-same-fami
+ ly-for-over/hoYrikYH8D6ZsgPzZ9jZid\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/575d497f43d9275a/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/575d497f43d9275a/
+END:VEVENT
+END:VCALENDAR

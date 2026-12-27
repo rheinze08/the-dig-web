@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d502831fb925970-2027-01-09@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270109T150000Z
+DTEND:20270109T210000Z
+SUMMARY:$3.2mm Certified Estate Sale in ACC
+LOCATION:Marietta\, GA 30067 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, January 9\, local to Atlanta
+ ).\nRun by Certified Estate Sales.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/GA/Marietta/30067/5196435\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/7d502831fb925970/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7d502831fb925970/
+END:VEVENT
+END:VCALENDAR

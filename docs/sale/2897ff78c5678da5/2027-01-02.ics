@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2897ff78c5678da5-2027-01-02@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270102T140000Z
+DTEND:20270102T181500Z
+SUMMARY:AtoZ Estate Sales - Peoria Estate Sales
+LOCATION:Peoria\, AZ 85383 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and lamps.\nHours: 7 
+ AM – 11:15 AM (Saturday\, January 2\, local to Phoenix).\nRun by A to Z
+  Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/AZ/Peoria/85383/5198910\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/2897ff78c5678da5/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2897ff78c5678da5/
+END:VEVENT
+END:VCALENDAR

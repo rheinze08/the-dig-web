@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:37213be50415ccbd-2027-01-08@rheinze08.github.io
-DTSTAMP:20261226T114151Z
+DTSTAMP:20261227T114146Z
 DTSTART:20270108T150000Z
 DTEND:20270108T210000Z
 SUMMARY:SUN LAKES SUPER SALE!NEW PICS UP 12/20 GOLF CART WITH NEW BATTERIE
  S!
 LOCATION:Sun Lakes\, AZ 85248 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
- s: 8 AM – 2 PM (Friday\, January 8\, local to Phoenix).\nRun by House O
- f Hamblin.\nOriginal listing (EstateSales.net): https://www.estatesales.n
- et/AZ/Chandler/85248/5138361\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/37213be50415ccbd/\nConfirm the address and hours 
- on the original listing before you travel.
+DESCRIPTION:A green Club Car golf cart has a tan bench seat. Shelves hold 
+ figurines\, miniature houses and a snow globe.\nHours: 8 AM – 2 PM (Fri
+ day\, January 8\, local to Phoenix).\nRun by House Of Hamblin.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/AZ/Chandler/85248/
+ 5138361\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/37213be50415ccbd/\nConfirm the address and hours on the original listi
+ ng before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/37213be50415ccbd/
 END:VEVENT
 END:VCALENDAR

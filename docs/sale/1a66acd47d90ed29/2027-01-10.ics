@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1a66acd47d90ed29-2027-01-10@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270110T140000Z
+DTEND:20270110T230000Z
+SUMMARY:AMAZING MT. JULIET ESTATE SALE!!!
+LOCATION:Mount Juliet\, TN 37122 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, books and china.\nHours: 8 AM
+  – 5 PM (Sunday\, January 10\, local to Nashville).\nRun by Estate Sale
+ s By Sheila.\nOriginal listing (EstateSales.net): https://www.estatesales
+ .net/TN/Mount-Juliet/37122/5184399\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/1a66acd47d90ed29/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1a66acd47d90ed29/
+END:VEVENT
+END:VCALENDAR

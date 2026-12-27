@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf019d15c0e3cd8d-2026-12-28@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Estate sale everything must go
+LOCATION:5842 Martin Luther King Blvd\, Houston\, TX
+DESCRIPTION:Hours: Opens 8 AM (Monday\, December 28\, local to Houston).\n
+ Original listing (Craigslist Houston): https://www.craigslist.org/view/d/
+ houston-estate-sale-everything-must-go/k3tVZzviUK4G93g3ZcdSaP\nSale page 
+ on The Dig: https://rheinze08.github.io/the-dig-web/sale/cf019d15c0e3cd8d
+ /\nConfirm the address and hours on the original listing before you trave
+ l.
+URL:https://rheinze08.github.io/the-dig-web/sale/cf019d15c0e3cd8d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68f93ba857d8ce01-2027-01-10@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270110T150000Z
+DTEND:20270110T213000Z
+SUMMARY:Moving & Combining Households Sale!
+LOCATION:Marietta\, GA 30008 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and art.\nHours:
+  10 AM – 4:30 PM (Sunday\, January 10\, local to Atlanta).\nRun by Gold
+ en Leira Designs LLC.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/GA/Marietta/30008/5187735\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/68f93ba857d8ce01/\nConfirm the address
+  and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/68f93ba857d8ce01/
+END:VEVENT
+END:VCALENDAR

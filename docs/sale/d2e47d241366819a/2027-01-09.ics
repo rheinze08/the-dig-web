@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d2e47d241366819a-2027-01-09@rheinze08.github.io
-DTSTAMP:20261226T114151Z
+DTSTAMP:20261227T114146Z
 DTSTART:20270109T140000Z
 DTEND:20270109T210000Z
 SUMMARY:Midtown Collectible Extravaganza – A Collector’s & Designer’
  s Dream!
 LOCATION:Atlanta\, GA 30308 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, clothing\, art and electronics.\nHo
- urs: 9 AM – 4 PM (Saturday\, January 9\, local to Atlanta).\nRun by Pro
- fessional Estate Sales\, LLC.\nOriginal listing (EstateSales.net): https:
- //www.estatesales.net/GA/Atlanta/30308/5151138\nSale page on The Dig: htt
- ps://rheinze08.github.io/the-dig-web/sale/d2e47d241366819a/\nConfirm the 
- address and hours on the original listing before you travel.
+DESCRIPTION:A rabbit statue sits by a planter. A sunflower flag reads “W
+ elcome” and a ribboned wreath hangs on the door.\nHours: 9 AM – 4 PM 
+ (Saturday\, January 9\, local to Atlanta).\nRun by Professional Estate Sa
+ les\, LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/GA/Atlanta/30308/5151138\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/d2e47d241366819a/\nConfirm the address and hours o
+ n the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d2e47d241366819a/
 END:VEVENT
 END:VCALENDAR

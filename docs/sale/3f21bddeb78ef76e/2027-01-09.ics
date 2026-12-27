@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3f21bddeb78ef76e-2027-01-09@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270109T160000Z
+DTEND:20270109T220000Z
+SUMMARY:OAK HILL SOUTH AUSTIN SALE
+LOCATION:Austin\, TX 78736 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, January 9\, local to Austin)
+ .\nRun by Relic Revival Estate Sales & Services.\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TX/Austin/78736/5196645\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/3f21bddeb78ef
+ 76e/\nConfirm the address and hours on the original listing before you tr
+ avel.
+URL:https://rheinze08.github.io/the-dig-web/sale/3f21bddeb78ef76e/
+END:VEVENT
+END:VCALENDAR

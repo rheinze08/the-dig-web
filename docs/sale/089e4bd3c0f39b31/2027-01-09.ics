@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:089e4bd3c0f39b31-2027-01-09@rheinze08.github.io
+DTSTAMP:20261227T114146Z
+DTSTART:20270109T160000Z
+DTEND:20270109T210000Z
+SUMMARY:Feels Like Fathers Place @ O'Connor
+LOCATION:Live Oak\, TX 78233 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools and kitchen.\nHours: 10 AM – 3 PM (Saturday\, January 
+ 9\, local to San Antonio).\nRun by Estates By Emilee LLC.\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78233/51
+ 39138\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /089e4bd3c0f39b31/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/089e4bd3c0f39b31/
+END:VEVENT
+END:VCALENDAR

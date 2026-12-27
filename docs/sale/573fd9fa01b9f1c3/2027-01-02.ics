@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:573fd9fa01b9f1c3-2027-01-02@rheinze08.github.io
-DTSTAMP:20261226T114151Z
+DTSTAMP:20261227T114146Z
 DTSTART:20270102T150000Z
 DTEND:20270102T220000Z
 SUMMARY:A Little Something Awaits You In Fort Worth!!
 LOCATION:Fort Worth\, TX 76119 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, books and toys & games.\nHour
- s: 9 AM – 4 PM (Saturday\, January 2\, local to Dallas–Fort Worth).\n
- Run by Forget Me Not Estate Sales LLC.\nOriginal listing (EstateSales.net
- ): https://www.estatesales.net/TX/Fort-Worth/76119/5197740\nSale page on 
- The Dig: https://rheinze08.github.io/the-dig-web/sale/573fd9fa01b9f1c3/\n
- Confirm the address and hours on the original listing before you travel.
+DESCRIPTION:A green John Deere D105 has a yellow seat and mower deck. Gard
+ en tools include string and hedge trimmers.\nHours: 9 AM – 4 PM (Saturd
+ ay\, January 2\, local to Dallas–Fort Worth).\nRun by Forget Me Not Est
+ ate Sales LLC.\nOriginal listing (EstateSales.net): https://www.estatesal
+ es.net/TX/Fort-Worth/76119/5197740\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/573fd9fa01b9f1c3/\nConfirm the address and 
+ hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/573fd9fa01b9f1c3/
 END:VEVENT
 END:VCALENDAR

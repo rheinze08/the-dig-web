@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1ed6a04535cf56fc-2026-12-29@rheinze08.github.io
-DTSTAMP:20261226T114151Z
+DTSTAMP:20261227T114146Z
 DTSTART:20261229T150000Z
 DTEND:20261229T230000Z
-SUMMARY:End of Year Warehouse Blowout on 10 Estates!
+SUMMARY:80% off End of Year Warehouse Blowout
 LOCATION:1301 Custer Road #706 (Directly behind Tee Time Bar)\, Plano\, TX
   75075
-DESCRIPTION:Clothing.\nHours: 9 AM – 5 PM (Tuesday\, December 29\, local
-  to Dallas–Fort Worth).\nRun by Consignment Crush Estate Sales.\nOrigin
- al listing (EstateSales.org): https://estatesales.org/estate-sales/tx/pla
- no/75075/end-of-year-warehouse-blowout-2479361\nSale page on The Dig: htt
- ps://rheinze08.github.io/the-dig-web/sale/1ed6a04535cf56fc/\nConfirm the 
- address and hours on the original listing before you travel.
+DESCRIPTION:A red cabinet holds strands of colorful beads\, drop earrings\
+ , bracelets and a blue cross pendant.\nHours: 9 AM – 5 PM (Tuesday\, De
+ cember 29\, local to Dallas–Fort Worth).\nRun by Consignment Crush Esta
+ te Sales.\nOriginal listing (EstateSales.org): https://estatesales.org/es
+ tate-sales/tx/plano/75075/80-off-end-of-year-2479361\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/1ed6a04535cf56fc/\nConfir
+ m the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/1ed6a04535cf56fc/
 END:VEVENT
 END:VCALENDAR
