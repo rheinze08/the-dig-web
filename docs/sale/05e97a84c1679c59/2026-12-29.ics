@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05e97a84c1679c59-2026-12-29@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Estate sale
+LOCATION:Garland\, TX (Address releases Saturday 9:00 AM)
+DESCRIPTION:Hours: Opens 12:30 AM (Tuesday\, December 29\, local to Dallas
+ –Fort Worth).\nOriginal listing (Craigslist Dallas / Fort Worth): https
+ ://www.craigslist.org/view/d/garland-estate-sale/8b8fBpDrRZN7HHgv124BmH\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/05e97a
+ 84c1679c59/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/05e97a84c1679c59/
+END:VEVENT
+END:VCALENDAR

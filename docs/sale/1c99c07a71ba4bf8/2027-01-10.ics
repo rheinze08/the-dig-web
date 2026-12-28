@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1c99c07a71ba4bf8-2027-01-10@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20270110T150000Z
+DTEND:20270110T230000Z
+SUMMARY:2nd sale\, everything must go! plenty of collectibles\, sports car
+ ds\, Furniture left!
+LOCATION:Farmers Branch\, TX 75234 (Address releases Friday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, clothing and christmas de
+ cor.\nHours: 9 AM – 5 PM (Sunday\, January 10\, local to Dallas–Fort 
+ Worth).\nRun by I Pack You Move.\nOriginal listing (EstateSales.net): htt
+ ps://www.estatesales.net/TX/Dallas/75234/5199231\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/1c99c07a71ba4bf8/\nConfirm th
+ e address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/1c99c07a71ba4bf8/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22ddc194f8bf6a1f-2027-01-10@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20270110T150000Z
+DTEND:20270110T210000Z
+SUMMARY:New Year\, New You - Estate Sale at Circle C Ranch
+LOCATION:Austin\, TX 78749 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9 AM – 3 PM (Sunday\, January 10\, local to Austin).\nRun by 
+ Creative Estate Sales.\nOriginal listing (EstateSales.org): https://estat
+ esales.org/estate-sales/tx/austin/78749/new-year-new-you-estate-2479443\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/22ddc1
+ 94f8bf6a1f/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/22ddc194f8bf6a1f/
+END:VEVENT
+END:VCALENDAR

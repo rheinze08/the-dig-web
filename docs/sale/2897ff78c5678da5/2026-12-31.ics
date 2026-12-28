@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2897ff78c5678da5-2026-12-31@rheinze08.github.io
-DTSTAMP:20261227T114146Z
+DTSTAMP:20261228T114157Z
 DTSTART:20261231T140000Z
 DTEND:20261231T191500Z
 SUMMARY:AtoZ Estate Sales - Peoria Estate Sales
 LOCATION:Peoria\, AZ 85383 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, art and lamps.\nHours: 7 
- AM – 12:15 PM (Thursday\, December 31\, local to Phoenix).\nRun by A to
-  Z Estate Sales.\nOriginal listing (EstateSales.net): https://www.estates
- ales.net/AZ/Peoria/85383/5198910\nSale page on The Dig: https://rheinze08
- .github.io/the-dig-web/sale/2897ff78c5678da5/\nConfirm the address and ho
- urs on the original listing before you travel.
+DESCRIPTION:A white dune buggy has a black hood stripe\, red and black buc
+ ket seats\, a roll cage and round headlights.\nHours: 7 AM – 12:15 PM (
+ Thursday\, December 31\, local to Phoenix).\nRun by A to Z Estate Sales.\
+ nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Peori
+ a/85383/5198910\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/2897ff78c5678da5/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2897ff78c5678da5/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77808e3b3e5e5154-2027-01-02@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Stone Oak Luxury Moving & Estate Sale - Rove Concepts\, Designer S
+ hoes
+LOCATION:San Antonio\, TX (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vehicles\, clothing and books.\nHours: Ope
+ ns 9 AM (Saturday\, January 2\, local to San Antonio).\nOriginal listing 
+ (Craigslist San Antonio): https://www.craigslist.org/view/d/san-antonio-s
+ tone-oak-luxury-moving/9KLMTrSRTr3Bq2fdzSeAkX\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/77808e3b3e5e5154/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/77808e3b3e5e5154/
+END:VEVENT
+END:VCALENDAR

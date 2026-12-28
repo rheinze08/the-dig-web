@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c72a889e8e7103e2-2027-01-09@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20270109T160000Z
+DTEND:20270109T230000Z
+SUMMARY:Rocking rabbit
+LOCATION:Denver\, CO 80215 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, vehicles and clothing.\n
+ Hours: 9 AM – 4 PM (Saturday\, January 9\, local to Denver).\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/CO/Denver/80215/51
+ 99252\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale
+ /c72a889e8e7103e2/\nConfirm the address and hours on the original listing
+  before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c72a889e8e7103e2/
+END:VEVENT
+END:VCALENDAR

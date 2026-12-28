@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e35873575854dcc5-2027-01-02@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20270102T150000Z
+DTEND:20270102T190000Z
+SUMMARY:PICK & DIG\, LET'S GO
+LOCATION:Decatur\, GA 30034 (Address releases Friday 9:00 AM)
+DESCRIPTION:Clothing and books.\nHours: 10 AM – 2 PM (Saturday\, January
+  2\, local to Atlanta).\nRun by B & B Estate Sales & Appraisals.\nOrigina
+ l listing (EstateSales.org): https://estatesales.org/estate-sales/ga/deca
+ tur/30034/pick-dig-lets-go-2479418\nSale page on The Dig: https://rheinze
+ 08.github.io/the-dig-web/sale/e35873575854dcc5/\nConfirm the address and 
+ hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e35873575854dcc5/
+END:VEVENT
+END:VCALENDAR

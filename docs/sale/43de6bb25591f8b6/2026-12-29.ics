@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:43de6bb25591f8b6-2026-12-29@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Designer Furniture in Dunwoody
+LOCATION:Atlanta\, GA 30338 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Dining chairs with cream seats surround a pedestal table besid
+ e a six-drawer sideboard.\nHours: Opens 12:30 PM (Tuesday\, December 29\,
+  local to Atlanta).\nRun by Dunwoody Estate Treasures.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/GA/Atlanta/30338/5196240\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/43de6b
+ b25591f8b6/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/43de6bb25591f8b6/
+END:VEVENT
+END:VCALENDAR

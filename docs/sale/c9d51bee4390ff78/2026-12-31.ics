@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c9d51bee4390ff78-2026-12-31@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20261231T150000Z
+DTEND:20270101T010000Z
+SUMMARY:YARD SALE/VINTAGE ESTATE\, SAVE SUN-MON! BULK DEALS!
+LOCATION:Fort Worth\, TX 76148 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Toy motorcycles\, a toy car and winged minifigures sit beside 
+ a bin of building blocks.\nHours: 9 AM – 7 PM (Thursday\, December 31\,
+  local to Dallas–Fort Worth).\nRun by Three Sisters.\nOriginal listing 
+ (EstateSales.net): https://www.estatesales.net/TX/Fort-Worth/76148/519889
+ 8\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c9d
+ 51bee4390ff78/\nConfirm the address and hours on the original listing bef
+ ore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c9d51bee4390ff78/
+END:VEVENT
+END:VCALENDAR

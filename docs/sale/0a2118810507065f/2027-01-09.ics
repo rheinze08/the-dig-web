@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a2118810507065f-2027-01-09@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:Ms.Martys estate sale
+LOCATION:Donelson\, TN 37214 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen\, clothing\, electronics and china.\nHours
+ : 9 AM – 4 PM (Saturday\, January 9\, local to Nashville).\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/TN/Nashville/37214/5
+ 199309\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/0a2118810507065f/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0a2118810507065f/
+END:VEVENT
+END:VCALENDAR

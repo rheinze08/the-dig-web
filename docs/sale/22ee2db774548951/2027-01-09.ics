@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22ee2db774548951-2027-01-09@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20270109T160000Z
+DTEND:20270109T220000Z
+SUMMARY:Glitz\, Gadgets & Hidden Treasures | Flower Mound Estate Sale by H
+ eirloom & Co.
+LOCATION:Flower Mound\, TX 75028 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and art.\nHours: 10
+  AM – 4 PM (Saturday\, January 9\, local to Dallas–Fort Worth).\nRun 
+ by Heirloom & Co..\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/TX/Flower-Mound/75028/5199237\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/22ee2db774548951/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/22ee2db774548951/
+END:VEVENT
+END:VCALENDAR

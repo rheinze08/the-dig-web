@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad59747813522ff4-2026-12-29@rheinze08.github.io
+DTSTAMP:20261228T114157Z
+DTSTART:20261229T150000Z
+DTEND:20261229T230000Z
+SUMMARY:80% off Warehouse Clearance!
+LOCATION:1301 Custer #706 (Directly behind the Tee Time Bar)\, Plano\, TX 
+ 75075
+DESCRIPTION:Jewelry and clothing.\nHours: 9 AM – 5 PM (Tuesday\, Decembe
+ r 29\, local to Dallas–Fort Worth).\nRun by Crush Estate Sales.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/TX/Plano/75075/
+ 5199228\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/ad59747813522ff4/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ad59747813522ff4/
+END:VEVENT
+END:VCALENDAR
