@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35474fd377c84841-2027-01-11@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270111T140000Z
+DTEND:20270111T230000Z
+SUMMARY:GREAT BELLEVUE ESTATE SALE!!!
+LOCATION:Nashville\, TN 37221 (Address releases Sunday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, china and crystal.\nHours: 8 AM 
+ – 5 PM (Monday\, January 11\, local to Nashville).\nRun by Estate Sales
+  By Sheila.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TN/Nashville/37221/5200290\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/35474fd377c84841/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/35474fd377c84841/
+END:VEVENT
+END:VCALENDAR

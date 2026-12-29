@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d484f0008491fc8-2027-01-02@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270102T150000Z
+DTEND:20270102T083000Z
+SUMMARY:Moving/Estate Sale - Furniture\, Electronics\, Kitchen Appliances\
+ , misc
+LOCATION:2215 E Ruby Ln\, Phoenix\, AZ 85024
+DESCRIPTION:Furniture\, kitchen\, clothing\, electronics and toys & games.
+ \nHours: 8 AM – 1:30 AM (Saturday\, January 2\, local to Phoenix).\nOri
+ ginal listing (EstateSales.org): https://estatesales.org/estate-sales/az/
+ phoenix/85024/movingestate-sale-furniture-electronics-kitchen-2479487\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/6d484f00
+ 08491fc8/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/6d484f0008491fc8/
+END:VEVENT
+END:VCALENDAR

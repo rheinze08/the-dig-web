@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:07564dd381efdf2e-2027-01-09@rheinze08.github.io
-DTSTAMP:20261228T114157Z
+DTSTAMP:20261229T114206Z
 DTSTART:20270109T150000Z
 DTEND:20270110T000000Z
 SUMMARY:Balcony heights
 LOCATION:2015 w. Wildwood\, San Antonio\, TX 78201
-DESCRIPTION:Furniture and patio furniture.\nHours: 9 AM – 6 PM (Saturday
- \, January 9\, local to San Antonio).\nRun by Bargains & Treasure.\nOrigi
- nal listing (EstateSales.net): https://www.estatesales.net/TX/San-Antonio
- /78201/5199117\nSale page on The Dig: https://rheinze08.github.io/the-dig
- -web/sale/07564dd381efdf2e/\nConfirm the address and hours on the origina
- l listing before you travel.
+DESCRIPTION:Two nightstands flank a dark sleigh bed. Other pieces include 
+ a nine-drawer dresser\, a dining table and a wine rack.\nHours: 9 AM – 
+ 6 PM (Saturday\, January 9\, local to San Antonio).\nRun by Bargains & Tr
+ easure.\nOriginal listing (EstateSales.net): https://www.estatesales.net/
+ TX/San-Antonio/78201/5199117\nSale page on The Dig: https://rheinze08.git
+ hub.io/the-dig-web/sale/07564dd381efdf2e/\nConfirm the address and hours 
+ on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/07564dd381efdf2e/
 END:VEVENT
 END:VCALENDAR

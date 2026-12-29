@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d236b01c95173a6d-2026-12-29@rheinze08.github.io
-DTSTAMP:20261228T114157Z
+DTSTAMP:20261229T114206Z
 DTSTART:20261229T150000Z
 DTEND:20261230T000000Z
 SUMMARY:The Spann Group Estate Sales
 LOCATION:6782 E Northwest Hwy\, Dallas\, TX 75231
-DESCRIPTION:Hours: 9 AM – 6 PM (Tuesday\, December 29\, local to Dallas
- –Fort Worth).\nRun by The Spann Group Estate Sales\, LLC.\nOriginal lis
- ting (EstateSales.net): https://www.estatesales.net/TX/Dallas/75231/51994
- 38\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/d2
- 36b01c95173a6d/\nConfirm the address and hours on the original listing be
- fore you travel.
+DESCRIPTION:An orange Pyrex bowl has a daisy pattern. A coffee table holds
+  a potted fern and two candlesticks on a tray.\nHours: 9 AM – 6 PM (Tue
+ sday\, December 29\, local to Dallas–Fort Worth).\nRun by The Spann Gro
+ up Estate Sales\, LLC.\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/TX/Dallas/75231/5199438\nSale page on The Dig: https://rhe
+ inze08.github.io/the-dig-web/sale/d236b01c95173a6d/\nConfirm the address 
+ and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d236b01c95173a6d/
 END:VEVENT
 END:VCALENDAR

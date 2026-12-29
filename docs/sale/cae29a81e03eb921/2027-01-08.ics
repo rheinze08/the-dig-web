@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cae29a81e03eb921-2027-01-08@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270108T150000Z
+DTEND:20270108T210000Z
+SUMMARY:Behind the Canvas: Ann Bell Art Studio Estate Sale | Houston Museu
+ m District
+LOCATION:Houston\, TX 77004 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Art.\nHours: 9 AM – 3 PM (Friday\, January 8\, local to Hous
+ ton).\nRun by Blue Moon Estate Sales Brazos Valley.\nOriginal listing (Es
+ tateSales.org): https://estatesales.org/estate-sales/tx/houston/77004/beh
+ ind-the-canvas-ann-bell-2479375\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/cae29a81e03eb921/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/cae29a81e03eb921/
+END:VEVENT
+END:VCALENDAR

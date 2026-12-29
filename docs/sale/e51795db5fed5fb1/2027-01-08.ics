@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e51795db5fed5fb1-2027-01-08@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270108T160000Z
+DTEND:20270108T200000Z
+SUMMARY:Griffin Estate Sale
+LOCATION:Paradise Valley\, AZ 85253 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Art and rugs.\nHours: 9 AM – 1 PM (Friday\, January 8\, loca
+ l to Phoenix).\nRun by Griffin Estate Sales\, LLC.\nOriginal listing (Est
+ ateSales.net): https://www.estatesales.net/AZ/Paradise-Valley/85253/52002
+ 39\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e5
+ 1795db5fed5fb1/\nConfirm the address and hours on the original listing be
+ fore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e51795db5fed5fb1/
+END:VEVENT
+END:VCALENDAR

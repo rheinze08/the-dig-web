@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce8f8f2c135fb178-2027-01-07@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270107T160000Z
+DTEND:20270107T210000Z
+SUMMARY:Huge Estate sale
+LOCATION:180 Grape St\, Denver\, CO 80220
+DESCRIPTION:One two-tone watch has a TAG Heuer dial. A dark heart pendant\
+ , colorful charms and round earrings are also shown.\nHours: 9 AM – 2 P
+ M (Thursday\, January 7\, local to Denver).\nRun by Mountain Estate Sales
+ .\nOriginal listing (EstateSales.org): https://estatesales.org/estate-sal
+ es/co/denver/80220/huge-estate-sale-2479283\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/ce8f8f2c135fb178/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ce8f8f2c135fb178/
+END:VEVENT
+END:VCALENDAR

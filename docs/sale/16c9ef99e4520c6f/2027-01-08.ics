@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16c9ef99e4520c6f-2027-01-08@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270108T150000Z
+DTEND:20270108T230000Z
+SUMMARY:Janelle Stone Estate Sale! Preston Hollow
+LOCATION:Dallas\, TX 75220 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 5 PM (Friday\, January 8\, local to Dallas–F
+ ort Worth).\nRun by Janelle Stone Estate Services.\nOriginal listing (Est
+ ateSales.net): https://www.estatesales.net/TX/Dallas/75220/5199927\nSale 
+ page on The Dig: https://rheinze08.github.io/the-dig-web/sale/16c9ef99e45
+ 20c6f/\nConfirm the address and hours on the original listing before you 
+ travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/16c9ef99e4520c6f/
+END:VEVENT
+END:VCALENDAR

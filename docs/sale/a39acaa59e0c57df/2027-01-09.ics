@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a39acaa59e0c57df-2027-01-09@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:Stage Coach Hills Estate Sale
+LOCATION:San Antonio\, TX 78255 (Address releases Thursday 9:00 AM)
+DESCRIPTION:A spindle-back storage bench sits below a round wall hanging w
+ ith a hummingbird and flowers.\nHours: 9 AM – 4 PM (Saturday\, January 
+ 9\, local to San Antonio).\nRun by Moved By Grace Estate Sales LLC.\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/TX/San-Antoni
+ o/78255/5199549\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/a39acaa59e0c57df/\nConfirm the address and hours on the origin
+ al listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a39acaa59e0c57df/
+END:VEVENT
+END:VCALENDAR

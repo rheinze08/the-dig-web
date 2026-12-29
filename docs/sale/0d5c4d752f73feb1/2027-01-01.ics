@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0d5c4d752f73feb1-2027-01-01@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270101T140000Z
+DTEND:20270101T210000Z
+SUMMARY:Brand New Jewelry Purses and Accessories in Norcross! Just in time
+  for New Years Eve!
+LOCATION:Norcross\, GA 30093 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Racks hold multicolored disc necklaces\, beaded bracelets\, ba
+ ngles and pairs of Liza Kim earrings.\nHours: 9 AM – 4 PM (Friday\, Jan
+ uary 1\, local to Atlanta).\nRun by Professional Estate Sales\, LLC.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/GA/Norcross/
+ 30093/5198415\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/0d5c4d752f73feb1/\nConfirm the address and hours on the original
+  listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0d5c4d752f73feb1/
+END:VEVENT
+END:VCALENDAR

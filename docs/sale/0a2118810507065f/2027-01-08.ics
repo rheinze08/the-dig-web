@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0a2118810507065f-2027-01-08@rheinze08.github.io
-DTSTAMP:20261228T114157Z
+DTSTAMP:20261229T114206Z
 DTSTART:20270108T150000Z
 DTEND:20270108T220000Z
 SUMMARY:Ms.Martys estate sale
 LOCATION:Donelson\, TN 37214 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, kitchen\, clothing\, electronics and china.\nHours
- : 9 AM – 4 PM (Friday\, January 8\, local to Nashville).\nOriginal list
- ing (EstateSales.net): https://www.estatesales.net/TN/Nashville/37214/519
- 9309\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
- 0a2118810507065f/\nConfirm the address and hours on the original listing 
- before you travel.
+DESCRIPTION:China cabinets hold red Christmas tree mugs\, floral plates an
+ d stemware. Black cats and pumpkins fill nearby shelves.\nHours: 9 AM –
+  4 PM (Friday\, January 8\, local to Nashville).\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/TN/Nashville/37214/5199309\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0a21188105
+ 07065f/\nConfirm the address and hours on the original listing before you
+  travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/0a2118810507065f/
 END:VEVENT
 END:VCALENDAR

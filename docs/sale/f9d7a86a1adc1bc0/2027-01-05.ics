@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9d7a86a1adc1bc0-2027-01-05@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270105T150000Z
+DTEND:20270105T210000Z
+SUMMARY:FABULOUS FRANKLIN ONE DAY ESTATE SALE!!!
+LOCATION:Franklin\, TN 37064 (Address releases Monday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, china and crystal.\nHours: 9 AM 
+ – 3 PM (Tuesday\, January 5\, local to Nashville).\nRun by Estate Sales
+  By Sheila.\nOriginal listing (EstateSales.org): https://estatesales.org/
+ estate-sales/tn/franklin/37064/fabulous-franklin-one-day-estate-2479524\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/f9d7a8
+ 6a1adc1bc0/\nConfirm the address and hours on the original listing before
+  you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f9d7a86a1adc1bc0/
+END:VEVENT
+END:VCALENDAR

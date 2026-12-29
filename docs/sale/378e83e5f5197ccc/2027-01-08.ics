@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:378e83e5f5197ccc-2027-01-08@rheinze08.github.io
+DTSTAMP:20261229T114206Z
+DTSTART:20270108T150000Z
+DTEND:20270108T210000Z
+SUMMARY:***LUMINOUS PICKINS IN LAVEEN ESTATE SALE****
+LOCATION:Laveen\, AZ 85339 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture.\nHours: 8 AM – 2 PM (Friday\, January 8\, local t
+ o Phoenix).\nRun by Anderson Family Estate Sales & Services\, LLC.\nOrigi
+ nal listing (EstateSales.org): https://estatesales.org/estate-sales/az/la
+ veen/85339/luminous-pickins-in-laveen-estate-2479485\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/378e83e5f5197ccc/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/378e83e5f5197ccc/
+END:VEVENT
+END:VCALENDAR

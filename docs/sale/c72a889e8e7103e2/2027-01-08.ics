@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c72a889e8e7103e2-2027-01-08@rheinze08.github.io
-DTSTAMP:20261228T114157Z
+DTSTAMP:20261229T114206Z
 DTSTART:20270108T160000Z
 DTEND:20270108T230000Z
 SUMMARY:Rocking rabbit
 LOCATION:Denver\, CO 80215 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, vehicles and clothing.\n
- Hours: 9 AM – 4 PM (Friday\, January 8\, local to Denver).\nOriginal li
- sting (EstateSales.net): https://www.estatesales.net/CO/Denver/80215/5199
- 252\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/c
- 72a889e8e7103e2/\nConfirm the address and hours on the original listing b
- efore you travel.
+DESCRIPTION:Shelves hold rows of canning jars and baskets. There are also 
+ bins of record albums\, two trucker hats and a microwave.\nHours: 9 AM 
+ – 4 PM (Friday\, January 8\, local to Denver).\nOriginal listing (Estat
+ eSales.net): https://www.estatesales.net/CO/Denver/80215/5199252\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/c72a889e8e710
+ 3e2/\nConfirm the address and hours on the original listing before you tr
+ avel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c72a889e8e7103e2/
 END:VEVENT
 END:VCALENDAR

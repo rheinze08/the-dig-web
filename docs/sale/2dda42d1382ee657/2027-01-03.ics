@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2dda42d1382ee657-2027-01-03@rheinze08.github.io
-DTSTAMP:20261228T114157Z
+DTSTAMP:20261229T114206Z
 DTSTART:20270103T160000Z
 DTEND:20270103T220000Z
 SUMMARY:2027 STARTS WITH A TREASURE HUNT! OUR FIRST ESTATE SALE OF THE YEA
  R: STORAGE UNIT EDITION!
 LOCATION:Manvel\, TX 77578 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
- s: 10 AM – 4 PM (Sunday\, January 3\, local to Houston).\nRun by My Est
- ate To Liquidate.\nOriginal listing (EstateSales.net): https://www.estate
- sales.net/TX/Manvel/77578/5199291\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/2dda42d1382ee657/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:A vertical rack holds hex dumbbells between stacks of black st
+ orage bins with yellow lids.\nHours: 10 AM – 4 PM (Sunday\, January 3\,
+  local to Houston).\nRun by My Estate To Liquidate.\nOriginal listing (Es
+ tateSales.net): https://www.estatesales.net/TX/Manvel/77578/5199291\nSale
+  page on The Dig: https://rheinze08.github.io/the-dig-web/sale/2dda42d138
+ 2ee657/\nConfirm the address and hours on the original listing before you
+  travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/2dda42d1382ee657/
 END:VEVENT
 END:VCALENDAR
