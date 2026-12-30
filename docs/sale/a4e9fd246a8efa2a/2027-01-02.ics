@@ -5,18 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a4e9fd246a8efa2a-2027-01-02@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270102T160000Z
 DTEND:20270102T210000Z
-SUMMARY:Mansfield gated community has pyrex\, furniture\, gun safe
+SUMMARY:Western Elegance Estate Sale – Waterford\, Sèvres Crystal\, Pie
+ r 1\, Power Tools Furniture etc
 LOCATION:Mansfield\, TX 76063 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture and kitchen.\nHours: 10 AM – 3 PM (Saturday\, Janu
- ary 2\, local to Dallas–Fort Worth).\nRun by Mansfield Estate Sales.\nO
- riginal listing (EstateSales.org): https://estatesales.org/estate-sales/t
- x/mansfield/76063/mansfield-gated-community-has-pyrex-2479518\nSale page 
- on The Dig: https://rheinze08.github.io/the-dig-web/sale/a4e9fd246a8efa2a
- /\nConfirm the address and hours on the original listing before you trave
- l.
+DESCRIPTION:Two round trays rest on a patchwork ottoman beside a brown lov
+ eseat with cup holders and fringed pillows.\nHours: 10 AM – 3 PM (Satur
+ day\, January 2\, local to Dallas–Fort Worth).\nRun by Mansfield Estate
+  Sales.\nOriginal listing (EstateSales.org): https://estatesales.org/esta
+ te-sales/tx/mansfield/76063/mansfield-gated-community-has-pyrex-2479518\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a4e9fd
+ 246a8efa2a/\nConfirm the address and hours on the original listing before
+  you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a4e9fd246a8efa2a/
 END:VEVENT
 END:VCALENDAR

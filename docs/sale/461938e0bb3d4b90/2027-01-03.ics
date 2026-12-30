@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:461938e0bb3d4b90-2027-01-03@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270103T140000Z
+DTEND:20270103T210000Z
+SUMMARY:Moving out of state
+LOCATION:988 Harte dr sw\, Atlanta\, GA 30310
+DESCRIPTION:Four black chairs surround a dining table\, and three round st
+ ools line the kitchen island.\nHours: 9 AM – 4 PM (Sunday\, January 3\,
+  local to Atlanta).\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/GA/Atlanta/30310/5197728\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/461938e0bb3d4b90/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/461938e0bb3d4b90/
+END:VEVENT
+END:VCALENDAR

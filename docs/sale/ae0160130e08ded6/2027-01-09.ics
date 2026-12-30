@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae0160130e08ded6-2027-01-09@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:TWO FURNISHED HOMES IN ONE FAB FOREST HILLS SALE
+LOCATION:Dallas\, TX 75218 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:A teal sofa and matching loveseat sit around a geometric rug w
+ ith two black cantilever chairs.\nHours: 9 AM – 4 PM (Saturday\, Januar
+ y 9\, local to Dallas–Fort Worth).\nRun by Rooms With A View.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/TX/Dallas/75218/5
+ 199321\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/ae0160130e08ded6/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ae0160130e08ded6/
+END:VEVENT
+END:VCALENDAR

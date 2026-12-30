@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b30e783292dc921-2027-01-03@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270103T160000Z
+DTEND:20270103T220000Z
+SUMMARY:Tools\, Home & More Nashville Estate Sale
+LOCATION:Nashville\, TN 37214 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools.\nHours: 10 AM – 4 PM (Sunday\, January 3\, local to N
+ ashville).\nRun by New Life Estate Sales.\nOriginal listing (EstateSales.
+ org): https://estatesales.org/estate-sales/tn/nashville/37214/tools-home-
+ more-nashville-estate-2479641\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/7b30e783292dc921/\nConfirm the address and hours
+  on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7b30e783292dc921/
+END:VEVENT
+END:VCALENDAR

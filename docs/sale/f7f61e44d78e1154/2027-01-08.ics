@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7f61e44d78e1154-2027-01-08@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270108T160000Z
+DTEND:20270108T220000Z
+SUMMARY:From Barn Finds to Barbie: A Brighton Estate Sale
+LOCATION:Brighton\, CO 80602 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, jewelry and collectibles
+ .\nHours: 9 AM – 3 PM (Friday\, January 8\, local to Denver).\nRun by A
+ methyst Estate Services LLC.\nOriginal listing (EstateSales.org): https:/
+ /estatesales.org/estate-sales/co/brighton/80602/from-barn-finds-to-barbie
+ -2479563\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/s
+ ale/f7f61e44d78e1154/\nConfirm the address and hours on the original list
+ ing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f7f61e44d78e1154/
+END:VEVENT
+END:VCALENDAR

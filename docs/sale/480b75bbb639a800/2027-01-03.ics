@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:480b75bbb639a800-2027-01-03@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270103T150000Z
 DTEND:20270104T000000Z
 SUMMARY:The Grand Collection: Estate Sale & Home Showcase
 LOCATION:Houston\, TX 77035 (Address releases Friday 9:00 AM)
-DESCRIPTION:Furniture and clothing.\nHours: 9 AM – 6 PM (Sunday\, Januar
- y 3\, local to Houston).\nRun by Treasure Transcendence.\nOriginal listin
- g (EstateSales.net): https://www.estatesales.net/TX/Houston/77035/5199921
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/480b
- 75bbb639a800/\nConfirm the address and hours on the original listing befo
- re you travel.
+DESCRIPTION:A hanging egg chair sits by a gray sectional. A chest of drawe
+ rs holds two lamps and an ornate candelabra.\nHours: 9 AM – 6 PM (Sunda
+ y\, January 3\, local to Houston).\nRun by Treasure Transcendence.\nOrigi
+ nal listing (EstateSales.net): https://www.estatesales.net/TX/Houston/770
+ 35/5199921\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/480b75bbb639a800/\nConfirm the address and hours on the original li
+ sting before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/480b75bbb639a800/
 END:VEVENT
 END:VCALENDAR

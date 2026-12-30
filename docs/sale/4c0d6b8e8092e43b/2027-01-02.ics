@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c0d6b8e8092e43b-2027-01-02@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270102T160000Z
+DTEND:20270102T220000Z
+SUMMARY:Vintage Men's Style & Electronics Nashville Estate Sale
+LOCATION:Nashville\, TN 37214 (Address releases Friday 9:00 AM)
+DESCRIPTION:Clothing and electronics.\nHours: 10 AM – 4 PM (Saturday\, J
+ anuary 2\, local to Nashville).\nRun by New Life Estate Sales.\nOriginal 
+ listing (EstateSales.org): https://estatesales.org/estate-sales/tn/nashvi
+ lle/37214/vintage-mens-style-electronics-nashville-2479642\nSale page on 
+ The Dig: https://rheinze08.github.io/the-dig-web/sale/4c0d6b8e8092e43b/\n
+ Confirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4c0d6b8e8092e43b/
+END:VEVENT
+END:VCALENDAR

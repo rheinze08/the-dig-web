@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9e27ce54582259d-2027-01-09@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270109T140000Z
+DTEND:20270109T190000Z
+SUMMARY:Amazing Finds Estate Sales
+LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, art and crystal.\nHours: 7 AM – 12 PM (Saturday\
+ , January 9\, local to Phoenix).\nRun by Amazing Finds Estate Sales.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/AZ/Sun-City/
+ 85351/5196990\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/a9e27ce54582259d/\nConfirm the address and hours on the original
+  listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a9e27ce54582259d/
+END:VEVENT
+END:VCALENDAR

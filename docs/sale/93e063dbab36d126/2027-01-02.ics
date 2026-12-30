@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93e063dbab36d126-2027-01-02@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270102T150000Z
+DTEND:20270102T220000Z
+SUMMARY:Plano Vintage Estate Sale: ONE DAY ONLY!
+LOCATION:Plano\, TX 75023 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, art\, electronics and cameras.\nHours: 9 AM – 4 PM (
+ Saturday\, January 2\, local to Dallas–Fort Worth).\nOriginal listing (
+ EstateSales.net): https://www.estatesales.net/TX/Plano/75023/5200869\nSal
+ e page on The Dig: https://rheinze08.github.io/the-dig-web/sale/93e063dba
+ b36d126/\nConfirm the address and hours on the original listing before yo
+ u travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/93e063dbab36d126/
+END:VEVENT
+END:VCALENDAR

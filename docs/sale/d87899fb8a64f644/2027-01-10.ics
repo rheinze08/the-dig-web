@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d87899fb8a64f644-2027-01-10@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270110T140000Z
 DTEND:20270110T230000Z
 SUMMARY:BEAUTIFUL BRENTWOOD ESTATE SALE!!!
-LOCATION:Brentwood\, TN 37027 (Address releases Friday 9:00 AM)
+LOCATION:7081 Willowick Dr\, Brentwood\, TN 37027
 DESCRIPTION:Tools\, furniture\, kitchen\, china and crystal.\nHours: 8 AM 
- – 5 PM (Sunday\, January 10\, local to Nashville).\nRun by Estate Sales
-  By Sheila.\nOriginal listing (EstateSales.net): https://www.estatesales.
- net/TN/Brentwood/37027/5184357\nSale page on The Dig: https://rheinze08.g
- ithub.io/the-dig-web/sale/d87899fb8a64f644/\nConfirm the address and hour
- s on the original listing before you travel.
+ – 5 PM (Sunday\, January 10\, local to Nashville).\nRun by ESTATE SALES
+  BY SHEILA.\nOriginal listing (EstateSales.org): https://estatesales.org/
+ estate-sales/tn/brentwood/37027/beautiful-brentwood-estate-sale-2477166\n
+ Sale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/d87899
+ fb8a64f644/\nConfirm the address and hours on the original listing before
+  you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d87899fb8a64f644/
 END:VEVENT
 END:VCALENDAR

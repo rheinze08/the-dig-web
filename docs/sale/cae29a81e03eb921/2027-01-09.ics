@@ -5,18 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cae29a81e03eb921-2027-01-09@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270109T150000Z
 DTEND:20270109T210000Z
 SUMMARY:Behind the Canvas: Ann Bell Art Studio Estate Sale | Houston Museu
  m District
 LOCATION:Houston\, TX 77004 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Art.\nHours: 9 AM – 3 PM (Saturday\, January 9\, local to Ho
- uston).\nRun by Blue Moon Estate Sales Brazos Valley.\nOriginal listing (
- EstateSales.org): https://estatesales.org/estate-sales/tx/houston/77004/b
- ehind-the-canvas-ann-bell-2479375\nSale page on The Dig: https://rheinze0
- 8.github.io/the-dig-web/sale/cae29a81e03eb921/\nConfirm the address and h
- ours on the original listing before you travel.
+DESCRIPTION:A square painting shows a yellow and orange sunflower against 
+ a blue background\, with a signature at lower left.\nHours: 9 AM – 3 PM
+  (Saturday\, January 9\, local to Houston).\nRun by Blue Moon Estate Sale
+ s Brazos Valley.\nOriginal listing (EstateSales.org): https://estatesales
+ .org/estate-sales/tx/houston/77004/behind-the-canvas-ann-bell-2479375\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/cae29a81
+ e03eb921/\nConfirm the address and hours on the original listing before y
+ ou travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/cae29a81e03eb921/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f44509cc4e56c334-2027-01-07@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270107T150000Z
+DTEND:20270107T210000Z
+SUMMARY:FRENCH QUARTER POP-UP RITZY ESTATE RUGS ART DINING!
+LOCATION:Fort Worth\, TX 76107 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Art and rugs.\nHours: 9 AM – 3 PM (Thursday\, January 7\, lo
+ cal to Dallas–Fort Worth).\nRun by Cottage Classics Estate Sales.\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/TX/Fort-Worth
+ /76107/5195874\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/f44509cc4e56c334/\nConfirm the address and hours on the origina
+ l listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f44509cc4e56c334/
+END:VEVENT
+END:VCALENDAR

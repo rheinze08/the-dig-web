@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fd2ef7ae351fcb8f-2027-01-01@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270101T150000Z
 DTEND:20270101T210000Z
 SUMMARY:OPEN DOOR ESTATE SALES WILL BE IN PHOENIX 12/31-1/1-1/2
 LOCATION:Phoenix\, AZ 85044 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 8 AM – 2 PM (Friday\, January 1\, local to Phoenix).\
- nRun by Open Door Estate Sales.\nOriginal listing (EstateSales.net): http
- s://www.estatesales.net/AZ/Phoenix/85044/5199126\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/fd2ef7ae351fcb8f/\nConfirm th
- e address and hours on the original listing before you travel.
+DESCRIPTION:Two red ottomans sit in front of a red sofa with striped pillo
+ ws\, beside a floor lamp and a framed harbor scene.\nHours: 8 AM – 2 PM
+  (Friday\, January 1\, local to Phoenix).\nRun by Open Door Estate Sales.
+ \nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Phoe
+ nix/85044/5199126\nSale page on The Dig: https://rheinze08.github.io/the-
+ dig-web/sale/fd2ef7ae351fcb8f/\nConfirm the address and hours on the orig
+ inal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/fd2ef7ae351fcb8f/
 END:VEVENT
 END:VCALENDAR

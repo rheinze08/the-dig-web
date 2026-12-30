@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:385998ba38495066-2027-01-07@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270107T150000Z
+DTEND:20270107T200000Z
+SUMMARY:Antique Smalls Galore\, Military\, Waterford\, Lladro\, Turned Woo
+ d\, And So Much More!
+LOCATION:Lawrenceville\, GA 30044 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, kitchen\, art and electronics.\nHou
+ rs: 10 AM – 3 PM (Thursday\, January 7\, local to Atlanta).\nRun by 2 O
+ ld Dogs.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /GA/Lawrenceville/30044/5200152\nSale page on The Dig: https://rheinze08.
+ github.io/the-dig-web/sale/385998ba38495066/\nConfirm the address and hou
+ rs on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/385998ba38495066/
+END:VEVENT
+END:VCALENDAR

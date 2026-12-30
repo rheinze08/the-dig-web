@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5fcf0e18ddec35fc-2027-01-02@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270102T140000Z
 DTEND:20270102T190000Z
 SUMMARY:Amazing Finds Estate Sales
 LOCATION:Sun City\, AZ 85351 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 7 AM – 12 PM (Saturday\, January 2\, local to Phoenix
- ).\nRun by Amazing Finds Estate Sales.\nOriginal listing (EstateSales.net
- ): https://www.estatesales.net/AZ/Sun-City/85351/5196969\nSale page on Th
- e Dig: https://rheinze08.github.io/the-dig-web/sale/5fcf0e18ddec35fc/\nCo
- nfirm the address and hours on the original listing before you travel.
+DESCRIPTION:A decanter and six goblets sit near Coca-Cola and Levi's belt 
+ buckles\, serving spoons and framed needlework.\nHours: 7 AM – 12 PM (S
+ aturday\, January 2\, local to Phoenix).\nRun by Amazing Finds Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/S
+ un-City/85351/5196969\nSale page on The Dig: https://rheinze08.github.io/
+ the-dig-web/sale/5fcf0e18ddec35fc/\nConfirm the address and hours on the 
+ original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5fcf0e18ddec35fc/
 END:VEVENT
 END:VCALENDAR

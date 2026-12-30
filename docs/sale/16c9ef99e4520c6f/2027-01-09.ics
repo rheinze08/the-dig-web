@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:16c9ef99e4520c6f-2027-01-09@rheinze08.github.io
-DTSTAMP:20261229T114206Z
+DTSTAMP:20261230T114203Z
 DTSTART:20270109T150000Z
 DTEND:20270109T230000Z
 SUMMARY:Janelle Stone Estate Sale! Preston Hollow
 LOCATION:Dallas\, TX 75220 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 5 PM (Saturday\, January 9\, local to Dallas
- –Fort Worth).\nRun by Janelle Stone Estate Services.\nOriginal listing 
- (EstateSales.net): https://www.estatesales.net/TX/Dallas/75220/5199927\nS
- ale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/16c9ef9
- 9e4520c6f/\nConfirm the address and hours on the original listing before 
- you travel.
+DESCRIPTION:A bird print sofa and loveseat face a round coffee table. Othe
+ r photos show blue and white vases and rooster pitchers.\nHours: 9 AM –
+  5 PM (Saturday\, January 9\, local to Dallas–Fort Worth).\nRun by Jane
+ lle Stone Estate Services.\nOriginal listing (EstateSales.net): https://w
+ ww.estatesales.net/TX/Dallas/75220/5199927\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/16c9ef99e4520c6f/\nConfirm the addr
+ ess and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/16c9ef99e4520c6f/
 END:VEVENT
 END:VCALENDAR

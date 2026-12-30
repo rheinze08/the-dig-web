@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e39941fe75893d7a-2027-01-02@rheinze08.github.io
+DTSTAMP:20261230T114203Z
+DTSTART:20270102T140000Z
+DTEND:20270102T210000Z
+SUMMARY:ONE DAY BLOWOUT! Furniture\, housewares\, decor\, TV\, tools
+LOCATION:Douglasville\, GA 30134 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen and electronics.\nHours: 9 AM – 
+ 4 PM (Saturday\, January 2\, local to Atlanta).\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/GA/Douglasville/30134/5199705\nSa
+ le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/e39941fe
+ 75893d7a/\nConfirm the address and hours on the original listing before y
+ ou travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e39941fe75893d7a/
+END:VEVENT
+END:VCALENDAR
