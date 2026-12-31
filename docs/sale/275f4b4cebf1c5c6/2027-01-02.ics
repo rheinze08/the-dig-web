@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:275f4b4cebf1c5c6-2027-01-02@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270102T160000Z
 DTEND:20270102T220000Z
 SUMMARY:Vintage Men's Style & Electronics Nashville Estate Sale
 LOCATION:Nashville\, TN 37214 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
- s: 10 AM – 4 PM (Saturday\, January 2\, local to Nashville).\nRun by Ne
- w Life Estate Sales.\nOriginal listing (EstateSales.net): https://www.est
- atesales.net/TN/Nashville/37214/5200932\nSale page on The Dig: https://rh
- einze08.github.io/the-dig-web/sale/275f4b4cebf1c5c6/\nConfirm the address
-  and hours on the original listing before you travel.
+DESCRIPTION:Reel-to-reel tape decks sit near a filing cabinet\, a chest of
+  drawers and a wingback chair.\nHours: 10 AM – 4 PM (Saturday\, January
+  2\, local to Nashville).\nRun by New Life Estate Sales.\nOriginal listin
+ g (EstateSales.net): https://www.estatesales.net/TN/Nashville/37214/52009
+ 32\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/27
+ 5f4b4cebf1c5c6/\nConfirm the address and hours on the original listing be
+ fore you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/275f4b4cebf1c5c6/
 END:VEVENT
 END:VCALENDAR

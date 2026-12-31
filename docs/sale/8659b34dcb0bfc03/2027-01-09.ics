@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8659b34dcb0bfc03-2027-01-09@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270109T160000Z
 DTEND:20270109T230000Z
 SUMMARY:Grant's Gallery & Antiques
 LOCATION:7170 W Belmont Ave\, Glendale\, AZ 85303
-DESCRIPTION:Furniture\, collectibles\, clothing\, art and antiques.\nHours
- : 9 AM – 4 PM (Saturday\, January 9\, local to Phoenix).\nOriginal list
- ing (EstateSales.org): https://estatesales.org/estate-sales/az/glendale/8
- 5303/grants-gallery-antiques-2479627\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/8659b34dcb0bfc03/\nConfirm the address an
- d hours on the original listing before you travel.
+DESCRIPTION:Framed pictures show riders on horseback\, an owl in a tree\, 
+ breaking waves and a still life of pots and corn.\nHours: 9 AM – 4 PM (
+ Saturday\, January 9\, local to Phoenix).\nOriginal listing (EstateSales.
+ org): https://estatesales.org/estate-sales/az/glendale/85303/grants-galle
+ ry-antiques-2479627\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/8659b34dcb0bfc03/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/8659b34dcb0bfc03/
 END:VEVENT
 END:VCALENDAR

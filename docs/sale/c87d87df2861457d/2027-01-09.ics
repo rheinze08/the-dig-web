@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c87d87df2861457d-2027-01-09@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:Southlake Curiosities
+LOCATION:Southlake\, TX 76092 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 9 AM – 4 PM (Saturday\, January 9\, local to Dallas–Fort Wo
+ rth).\nRun by Millo Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Southlake/76092/5201151\nSale page on The Di
+ g: https://rheinze08.github.io/the-dig-web/sale/c87d87df2861457d/\nConfir
+ m the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c87d87df2861457d/
+END:VEVENT
+END:VCALENDAR

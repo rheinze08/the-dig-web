@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2aaebef78e8fc5b8-2027-01-01@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270101T150000Z
+DTEND:20270101T220000Z
+SUMMARY:Estate sale
+LOCATION:9746 Ellen Street near El Chaco and Tejas\, Baytown\, TX
+DESCRIPTION:Furniture.\nHours: 9 AM – 4 PM (Friday\, January 1\, local t
+ o Houston).\nOriginal listing (Craigslist Houston): https://www.craigslis
+ t.org/view/d/baytown-estate-sale/54N8ThbLQvomHUekQ9aJbT\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/2aaebef78e8fc5b8/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/2aaebef78e8fc5b8/
+END:VEVENT
+END:VCALENDAR

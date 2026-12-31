@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b54f1abc0f9d20b2-2027-01-08@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270108T150000Z
+DTEND:20270108T210000Z
+SUMMARY:Maplewood South Estate Sale | Greater Meyerland\, Houston
+LOCATION:Houston\, TX 77096 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 3 PM (Friday\, January 8\, local to Houston).\
+ nRun by Blue Moon Estate Sales Central Houston and Sugar Land.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/TX/Houston/77096/5
+ 200536\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
+ e/b54f1abc0f9d20b2/\nConfirm the address and hours on the original listin
+ g before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/b54f1abc0f9d20b2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:339690b79a313476-2027-01-07@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270107T160000Z
+DTEND:20270107T220000Z
+SUMMARY:Delish!
+LOCATION:Bulverde\, TX 78163 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Thursday\, January 7\, local to San Ant
+ onio).\nRun by Ta's Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Bulverde/78163/5201280\nSale page on The Dig
+ : https://rheinze08.github.io/the-dig-web/sale/339690b79a313476/\nConfirm
+  the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/339690b79a313476/
+END:VEVENT
+END:VCALENDAR

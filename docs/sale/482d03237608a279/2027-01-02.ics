@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:482d03237608a279-2027-01-02@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Round Rock Estate Sale
 LOCATION:3466 Flowstone Ln\, Round Rock\, TX
-DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and figurines.\nH
- ours: Hours not listed (Saturday\, January 2\, local to Austin).\nOrigina
- l listing (Craigslist Austin): https://www.craigslist.org/view/d/round-ro
- ck-round-rock-estate-sale/ezisphUFbjgecfGucgoxdD\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/482d03237608a279/\nConfirm th
- e address and hours on the original listing before you travel.
+DESCRIPTION:The jewelry includes a pink flower ring\, cross and heart pend
+ ants\, bracelets\, drop earrings and religious medals.\nHours: Hours not 
+ listed (Saturday\, January 2\, local to Austin).\nOriginal listing (Craig
+ slist Austin): https://www.craigslist.org/view/d/round-rock-round-rock-es
+ tate-sale/ezisphUFbjgecfGucgoxdD\nSale page on The Dig: https://rheinze08
+ .github.io/the-dig-web/sale/482d03237608a279/\nConfirm the address and ho
+ urs on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/482d03237608a279/
 END:VEVENT
 END:VCALENDAR

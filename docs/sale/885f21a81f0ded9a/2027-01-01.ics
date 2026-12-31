@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:885f21a81f0ded9a-2027-01-01@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year\, Vintage Vibes & Cool Finds! Littleton Blue Moon New Yea
  r's E
 LOCATION:Littleton\, CO (Address releases Thursday 9:00 AM)
-DESCRIPTION:Collectibles\, art\, electronics\, antiques and mid-century.\n
- Hours: Opens 10 AM (Friday\, January 1\, local to Denver).\nOriginal list
- ing (Craigslist Denver): https://www.craigslist.org/view/d/littleton-new-
- year-vintage-vibes-cool/u5PvQBjSPbPodGSBiFqnpp\nSale page on The Dig: htt
- ps://rheinze08.github.io/the-dig-web/sale/885f21a81f0ded9a/\nConfirm the 
- address and hours on the original listing before you travel.
+DESCRIPTION:A glass-front cabinet adjoins a mirrored drop-front desk with 
+ three drawers. Two figurines are also shown.\nHours: Opens 10 AM (Friday\
+ , January 1\, local to Denver).\nOriginal listing (Craigslist Denver): ht
+ tps://www.craigslist.org/view/d/littleton-new-year-vintage-vibes-cool/u5P
+ vQBjSPbPodGSBiFqnpp\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/885f21a81f0ded9a/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/885f21a81f0ded9a/
 END:VEVENT
 END:VCALENDAR

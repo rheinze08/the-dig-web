@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d30da050f14ab437-2027-01-03@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270103T150000Z
+DTEND:20270103T210000Z
+SUMMARY:Asian Items\, WW2\, Militaria\, Antiques\, and DVDs in Marietta
+LOCATION:Marietta\, GA 30008 (Address releases Friday 9:00 AM)
+DESCRIPTION:Collectibles and antiques.\nHours: 10 AM – 4 PM (Sunday\, Ja
+ nuary 3\, local to Atlanta).\nRun by Bennett And Sudderth LLC.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/GA/Marietta/30008/
+ 5200833\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sa
+ le/d30da050f14ab437/\nConfirm the address and hours on the original listi
+ ng before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d30da050f14ab437/
+END:VEVENT
+END:VCALENDAR

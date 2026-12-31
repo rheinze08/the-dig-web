@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95f8778979dec525-2027-01-01@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270101T160000Z
+DTEND:20270101T210000Z
+SUMMARY:FABULOUS FLOWERMOUND SALE
+LOCATION:Flower Mound\, TX 75028 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, vinyl & records\, kitchen\, clothing and books.\nH
+ ours: 10 AM – 3 PM (Friday\, January 1\, local to Dallas–Fort Worth).
+ \nRun by Dusty Gold Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Flower-Mound/75028/5201172\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/95f8778979dec525/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/95f8778979dec525/
+END:VEVENT
+END:VCALENDAR

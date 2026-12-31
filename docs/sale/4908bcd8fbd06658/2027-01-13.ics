@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4908bcd8fbd06658-2027-01-13@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270113T140000Z
+DTEND:20270113T210000Z
+SUMMARY:FULL TO OVERFLOWING LILBURN ESTATE SALE!
+LOCATION:Lilburn\, GA 30047 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: 9 
+ AM – 4 PM (Wednesday\, January 13\, local to Atlanta).\nRun by Southern
+  Estates.\nOriginal listing (EstateSales.net): https://www.estatesales.ne
+ t/GA/Lilburn/30047/5162058\nSale page on The Dig: https://rheinze08.githu
+ b.io/the-dig-web/sale/4908bcd8fbd06658/\nConfirm the address and hours on
+  the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/4908bcd8fbd06658/
+END:VEVENT
+END:VCALENDAR

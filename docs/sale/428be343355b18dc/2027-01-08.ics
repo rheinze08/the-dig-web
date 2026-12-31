@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:428be343355b18dc-2027-01-08@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270108T160000Z
 DTEND:20270108T210000Z
 SUMMARY:Happy New Year\, Austin!
 LOCATION:Austin\, TX 78749 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 3 PM (Friday\, January 8\, local to Austin).\
- nRun by Overstreet Estates\, LLC.\nOriginal listing (EstateSales.net): ht
- tps://www.estatesales.net/TX/Austin/78749/5200881\nSale page on The Dig: 
- https://rheinze08.github.io/the-dig-web/sale/428be343355b18dc/\nConfirm t
- he address and hours on the original listing before you travel.
+DESCRIPTION:A cubby shelf holds animal figurines and miniature houses. Pat
+ io chairs surround a table near large planters.\nHours: 10 AM – 3 PM (F
+ riday\, January 8\, local to Austin).\nRun by Overstreet Estates\, LLC.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/TX/Austin
+ /78749/5200881\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/428be343355b18dc/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/428be343355b18dc/
 END:VEVENT
 END:VCALENDAR

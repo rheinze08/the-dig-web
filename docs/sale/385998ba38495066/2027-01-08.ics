@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:385998ba38495066-2027-01-08@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270108T150000Z
 DTEND:20270108T200000Z
 SUMMARY:Antique Smalls Galore\, Military\, Waterford\, Lladro\, Turned Woo
  d\, And So Much More!
 LOCATION:Lawrenceville\, GA 30044 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Furniture\, collectibles\, kitchen\, art and electronics.\nHou
- rs: 10 AM – 3 PM (Friday\, January 8\, local to Atlanta).\nRun by 2 Old
-  Dogs.\nOriginal listing (EstateSales.net): https://www.estatesales.net/G
- A/Lawrenceville/30044/5200152\nSale page on The Dig: https://rheinze08.gi
- thub.io/the-dig-web/sale/385998ba38495066/\nConfirm the address and hours
-  on the original listing before you travel.
+DESCRIPTION:A floral table lamp\, a purple-lined writing box\, a handled b
+ asket\, a leapfrog figurine and a dolphin sculpture.\nHours: 10 AM – 3 
+ PM (Friday\, January 8\, local to Atlanta).\nRun by 2 Old Dogs.\nOriginal
+  listing (EstateSales.net): https://www.estatesales.net/GA/Lawrenceville/
+ 30044/5200152\nSale page on The Dig: https://rheinze08.github.io/the-dig-
+ web/sale/385998ba38495066/\nConfirm the address and hours on the original
+  listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/385998ba38495066/
 END:VEVENT
 END:VCALENDAR

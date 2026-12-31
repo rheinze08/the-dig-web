@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fe4eaacc1f42c5c-2027-01-02@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270102T150000Z
+DTEND:20270102T230000Z
+SUMMARY:Happy New Year! Old Treasures- New Year
+LOCATION:San Antonio\, TX 78250 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 9 AM – 5 PM (Saturday\, January 2\, local to San Antonio).\nRun by S
+ an Antonio Estate Sales LLC.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/TX/San-Antonio/78250/5201697\nSale page on The Dig: 
+ https://rheinze08.github.io/the-dig-web/sale/7fe4eaacc1f42c5c/\nConfirm t
+ he address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7fe4eaacc1f42c5c/
+END:VEVENT
+END:VCALENDAR

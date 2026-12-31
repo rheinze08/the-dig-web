@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe23b94044861808-2027-01-02@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270102T143000Z
+DTEND:20270102T203000Z
+SUMMARY:$20 Fill Up A Box Sale
+LOCATION:Elgin\, TX 78621 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 8:30 AM – 2:30 PM (Saturday\, January 2\, local to Au
+ stin).\nRun by Dixie Chatham.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/Elgin/78621/5201550\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/fe23b94044861808/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/fe23b94044861808/
+END:VEVENT
+END:VCALENDAR

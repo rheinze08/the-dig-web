@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7b30e783292dc921-2027-01-02@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270102T160000Z
 DTEND:20270102T220000Z
 SUMMARY:Tools\, Home & More Nashville Estate Sale
 LOCATION:Nashville\, TN 37214 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools.\nHours: 10 AM – 4 PM (Saturday\, January 2\, local to
-  Nashville).\nRun by New Life Estate Sales.\nOriginal listing (EstateSale
- s.org): https://estatesales.org/estate-sales/tn/nashville/37214/tools-hom
- e-more-nashville-estate-2479641\nSale page on The Dig: https://rheinze08.
- github.io/the-dig-web/sale/7b30e783292dc921/\nConfirm the address and hou
- rs on the original listing before you travel.
+DESCRIPTION:Stacks of white plates\, bowls and saucers share a kitchen isl
+ and with rows of cups and patterned mugs.\nHours: 10 AM – 4 PM (Saturda
+ y\, January 2\, local to Nashville).\nRun by New Life Estate Sales.\nOrig
+ inal listing (EstateSales.org): https://estatesales.org/estate-sales/tn/n
+ ashville/37214/tools-home-more-nashville-estate-2479641\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/7b30e783292dc921/\nCon
+ firm the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7b30e783292dc921/
 END:VEVENT
 END:VCALENDAR

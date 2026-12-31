@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d64c79846c385be5-2027-01-01@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270101T150000Z
 DTEND:20270101T230000Z
 SUMMARY:Duncanville Estate Sale
 LOCATION:Duncanville\, TX 75116 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture.\nHours: 9 AM – 5 PM (Friday\, January 1\, local t
- o Dallas–Fort Worth).\nRun by Boulevard Emporium\, Inc..\nOriginal list
- ing (EstateSales.net): https://www.estatesales.net/TX/Duncanville/75116/5
- 200734\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sal
- e/d64c79846c385be5/\nConfirm the address and hours on the original listin
- g before you travel.
+DESCRIPTION:A platter with a fish design stands behind a teal ruffled bowl
+ . The dining table holds plates\, cups and stemware.\nHours: 9 AM – 5 P
+ M (Friday\, January 1\, local to Dallas–Fort Worth).\nRun by Boulevard 
+ Emporium\, Inc..\nOriginal listing (EstateSales.net): https://www.estates
+ ales.net/TX/Duncanville/75116/5200734\nSale page on The Dig: https://rhei
+ nze08.github.io/the-dig-web/sale/d64c79846c385be5/\nConfirm the address a
+ nd hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d64c79846c385be5/
 END:VEVENT
 END:VCALENDAR

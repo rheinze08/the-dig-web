@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:58a7cb8be64acd74-2027-01-08@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270108T160000Z
+DTEND:20270109T000000Z
+SUMMARY:James Major Estate Sales presents a Curated Collection in Colleyvi
+ lle.
+LOCATION:Colleyville\, TX 76034 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, clothing and crystal.\nHo
+ urs: 10 AM – 6 PM (Friday\, January 8\, local to Dallas–Fort Worth).\
+ nRun by James Major Estate Sales.\nOriginal listing (EstateSales.net): ht
+ tps://www.estatesales.net/TX/Colleyville/76034/5201577\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/58a7cb8be64acd74/\nConf
+ irm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/58a7cb8be64acd74/
+END:VEVENT
+END:VCALENDAR

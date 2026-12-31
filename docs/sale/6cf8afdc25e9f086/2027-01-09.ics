@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6cf8afdc25e9f086-2027-01-09@rheinze08.github.io
-DTSTAMP:20261230T114203Z
+DTSTAMP:20261231T114152Z
 DTSTART:20270109T160000Z
 DTEND:20270109T220000Z
 SUMMARY:Brentwood Estate Sale
@@ -13,10 +13,10 @@ LOCATION:Brentwood\, TN 37027 (Address releases Wednesday 9:00 AM)
 DESCRIPTION:Paisley chairs surround a long dining table\, and a spiral-hor
  ned kudu mount hangs above a framed map.\nHours: 10 AM – 4 PM (Saturday
  \, January 9\, local to Nashville).\nRun by Marigold Estate Sales - TN.\n
- Original listing (EstateSales.net): https://www.estatesales.net/TN/Brentw
- ood/37027/5195196\nSale page on The Dig: https://rheinze08.github.io/the-
- dig-web/sale/6cf8afdc25e9f086/\nConfirm the address and hours on the orig
- inal listing before you travel.
+ Original listing (EstateSales.org): https://estatesales.org/estate-sales/
+ tn/brentwood/37027/brentwood-estate-sale-2479667\nSale page on The Dig: h
+ ttps://rheinze08.github.io/the-dig-web/sale/6cf8afdc25e9f086/\nConfirm th
+ e address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/6cf8afdc25e9f086/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a0a8fbe58c76163-2027-01-01@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270101T150000Z
+DTEND:20270101T220000Z
+SUMMARY:New Year's Eve\, New Year's Day\, & Weekend Estate Blowout!
+LOCATION:1301 Custer #706 (Directly behind the Tee Time Bar)\, Plano\, TX 
+ 75075
+DESCRIPTION:Jewelry and clothing.\nHours: 9 AM – 4 PM (Friday\, January 
+ 1\, local to Dallas–Fort Worth).\nRun by Crush Estate Sales.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/TX/Plano/75075/520
+ 1688\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
+ 5a0a8fbe58c76163/\nConfirm the address and hours on the original listing 
+ before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/5a0a8fbe58c76163/
+END:VEVENT
+END:VCALENDAR

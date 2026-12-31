@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1e9f8ce02749c90-2026-12-31@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20261231T160000Z
+DTEND:20270101T010000Z
+SUMMARY:Estate sale 61 yrs 50% off thursday december 31st 9 to 5
+LOCATION:51st ave. . near Komatke lane\, Laveen\, AZ
+DESCRIPTION:Rings\, a bracelet and pendants have bright blue accents. A ch
+ ild's bike has a pink basket and training wheels.\nHours: 9 AM – 6 PM (
+ Thursday\, December 31\, local to Phoenix).\nOriginal listing (Craigslist
+  Phoenix): https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50
+ -off/nMkJymcHKeF3iPFGS2USYG\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/f1e9f8ce02749c90/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f1e9f8ce02749c90/
+END:VEVENT
+END:VCALENDAR

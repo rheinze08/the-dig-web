@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87a160a4d136b8e5-2027-01-03@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:South Austin ESTATE SALE - Sat 1/2 & Sun 1/3
+LOCATION:5713 Little Theater Bend\, Austin\, TX
+DESCRIPTION:Furniture\, clothing and art.\nHours: Opens 9 AM (Sunday\, Jan
+ uary 3\, local to Austin).\nOriginal listing (Craigslist Austin): https:/
+ /www.craigslist.org/view/d/austin-south-austin-estate-sale-sat-2/vB1cUg6d
+ rWJwEHCA37iG3n\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/87a160a4d136b8e5/\nConfirm the address and hours on the origina
+ l listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/87a160a4d136b8e5/
+END:VEVENT
+END:VCALENDAR

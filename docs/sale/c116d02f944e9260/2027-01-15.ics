@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c116d02f944e9260-2027-01-15@rheinze08.github.io
+DTSTAMP:20261231T114152Z
+DTSTART:20270115T160000Z
+DTEND:20270115T210000Z
+SUMMARY:SALE OF THE CENTURY !!! (Argyle/Denton) STARTING 2027 WITH A BANG 
+ !!!! Multi acre property !
+LOCATION:Argyle\, TX 76226 (Address releases Tuesday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 3 PM (Friday\, January 15\, local to Dallas
+ –Fort Worth).\nRun by J & S Estate Sales.\nOriginal listing (EstateSale
+ s.net): https://www.estatesales.net/TX/Argyle/76226/5189679\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/c116d02f944e9260/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c116d02f944e9260/
+END:VEVENT
+END:VCALENDAR
