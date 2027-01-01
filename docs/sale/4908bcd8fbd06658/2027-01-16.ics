@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4908bcd8fbd06658-2027-01-16@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270116T140000Z
 DTEND:20270116T203000Z
 SUMMARY:FULL TO OVERFLOWING LILBURN ESTATE SALE!
 LOCATION:Lilburn\, GA 30047 (Address releases Tuesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, kitchen and clothing.\nHours: 9 
- AM – 3:30 PM (Saturday\, January 16\, local to Atlanta).\nRun by Southe
- rn Estates.\nOriginal listing (EstateSales.net): https://www.estatesales.
- net/GA/Lilburn/30047/5162058\nSale page on The Dig: https://rheinze08.git
- hub.io/the-dig-web/sale/4908bcd8fbd06658/\nConfirm the address and hours 
- on the original listing before you travel.
+DESCRIPTION:Pink floral plates\, teacups and an oval platter share a table
+ . A glass-front cabinet holds stemware and a teapot.\nHours: 9 AM – 3:3
+ 0 PM (Saturday\, January 16\, local to Atlanta).\nRun by Southern Estates
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/GA/Lil
+ burn/30047/5162058\nSale page on The Dig: https://rheinze08.github.io/the
+ -dig-web/sale/4908bcd8fbd06658/\nConfirm the address and hours on the ori
+ ginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/4908bcd8fbd06658/
 END:VEVENT
 END:VCALENDAR

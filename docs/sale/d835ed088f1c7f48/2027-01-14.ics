@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d835ed088f1c7f48-2027-01-14@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270114T150000Z
+DTEND:20270114T210000Z
+SUMMARY:Mechanic's Man Cave
+LOCATION:Phoenix\, AZ 85053 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, collectibles\, vehicles\, books and electronics.\nHour
+ s: 8 AM – 2 PM (Thursday\, January 14\, local to Phoenix).\nRun by Az E
+ legant Estates LLC.\nOriginal listing (EstateSales.net): https://www.esta
+ tesales.net/AZ/Phoenix/85053/5198196\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/d835ed088f1c7f48/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/d835ed088f1c7f48/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:08f4d59a31b5e489-2027-01-16@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270116T150000Z
+DTEND:20270116T220000Z
+SUMMARY:Living Estate Sale Russell and Janet Payne
+LOCATION:Douglasville\, GA 30135 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 10 AM – 5 PM (Saturday\, January 16\, local to Atlanta).\nOriginal li
+ sting (EstateSales.net): https://www.estatesales.net/GA/Douglasville/3013
+ 5/5196453\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/
+ sale/08f4d59a31b5e489/\nConfirm the address and hours on the original lis
+ ting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/08f4d59a31b5e489/
+END:VEVENT
+END:VCALENDAR

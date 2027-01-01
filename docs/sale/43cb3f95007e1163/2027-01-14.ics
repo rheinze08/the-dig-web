@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:43cb3f95007e1163-2027-01-14@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270114T180000Z
+DTEND:20270114T220000Z
+SUMMARY:Strings of a Lifetime: Bluegrass HOA Eddie &Martha Adcock Estate S
+ ale
+LOCATION:1932 Shenandoah Trail\, Lebanon\, TN 37087
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 12 PM – 4 PM (Thursday\, January 14\, local to Nashville).\nR
+ un by Country Roads Estate Sales.\nOriginal listing (EstateSales.org): ht
+ tps://estatesales.org/estate-sales/tn/lebanon-/37087/strings-of-a-lifetim
+ e-bluegrass-2479695\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/43cb3f95007e1163/\nConfirm the address and hours on the or
+ iginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/43cb3f95007e1163/
+END:VEVENT
+END:VCALENDAR

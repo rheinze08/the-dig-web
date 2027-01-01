@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:089e4bd3c0f39b31-2027-01-10@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270110T160000Z
 DTEND:20270110T200000Z
 SUMMARY:Feels Like Fathers Place @ O'Connor
 LOCATION:Live Oak\, TX 78233 (Address releases Friday 9:00 AM)
-DESCRIPTION:Tools and kitchen.\nHours: 10 AM – 2 PM (Sunday\, January 10
- \, local to San Antonio).\nRun by Estates By Emilee LLC.\nOriginal listin
- g (EstateSales.net): https://www.estatesales.net/TX/San-Antonio/78233/513
- 9138\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/
- 089e4bd3c0f39b31/\nConfirm the address and hours on the original listing 
- before you travel.
+DESCRIPTION:A beige sectional with a chaise and patterned pillows sits bes
+ ide a coffee table and two matching end tables.\nHours: 10 AM – 2 PM (S
+ unday\, January 10\, local to San Antonio).\nRun by Estates By Emilee LLC
+ .\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/San
+ -Antonio/78233/5139138\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/089e4bd3c0f39b31/\nConfirm the address and hours on the
+  original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/089e4bd3c0f39b31/
 END:VEVENT
 END:VCALENDAR

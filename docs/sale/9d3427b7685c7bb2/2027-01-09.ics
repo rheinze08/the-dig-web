@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9d3427b7685c7bb2-2027-01-09@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270109T150000Z
 DTEND:20270109T200000Z
 SUMMARY:Timeless Treasures & Vintage Elegance – Mesa Estate Sale by Radi
  ant Estate Sales
 LOCATION:Mesa\, AZ 85205 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
- .\nHours: 8 AM – 1 PM (Saturday\, January 9\, local to Phoenix).\nRun b
- y Radiant Estate Sales.\nOriginal listing (EstateSales.net): https://www.
- estatesales.net/AZ/Mesa/85205/5197404\nSale page on The Dig: https://rhei
- nze08.github.io/the-dig-web/sale/9d3427b7685c7bb2/\nConfirm the address a
- nd hours on the original listing before you travel.
+DESCRIPTION:Four cane-back chairs surround an oval dining table. A low cab
+ inet beneath an oval mirror holds mugs and blue goblets.\nHours: 8 AM –
+  1 PM (Saturday\, January 9\, local to Phoenix).\nRun by Radiant Estate S
+ ales.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ
+ /Mesa/85205/5197404\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/9d3427b7685c7bb2/\nConfirm the address and hours on the or
+ iginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/9d3427b7685c7bb2/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:770c9395a1de26fc-2027-01-15@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270115T160000Z
+DTEND:20270115T220000Z
+SUMMARY:TNT in Plano
+LOCATION:Plano\, TX 75075 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, collectibles\, art and electronics.\nHours: 
+ 10 AM – 4 PM (Friday\, January 15\, local to Dallas–Fort Worth).\nRun
+  by TNT Estate Sale Services.\nOriginal listing (EstateSales.net): https:
+ //www.estatesales.net/TX/Plano/75075/5198070\nSale page on The Dig: https
+ ://rheinze08.github.io/the-dig-web/sale/770c9395a1de26fc/\nConfirm the ad
+ dress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/770c9395a1de26fc/
+END:VEVENT
+END:VCALENDAR

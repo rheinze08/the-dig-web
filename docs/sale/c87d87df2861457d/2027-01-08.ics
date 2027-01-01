@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c87d87df2861457d-2027-01-08@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270108T150000Z
 DTEND:20270108T220000Z
 SUMMARY:Southlake Curiosities
 LOCATION:Southlake\, TX 76092 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
- .\nHours: 9 AM – 4 PM (Friday\, January 8\, local to Dallas–Fort Wort
- h).\nRun by Millo Estate Sales.\nOriginal listing (EstateSales.net): http
- s://www.estatesales.net/TX/Southlake/76092/5201151\nSale page on The Dig:
-  https://rheinze08.github.io/the-dig-web/sale/c87d87df2861457d/\nConfirm 
- the address and hours on the original listing before you travel.
+DESCRIPTION:A ram mount\, a deer mount\, a pendulum wall clock and a displ
+ ay cabinet with dolls and a horse plate.\nHours: 9 AM – 4 PM (Friday\, 
+ January 8\, local to Dallas–Fort Worth).\nRun by Millo Estate Sales.\nO
+ riginal listing (EstateSales.net): https://www.estatesales.net/TX/Southla
+ ke/76092/5201151\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/c87d87df2861457d/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/c87d87df2861457d/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e241b63a954b0320-2027-01-16@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270116T143000Z
+DTEND:20270116T220000Z
+SUMMARY:Plano: Unbeatable Deals by Dayspring
+LOCATION:Plano\, TX 75075 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 8:30 AM – 4 PM (Saturday\, January 16\, local to Dall
+ as–Fort Worth).\nRun by Dayspring Estate Sales.\nOriginal listing (Esta
+ teSales.net): https://www.estatesales.net/TX/Plano/75075/5201346\nSale pa
+ ge on The Dig: https://rheinze08.github.io/the-dig-web/sale/e241b63a954b0
+ 320/\nConfirm the address and hours on the original listing before you tr
+ avel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e241b63a954b0320/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37d55ffa12b12c5b-2027-01-07@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270107T153000Z
+DTEND:20270107T210000Z
+SUMMARY:Sophisticated Fort Worth Estate Sale\, Designer Furniture and More
+ !
+LOCATION:Fort Worth\, TX 76179 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, clothing and art.\nHours:
+  9:30 AM – 3 PM (Thursday\, January 7\, local to Dallas–Fort Worth).\
+ nRun by My Jennarocity Estate Sales.\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/TX/Fort-Worth/76179/5202093\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/37d55ffa12b12c5b/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/37d55ffa12b12c5b/
+END:VEVENT
+END:VCALENDAR

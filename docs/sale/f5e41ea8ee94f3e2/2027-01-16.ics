@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5e41ea8ee94f3e2-2027-01-16@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270116T150000Z
+DTEND:20270116T220000Z
+SUMMARY:MODERN FURNITURE TOOLS N CRAFTY CRAFTY ESTATE SALE BY ALAMO AZTEK 
+ ESTATE SALES DFW
+LOCATION:Garland\, TX 75042 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 9 AM – 4 PM (Saturday\, January 16\, local to Dallas–Fort Worth).\
+ nRun by Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): ht
+ tps://estatesales.org/estate-sales/tx/garland/75042/modern-furniture-tool
+ s-crafty-crafty-2478198\nSale page on The Dig: https://rheinze08.github.i
+ o/the-dig-web/sale/f5e41ea8ee94f3e2/\nConfirm the address and hours on th
+ e original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f5e41ea8ee94f3e2/
+END:VEVENT
+END:VCALENDAR

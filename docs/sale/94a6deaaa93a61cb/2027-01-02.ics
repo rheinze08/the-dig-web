@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94a6deaaa93a61cb-2027-01-02@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270102T150000Z
+DTEND:20270102T210000Z
+SUMMARY:New Year New Stuff
+LOCATION:Jonesboro\, GA 30236 (Address releases Friday 9:00 AM)
+DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, January 2\, local to Atlanta
+ ).\nRun by Next Chapter Estates Sales Atlanta.\nOriginal listing (EstateS
+ ales.net): https://www.estatesales.net/GA/Jonesboro/30236/5202261\nSale p
+ age on The Dig: https://rheinze08.github.io/the-dig-web/sale/94a6deaaa93a
+ 61cb/\nConfirm the address and hours on the original listing before you t
+ ravel.
+URL:https://rheinze08.github.io/the-dig-web/sale/94a6deaaa93a61cb/
+END:VEVENT
+END:VCALENDAR

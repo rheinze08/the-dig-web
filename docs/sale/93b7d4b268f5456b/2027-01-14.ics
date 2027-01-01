@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93b7d4b268f5456b-2027-01-14@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270114T160000Z
+DTEND:20270114T210000Z
+SUMMARY:Martha Stewart Move Over/2 Kitchens/Huge Home/Beautiful Furnishing
+ s & Everything
+LOCATION:Gilbert\, AZ 85234 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 9 AM – 2 PM (Thursday\, January 14\, local to Phoenix).\nRun by An
+ na Marie's Estate Sales.\nOriginal listing (EstateSales.net): https://www
+ .estatesales.net/AZ/Gilbert/85234/5175504\nSale page on The Dig: https://
+ rheinze08.github.io/the-dig-web/sale/93b7d4b268f5456b/\nConfirm the addre
+ ss and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/93b7d4b268f5456b/
+END:VEVENT
+END:VCALENDAR

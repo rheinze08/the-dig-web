@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f624be42b70e59e8-2027-01-14@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270114T160000Z
+DTEND:20270114T220000Z
+SUMMARY:TNT in Garland
+LOCATION:Garland\, TX 75044 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, jewelry\, art\, antiques and watches.\nHours: 10 AM 
+ – 4 PM (Thursday\, January 14\, local to Dallas–Fort Worth).\nRun by 
+ TNT Estate Sale Services.\nOriginal listing (EstateSales.net): https://ww
+ w.estatesales.net/TX/Garland/75044/5187741\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/f624be42b70e59e8/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f624be42b70e59e8/
+END:VEVENT
+END:VCALENDAR

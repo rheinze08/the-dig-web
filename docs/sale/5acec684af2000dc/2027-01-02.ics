@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5acec684af2000dc-2027-01-02@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270102T150000Z
 DTEND:20270102T210000Z
 SUMMARY:Brookhaven Estate Sale
 LOCATION:Brookhaven\, GA 30319 (Address releases Friday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, January 2\, local to Atlanta
- ).\nRun by Bennett And Sudderth LLC.\nOriginal listing (EstateSales.net):
-  https://www.estatesales.net/GA/Atlanta/30319/5200830\nSale page on The D
- ig: https://rheinze08.github.io/the-dig-web/sale/5acec684af2000dc/\nConfi
- rm the address and hours on the original listing before you travel.
+DESCRIPTION:Painted birdhouses\, a reclining dog statue and two frog statu
+ es\, one wearing glasses and holding a book.\nHours: 10 AM – 4 PM (Satu
+ rday\, January 2\, local to Atlanta).\nRun by Bennett And Sudderth LLC.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/GA/Atlant
+ a/30319/5200830\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/5acec684af2000dc/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5acec684af2000dc/
 END:VEVENT
 END:VCALENDAR

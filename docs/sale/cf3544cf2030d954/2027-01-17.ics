@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf3544cf2030d954-2027-01-17@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270117T153000Z
+DTEND:20270117T230000Z
+SUMMARY:The Art of the Find | A Fondren Southwest Estate Sale
+LOCATION:Houston\, TX 77071 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Hours: 9:30 AM – 5 PM (Sunday\, January 17\, local to Housto
+ n).\nRun by River Oaks Estate Sales.\nOriginal listing (EstateSales.net):
+  https://www.estatesales.net/TX/Houston/77071/5197347\nSale page on The D
+ ig: https://rheinze08.github.io/the-dig-web/sale/cf3544cf2030d954/\nConfi
+ rm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/cf3544cf2030d954/
+END:VEVENT
+END:VCALENDAR

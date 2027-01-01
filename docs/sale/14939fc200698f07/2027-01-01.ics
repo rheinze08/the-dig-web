@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:14939fc200698f07-2027-01-01@rheinze08.github.io
-DTSTAMP:20261231T114152Z
-DTSTART:20270101T150000Z
-DTEND:20270101T213000Z
+DTSTAMP:20270101T114202Z
+DTSTART:20270101T170000Z
+DTEND:20270101T210000Z
 SUMMARY:We can’t have a sale\, so… it’s By-appointment @ the North D
  allas Mansion!
 LOCATION:Dallas\, TX 75252 (Address releases Tuesday 9:00 AM)
 DESCRIPTION:An oval coffee table sits between two green chaise lounges. Ot
- her pieces include a secretary desk and a floor mirror.\nHours: 9 AM – 
- 3:30 PM (Friday\, January 1\, local to Dallas–Fort Worth).\nRun by Robe
- rt Bilberry Estate Sales.\nOriginal listing (EstateSales.net): https://ww
- w.estatesales.net/TX/Dallas/75252/5196504\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/14939fc200698f07/\nConfirm the addre
- ss and hours on the original listing before you travel.
+ her pieces include a secretary desk and a floor mirror.\nHours: 11 AM –
+  3 PM (Friday\, January 1\, local to Dallas–Fort Worth).\nRun by Robert
+  Bilberry Estate Sales.\nOriginal listing (EstateSales.net): https://www.
+ estatesales.net/TX/Dallas/75252/5196504\nSale page on The Dig: https://rh
+ einze08.github.io/the-dig-web/sale/14939fc200698f07/\nConfirm the address
+  and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/14939fc200698f07/
 END:VEVENT
 END:VCALENDAR

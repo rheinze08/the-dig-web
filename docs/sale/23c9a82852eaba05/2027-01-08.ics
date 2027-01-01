@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:23c9a82852eaba05-2027-01-08@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270108T150000Z
+DTEND:20270108T220000Z
+SUMMARY:Multitude in Mesquite
+LOCATION:Mesquite\, TX 75150 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and kitchen
+ .\nHours: 9 AM – 4 PM (Friday\, January 8\, local to Dallas–Fort Wort
+ h).\nRun by Chickadee Lane Estate And Moving Sales\, LLC.\nOriginal listi
+ ng (EstateSales.org): https://estatesales.org/estate-sales/tx/mesquite/75
+ 150/multitude-in-mesquite-2479808\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/23c9a82852eaba05/\nConfirm the address and h
+ ours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/23c9a82852eaba05/
+END:VEVENT
+END:VCALENDAR

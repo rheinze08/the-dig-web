@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f44509cc4e56c334-2027-01-09@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270109T150000Z
-DTEND:20270109T210000Z
+DTEND:20270109T180000Z
 SUMMARY:FRENCH QUARTER POP-UP RITZY ESTATE RUGS ART DINING!
 LOCATION:Fort Worth\, TX 76107 (Address releases Tuesday 9:00 AM)
 DESCRIPTION:An orange dress with a sun headdress\, a red patterned rug\, f
- loral dishes\, a portrait and blue-rimmed planters.\nHours: 9 AM – 3 PM
-  (Saturday\, January 9\, local to Dallas–Fort Worth).\nRun by Cottage C
- lassics Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
- tatesales.net/TX/Fort-Worth/76107/5195874\nSale page on The Dig: https://
- rheinze08.github.io/the-dig-web/sale/f44509cc4e56c334/\nConfirm the addre
- ss and hours on the original listing before you travel.
+ loral dishes\, a portrait and blue-rimmed planters.\nHours: 9 AM – 12 P
+ M (Saturday\, January 9\, local to Dallas–Fort Worth).\nRun by Cottage 
+ Classics Estate Sales.\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/TX/Fort-Worth/76107/5195874\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/f44509cc4e56c334/\nConfirm the addr
+ ess and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f44509cc4e56c334/
 END:VEVENT
 END:VCALENDAR

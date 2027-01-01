@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:339690b79a313476-2027-01-08@rheinze08.github.io
-DTSTAMP:20261231T114152Z
+DTSTAMP:20270101T114202Z
 DTSTART:20270108T150000Z
 DTEND:20270108T230000Z
 SUMMARY:Delish!
 LOCATION:Bulverde\, TX 78163 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Hours: 9 AM – 5 PM (Friday\, January 8\, local to San Antoni
- o).\nRun by Ta's Estate Sales.\nOriginal listing (EstateSales.net): https
- ://www.estatesales.net/TX/Bulverde/78163/5201280\nSale page on The Dig: h
- ttps://rheinze08.github.io/the-dig-web/sale/339690b79a313476/\nConfirm th
- e address and hours on the original listing before you travel.
+DESCRIPTION:A floral pitcher\, cow creamer and rooster figurine sit beside
+  a stack of cookbooks topped with a wire basket.\nHours: 9 AM – 5 PM (F
+ riday\, January 8\, local to San Antonio).\nRun by Ta's Estate Sales.\nOr
+ iginal listing (EstateSales.net): https://www.estatesales.net/TX/Bulverde
+ /78163/5201280\nSale page on The Dig: https://rheinze08.github.io/the-dig
+ -web/sale/339690b79a313476/\nConfirm the address and hours on the origina
+ l listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/339690b79a313476/
 END:VEVENT
 END:VCALENDAR

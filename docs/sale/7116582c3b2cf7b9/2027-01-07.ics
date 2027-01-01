@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7116582c3b2cf7b9-2027-01-07@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270107T150000Z
+DTEND:20270107T220000Z
+SUMMARY:Huge Warehouse Sale January Special Fishing Tactical Vintage Colle
+ ctibles Tools Kitchen Clothes
+LOCATION:3903 Eisenhauer\, San Antonio\, TX 78218
+DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
+ s: 9 AM – 4 PM (Thursday\, January 7\, local to San Antonio).\nRun by A
+ lamo City Mercantale.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/TX/San-Antonio/78218/5202303\nSale page on The Dig: https:/
+ /rheinze08.github.io/the-dig-web/sale/7116582c3b2cf7b9/\nConfirm the addr
+ ess and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7116582c3b2cf7b9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4f468f1762879b3-2027-01-17@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270117T150000Z
+DTEND:20270117T210000Z
+SUMMARY:High-End\, Collector Filled\, Tiffany Lamps\, Giuseppe Armani\, Ma
+ hogany Furniture\, Antiques \, Paintings
+LOCATION:Stone Mountain\, GA 30087 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles\, art\, electronics and toys & games.
+ \nHours: 10 AM – 4 PM (Sunday\, January 17\, local to Atlanta).\nRun by
+  Rapid Estate Sales / Auction.\nOriginal listing (EstateSales.org): https
+ ://estatesales.org/estate-sales/ga/stone-mountain-/30087/highend-collecto
+ r-filled-tiffany-lamps-2478130\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/a4f468f1762879b3/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a4f468f1762879b3/
+END:VEVENT
+END:VCALENDAR

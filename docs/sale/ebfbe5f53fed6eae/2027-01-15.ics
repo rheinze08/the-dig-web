@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebfbe5f53fed6eae-2027-01-15@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270115T160000Z
+DTEND:20270115T220000Z
+SUMMARY:Tranquil Treasures Sale: Designer Bags\, Pearls\, Crafts & Home De
+ cor
+LOCATION:Fort Worth\, TX 76120 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and kitchen.\nHours
+ : 10 AM – 4 PM (Friday\, January 15\, local to Dallas–Fort Worth).\nR
+ un by My Jennarocity Estate Sales.\nOriginal listing (EstateSales.net): h
+ ttps://www.estatesales.net/TX/Fort-Worth/76120/5197272\nSale page on The 
+ Dig: https://rheinze08.github.io/the-dig-web/sale/ebfbe5f53fed6eae/\nConf
+ irm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/ebfbe5f53fed6eae/
+END:VEVENT
+END:VCALENDAR

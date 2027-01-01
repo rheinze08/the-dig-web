@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ae4beffe0419368-2027-01-09@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270109T150000Z
+DTEND:20270109T220000Z
+SUMMARY:Countryside Curiosities
+LOCATION:La Vernia\, TX 78121 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, kitchen\, china and antiques.\nHours: 9 
+ AM – 4 PM (Saturday\, January 9\, local to San Antonio).\nRun by All Th
+ at Sass Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
+ tatesales.net/TX/La-Vernia/78121/5201781\nSale page on The Dig: https://r
+ heinze08.github.io/the-dig-web/sale/7ae4beffe0419368/\nConfirm the addres
+ s and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7ae4beffe0419368/
+END:VEVENT
+END:VCALENDAR

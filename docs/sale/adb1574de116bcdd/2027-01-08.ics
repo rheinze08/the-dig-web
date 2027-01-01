@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adb1574de116bcdd-2027-01-08@rheinze08.github.io
+DTSTAMP:20270101T114202Z
+DTSTART:20270108T150000Z
+DTEND:20270108T220000Z
+SUMMARY:FRANKLIN ESTATE SALE
+LOCATION:Franklin\, TN 37064 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, collectibles and art.\nHours: 9 AM – 4 PM (Frida
+ y\, January 8\, local to Nashville).\nRun by Heritage Estate Sales.\nOrig
+ inal listing (EstateSales.net): https://www.estatesales.net/TN/Franklin/3
+ 7064/5201907\nSale page on The Dig: https://rheinze08.github.io/the-dig-w
+ eb/sale/adb1574de116bcdd/\nConfirm the address and hours on the original 
+ listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/adb1574de116bcdd/
+END:VEVENT
+END:VCALENDAR
