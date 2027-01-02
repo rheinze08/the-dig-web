@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfc8b110e211d750-2027-01-15@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270115T150000Z
+DTEND:20270115T220000Z
+SUMMARY:~Incredible Plano Estate Sale! More info coming soon!
+LOCATION:Plano\, TX 75075 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 9 AM – 4 PM (Friday\, January 15\, local to Dallas–
+ Fort Worth).\nRun by DFW Estate Liquidators.\nOriginal listing (EstateSal
+ es.net): https://www.estatesales.net/TX/Plano/75075/5172042\nSale page on
+  The Dig: https://rheinze08.github.io/the-dig-web/sale/dfc8b110e211d750/\
+ nConfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/dfc8b110e211d750/
+END:VEVENT
+END:VCALENDAR

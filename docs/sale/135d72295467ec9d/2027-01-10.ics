@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:135d72295467ec9d-2027-01-10@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270110T160000Z
+DTEND:20270110T210000Z
+SUMMARY:Brand Names in Stone Oak
+LOCATION:San Antonio\, TX 78260 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, clothing\, electronics and toys & games.\nHours: 1
+ 0 AM – 3 PM (Sunday\, January 10\, local to San Antonio).\nRun by Free 
+ Bird Home Editing LLC.\nOriginal listing (EstateSales.net): https://www.e
+ statesales.net/TX/San-Antonio/78260/5202942\nSale page on The Dig: https:
+ //rheinze08.github.io/the-dig-web/sale/135d72295467ec9d/\nConfirm the add
+ ress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/135d72295467ec9d/
+END:VEVENT
+END:VCALENDAR

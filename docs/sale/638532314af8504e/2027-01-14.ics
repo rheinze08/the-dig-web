@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:638532314af8504e-2027-01-14@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270114T160000Z
 DTEND:20270114T210000Z
 SUMMARY:The Vintage Vault Estate Sale: Joske’s\, Stamps\, Coins\, MCM & 
  Vintage Clothing
 LOCATION:San Antonio\, TX 78218 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and clothing.\nHour
- s: 10 AM – 3 PM (Thursday\, January 14\, local to San Antonio).\nRun by
-  The Elite Group Estate Sales\, LLC.\nOriginal listing (EstateSales.net):
-  https://www.estatesales.net/TX/San-Antonio/78218/5157933\nSale page on T
- he Dig: https://rheinze08.github.io/the-dig-web/sale/638532314af8504e/\nC
- onfirm the address and hours on the original listing before you travel.
+DESCRIPTION:Six light-colored chairs surround a dark dining table near an 
+ ornate three-drawer chest.\nHours: 10 AM – 3 PM (Thursday\, January 14\
+ , local to San Antonio).\nRun by The Elite Group Estate Sales\, LLC.\nOri
+ ginal listing (EstateSales.net): https://www.estatesales.net/TX/San-Anton
+ io/78218/5157933\nSale page on The Dig: https://rheinze08.github.io/the-d
+ ig-web/sale/638532314af8504e/\nConfirm the address and hours on the origi
+ nal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/638532314af8504e/
 END:VEVENT
 END:VCALENDAR

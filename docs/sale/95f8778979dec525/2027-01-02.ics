@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95f8778979dec525-2027-01-02@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270102T160000Z
+DTEND:20270102T210000Z
+SUMMARY:FABULOUS FLOWER MOUND SALE
+LOCATION:4605 Morningstar Circle\, Flower Mound\, TX 75028
+DESCRIPTION:A curved sofa with blue pillows\, two leaf-print armchairs and
+  shelves of board games including Monopoly.\nHours: 10 AM – 3 PM (Satur
+ day\, January 2\, local to Dallas–Fort Worth).\nRun by Dusty Gold Estat
+ e Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.net
+ /TX/Flower-Mound/75028/5201172\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/95f8778979dec525/\nConfirm the address and hour
+ s on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/95f8778979dec525/
+END:VEVENT
+END:VCALENDAR

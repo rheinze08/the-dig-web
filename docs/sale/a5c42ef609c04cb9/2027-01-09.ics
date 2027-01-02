@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5c42ef609c04cb9-2027-01-09@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270109T160000Z
+DTEND:20270109T210000Z
+SUMMARY:Fine Cloth\, Furs\, and Home Decor in Hurst by Godley Estate Sales
+LOCATION:Hurst\, TX 76053 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, jewelry\, collectibles\, kitchen and clothing.\nHo
+ urs: 10 AM – 3 PM (Saturday\, January 9\, local to Dallas–Fort Worth)
+ .\nRun by Godley Estate Sales.\nOriginal listing (EstateSales.net): https
+ ://www.estatesales.net/TX/Hurst/76053/5202654\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/a5c42ef609c04cb9/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/a5c42ef609c04cb9/
+END:VEVENT
+END:VCALENDAR

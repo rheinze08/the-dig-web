@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:255183eb5501e4d5-2027-01-16@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270116T150000Z
+DTEND:20270116T210000Z
+SUMMARY:Berry Hill\, TN Estate Sale | Furniture\, Home Décor\, Art\, Kitc
+ hen & More
+LOCATION:Berry Hill\, TN 37204 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen and art.\nHours: 9 AM – 3 PM (Saturday\,
+  January 16\, local to Nashville).\nRun by Estate Greats.\nOriginal listi
+ ng (EstateSales.net): https://www.estatesales.net/TN/Nashville/37204/5199
+ 903\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/2
+ 55183eb5501e4d5/\nConfirm the address and hours on the original listing b
+ efore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/255183eb5501e4d5/
+END:VEVENT
+END:VCALENDAR

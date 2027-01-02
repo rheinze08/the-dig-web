@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:caa125089c52e3c1-2027-01-15@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270115T160000Z
 DTEND:20270115T220000Z
 SUMMARY:Box It Up Bonanza: Kitchen\, Tech\, Furniture & Cozy Finds
 LOCATION:Fort Worth\, TX 76118 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and vehicles.\nHour
- s: 10 AM – 4 PM (Friday\, January 15\, local to Dallas–Fort Worth).\n
- Run by My Jennarocity Estate Sales.\nOriginal listing (EstateSales.net): 
- https://www.estatesales.net/TX/Fort-Worth/76118/5199561\nSale page on The
-  Dig: https://rheinze08.github.io/the-dig-web/sale/caa125089c52e3c1/\nCon
- firm the address and hours on the original listing before you travel.
+DESCRIPTION:Stuffed animals fill a bookcase\, and a table holds boxed game
+ s\, toy cars and a Captain America lunch box.\nHours: 10 AM – 4 PM (Fri
+ day\, January 15\, local to Dallas–Fort Worth).\nRun by My Jennarocity 
+ Estate Sales.\nOriginal listing (EstateSales.net): https://www.estatesale
+ s.net/TX/Fort-Worth/76118/5199561\nSale page on The Dig: https://rheinze0
+ 8.github.io/the-dig-web/sale/caa125089c52e3c1/\nConfirm the address and h
+ ours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/caa125089c52e3c1/
 END:VEVENT
 END:VCALENDAR

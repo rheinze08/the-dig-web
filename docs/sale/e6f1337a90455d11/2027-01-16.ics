@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6f1337a90455d11-2027-01-16@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270116T143000Z
+DTEND:20270116T210000Z
+SUMMARY:MONUMENTAL EXQUISITE DENTON ESTATE! MANSION STYLE HOME ALSO FOR SA
+ LE! MANY MORE PHOTOS COMING SOON!
+LOCATION:Denton\, TX 76205 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Hours: 8:30 AM – 3 PM (Saturday\, January 16\, local to Dall
+ as–Fort Worth).\nRun by Brent's Estate Sales.\nOriginal listing (Estate
+ Sales.net): https://www.estatesales.net/TX/Denton/76205/5195823\nSale pag
+ e on The Dig: https://rheinze08.github.io/the-dig-web/sale/e6f1337a90455d
+ 11/\nConfirm the address and hours on the original listing before you tra
+ vel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e6f1337a90455d11/
+END:VEVENT
+END:VCALENDAR

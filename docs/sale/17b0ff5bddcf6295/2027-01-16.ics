@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17b0ff5bddcf6295-2027-01-16@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270116T150000Z
+DTEND:20270116T210000Z
+SUMMARY:Stone Estate Solutions\, LLC - Great Sale in Roswell!!
+LOCATION:Roswell\, GA 30076 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, kitchen\, clothing and electronics.\nHours
+ : 10 AM – 4 PM (Saturday\, January 16\, local to Atlanta).\nRun by Ston
+ e Estate Solutions\, LLC.\nOriginal listing (EstateSales.org): https://es
+ tatesales.org/estate-sales/ga/roswell/30076/stone-estate-solutions-llc-gr
+ eat-2479740\nSale page on The Dig: https://rheinze08.github.io/the-dig-we
+ b/sale/17b0ff5bddcf6295/\nConfirm the address and hours on the original l
+ isting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/17b0ff5bddcf6295/
+END:VEVENT
+END:VCALENDAR

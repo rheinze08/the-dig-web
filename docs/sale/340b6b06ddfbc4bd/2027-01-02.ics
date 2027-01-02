@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:340b6b06ddfbc4bd-2027-01-02@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Estate Sale in North Austin
+LOCATION:12813 Woodmere Street near Anderson Mill Road\, Austin\, TX
+DESCRIPTION:Hours: Opens 9 AM (Saturday\, January 2\, local to Austin).\nO
+ riginal listing (Craigslist Austin): https://www.craigslist.org/view/d/au
+ stin-estate-sale-in-north-austin/15qnzSks1K8Md7dxbz4Kz7\nSale page on The
+  Dig: https://rheinze08.github.io/the-dig-web/sale/340b6b06ddfbc4bd/\nCon
+ firm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/340b6b06ddfbc4bd/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af8d270a8705cc89-2027-01-09@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270109T150000Z
+DTEND:20270109T200000Z
+SUMMARY:50% OFF Tumbleweed Estate warehouse sale
+LOCATION:Glendale\, AZ 85301 (Address releases Friday 9:00 AM)
+DESCRIPTION:Tools\, kitchen and clothing.\nHours: 8 AM – 1 PM (Saturday\
+ , January 9\, local to Phoenix).\nRun by Tumbleweed Estate Sales.\nOrigin
+ al listing (EstateSales.net): https://www.estatesales.net/AZ/Glendale/853
+ 01/5202972\nSale page on The Dig: https://rheinze08.github.io/the-dig-web
+ /sale/af8d270a8705cc89/\nConfirm the address and hours on the original li
+ sting before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/af8d270a8705cc89/
+END:VEVENT
+END:VCALENDAR

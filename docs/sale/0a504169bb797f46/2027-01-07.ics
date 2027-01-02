@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a504169bb797f46-2027-01-07@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270107T150000Z
+DTEND:20270107T210000Z
+SUMMARY:Estate Sale Solutions
+LOCATION:Mesa\, AZ 85202 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Furniture\, kitchen and art.\nHours: 8 AM – 2 PM (Thursday\,
+  January 7\, local to Phoenix).\nRun by Estate Sale Solutions.\nOriginal 
+ listing (EstateSales.net): https://www.estatesales.net/AZ/Mesa/85202/5202
+ 657\nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/0
+ a504169bb797f46/\nConfirm the address and hours on the original listing b
+ efore you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/0a504169bb797f46/
+END:VEVENT
+END:VCALENDAR

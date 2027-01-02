@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:94a6deaaa93a61cb-2027-01-02@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270102T150000Z
 DTEND:20270102T210000Z
 SUMMARY:New Year New Stuff
-LOCATION:Jonesboro\, GA 30236 (Address releases Friday 9:00 AM)
-DESCRIPTION:Hours: 10 AM – 4 PM (Saturday\, January 2\, local to Atlanta
- ).\nRun by Next Chapter Estates Sales Atlanta.\nOriginal listing (EstateS
- ales.net): https://www.estatesales.net/GA/Jonesboro/30236/5202261\nSale p
- age on The Dig: https://rheinze08.github.io/the-dig-web/sale/94a6deaaa93a
- 61cb/\nConfirm the address and hours on the original listing before you t
- ravel.
+LOCATION:9170 Thornton Blvd\, Jonesboro\, GA 30236
+DESCRIPTION:Handbags hang on a door\, colorful pouches fill a table and Ch
+ ristmas pillows rest on a green wingback chair.\nHours: 10 AM – 4 PM (S
+ aturday\, January 2\, local to Atlanta).\nRun by Next Chapter Estates Sal
+ es Atlanta.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/GA/Jonesboro/30236/5202261\nSale page on The Dig: https://rheinze08.g
+ ithub.io/the-dig-web/sale/94a6deaaa93a61cb/\nConfirm the address and hour
+ s on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/94a6deaaa93a61cb/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e045e4e6a16eec9c-2027-01-09@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270109T170000Z
+DTEND:20270109T210000Z
+SUMMARY:Amazing Finds Estate Sales (See description for directions)
+LOCATION:Goodyear\, AZ 85395 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Painted horses\, bird and ballerina figurines\, framed religio
+ us needlework and a chef holding a menu board.\nHours: 10 AM – 2 PM (Sa
+ turday\, January 9\, local to Phoenix).\nRun by Amazing Finds Estate Sale
+ s.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/Go
+ odyear/85395/5196981\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/e045e4e6a16eec9c/\nConfirm the address and hours on the o
+ riginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e045e4e6a16eec9c/
+END:VEVENT
+END:VCALENDAR

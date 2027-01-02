@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d835ed088f1c7f48-2027-01-14@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270114T150000Z
 DTEND:20270114T210000Z
 SUMMARY:Mechanic's Man Cave
 LOCATION:Phoenix\, AZ 85053 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, collectibles\, vehicles\, books and electronics.\nHour
- s: 8 AM – 2 PM (Thursday\, January 14\, local to Phoenix).\nRun by Az E
- legant Estates LLC.\nOriginal listing (EstateSales.net): https://www.esta
- tesales.net/AZ/Phoenix/85053/5198196\nSale page on The Dig: https://rhein
- ze08.github.io/the-dig-web/sale/d835ed088f1c7f48/\nConfirm the address an
- d hours on the original listing before you travel.
+DESCRIPTION:Photos show a red and white Chevrolet\, a Budweiser clock with
+  a horse-drawn wagon and a green Cubs stadium seat.\nHours: 8 AM – 2 PM
+  (Thursday\, January 14\, local to Phoenix).\nRun by Az Elegant Estates L
+ LC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/AZ/P
+ hoenix/85053/5198196\nSale page on The Dig: https://rheinze08.github.io/t
+ he-dig-web/sale/d835ed088f1c7f48/\nConfirm the address and hours on the o
+ riginal listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/d835ed088f1c7f48/
 END:VEVENT
 END:VCALENDAR

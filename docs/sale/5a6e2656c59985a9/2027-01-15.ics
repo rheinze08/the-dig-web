@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5a6e2656c59985a9-2027-01-15@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270115T160000Z
 DTEND:20270115T220000Z
 SUMMARY:Annie's Estate Sales ~ Pantego
 LOCATION:Arlington\, TX 76013 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
- s: 10 AM – 4 PM (Friday\, January 15\, local to Dallas–Fort Worth).\n
- Run by Annie's Estate Sales.\nOriginal listing (EstateSales.net): https:/
- /www.estatesales.net/TX/Arlington/76013/5196327\nSale page on The Dig: ht
- tps://rheinze08.github.io/the-dig-web/sale/5a6e2656c59985a9/\nConfirm the
-  address and hours on the original listing before you travel.
+DESCRIPTION:A black Kimball grand piano and tufted bench sit behind a crea
+ m sofa with green and white throw pillows.\nHours: 10 AM – 4 PM (Friday
+ \, January 15\, local to Dallas–Fort Worth).\nRun by Annie's Estate Sal
+ es.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX/A
+ rlington/76013/5196327\nSale page on The Dig: https://rheinze08.github.io
+ /the-dig-web/sale/5a6e2656c59985a9/\nConfirm the address and hours on the
+  original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/5a6e2656c59985a9/
 END:VEVENT
 END:VCALENDAR

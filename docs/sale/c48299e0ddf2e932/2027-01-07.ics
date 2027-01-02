@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c48299e0ddf2e932-2027-01-07@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270107T140000Z
+DTEND:20270107T191500Z
+SUMMARY:AtoZ Estate Sales - Sun City Estate Sale
+LOCATION:Sun City\, AZ 85373 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, collectibles\, art and electronics.\nHours
+ : 7 AM – 12:15 PM (Thursday\, January 7\, local to Phoenix).\nRun by A 
+ to Z Estate Sales.\nOriginal listing (EstateSales.net): https://www.estat
+ esales.net/AZ/Sun-City/85373/5202747\nSale page on The Dig: https://rhein
+ ze08.github.io/the-dig-web/sale/c48299e0ddf2e932/\nConfirm the address an
+ d hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/c48299e0ddf2e932/
+END:VEVENT
+END:VCALENDAR

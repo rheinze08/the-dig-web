@@ -5,19 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f5e41ea8ee94f3e2-2027-01-14@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270114T150000Z
 DTEND:20270114T220000Z
 SUMMARY:MODERN FURNITURE TOOLS N CRAFTY CRAFTY ESTATE SALE BY ALAMO AZTEK 
  ESTATE SALES DFW
 LOCATION:Garland\, TX 75042 (Address releases Wednesday 9:00 AM)
-DESCRIPTION:Tools\, furniture\, collectibles\, kitchen and clothing.\nHour
- s: 9 AM – 4 PM (Thursday\, January 14\, local to Dallas–Fort Worth).\
- nRun by Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): ht
- tps://estatesales.org/estate-sales/tx/garland/75042/modern-furniture-tool
- s-crafty-crafty-2478198\nSale page on The Dig: https://rheinze08.github.i
- o/the-dig-web/sale/f5e41ea8ee94f3e2/\nConfirm the address and hours on th
- e original listing before you travel.
+DESCRIPTION:Outdoor items include two storage sheds\, a tiered fountain\, 
+ gray patio chairs\, a round table and a yellow wheelbarrow.\nHours: 9 AM 
+ – 4 PM (Thursday\, January 14\, local to Dallas–Fort Worth).\nRun by 
+ Alamo Aztek Estate Sales.\nOriginal listing (EstateSales.org): https://es
+ tatesales.org/estate-sales/tx/garland/75042/modern-furniture-tools-crafty
+ -crafty-2478198\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/f5e41ea8ee94f3e2/\nConfirm the address and hours on the origin
+ al listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/f5e41ea8ee94f3e2/
 END:VEVENT
 END:VCALENDAR

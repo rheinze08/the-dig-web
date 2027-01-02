@@ -5,20 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a4e9fd246a8efa2a-2027-01-01@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270101T160000Z
 DTEND:20270101T220000Z
-SUMMARY:Western Elegance Estate Sale – Waterford\, Sèvres Crystal\, Pie
- r 1\, Power Tools Furniture etc
+SUMMARY:25% OFF Western Elegance Estate Sale – Waterford\, Sèvres Cryst
+ al\, Pier 1\, Power Tools Furniture etc
 LOCATION:1804 Ladera Way\, Mansfield\, TX 76063
 DESCRIPTION:Two round trays rest on a patchwork ottoman beside a brown lov
  eseat with cup holders and fringed pillows.\nHours: 10 AM – 4 PM (Frida
  y\, January 1\, local to Dallas–Fort Worth).\nRun by Mansfield Estate S
  ales.\nOriginal listing (EstateSales.org): https://estatesales.org/estate
- -sales/tx/mansfield/76063/mansfield-gated-community-has-pyrex-2479518\nSa
- le page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a4e9fd24
- 6a8efa2a/\nConfirm the address and hours on the original listing before y
- ou travel.
+ -sales/tx/mansfield/76063/western-elegance-estate-sale-waterford-2479518\
+ nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/a4e9f
+ d246a8efa2a/\nConfirm the address and hours on the original listing befor
+ e you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/a4e9fd246a8efa2a/
 END:VEVENT
 END:VCALENDAR

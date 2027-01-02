@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:404a0d98947914c5-2027-01-03@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270103T160000Z
+DTEND:20270103T210000Z
+SUMMARY:THIRD & FINAL SALE – LET’S MAKE A DEAL
+LOCATION:601 Rhonda rd.\, Keller\, TX 76248
+DESCRIPTION:Hours: 10 AM – 3 PM (Sunday\, January 3\, local to Dallas–
+ Fort Worth).\nRun by 3-g's Estate Sales.\nOriginal listing (EstateSales.n
+ et): https://www.estatesales.net/TX/Keller/76248/5202531\nSale page on Th
+ e Dig: https://rheinze08.github.io/the-dig-web/sale/404a0d98947914c5/\nCo
+ nfirm the address and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/404a0d98947914c5/
+END:VEVENT
+END:VCALENDAR

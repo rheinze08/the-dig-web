@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7ae4beffe0419368-2027-01-09@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270109T150000Z
 DTEND:20270109T220000Z
 SUMMARY:Countryside Curiosities
 LOCATION:La Vernia\, TX 78121 (Address releases Thursday 9:00 AM)
-DESCRIPTION:Furniture\, jewelry\, kitchen\, china and antiques.\nHours: 9 
- AM – 4 PM (Saturday\, January 9\, local to San Antonio).\nRun by All Th
- at Sass Estate Sales.\nOriginal listing (EstateSales.net): https://www.es
- tatesales.net/TX/La-Vernia/78121/5201781\nSale page on The Dig: https://r
- heinze08.github.io/the-dig-web/sale/7ae4beffe0419368/\nConfirm the addres
- s and hours on the original listing before you travel.
+DESCRIPTION:A tabletop Christmas tree with multicolored lights stands besi
+ de a winking Santa\, a rooster and a pair of swans.\nHours: 9 AM – 4 PM
+  (Saturday\, January 9\, local to San Antonio).\nRun by All That Sass Est
+ ate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.n
+ et/TX/La-Vernia/78121/5201781\nSale page on The Dig: https://rheinze08.gi
+ thub.io/the-dig-web/sale/7ae4beffe0419368/\nConfirm the address and hours
+  on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/7ae4beffe0419368/
 END:VEVENT
 END:VCALENDAR

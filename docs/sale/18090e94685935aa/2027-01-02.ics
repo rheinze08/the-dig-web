@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:18090e94685935aa-2027-01-02@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270102T160000Z
 DTEND:20270102T230000Z
 SUMMARY:Mansfield finds
 LOCATION:629 Little Ln\, Mansfield\, TX 76063
-DESCRIPTION:Hours: 10 AM – 5 PM (Saturday\, January 2\, local to Dallas
- –Fort Worth).\nRun by Treme Realty LLC.\nOriginal listing (EstateSales.
- net): https://www.estatesales.net/TX/Mansfield/76063/5199072\nSale page o
- n The Dig: https://rheinze08.github.io/the-dig-web/sale/18090e94685935aa/
- \nConfirm the address and hours on the original listing before you travel
- .
+DESCRIPTION:Bags of beaded jewelry\, a shaded table lamp\, flower vases\, 
+ baking dishes and a slow cooker are on display.\nHours: 10 AM – 5 PM (S
+ aturday\, January 2\, local to Dallas–Fort Worth).\nRun by Treme Realty
+  LLC.\nOriginal listing (EstateSales.net): https://www.estatesales.net/TX
+ /Mansfield/76063/5199072\nSale page on The Dig: https://rheinze08.github.
+ io/the-dig-web/sale/18090e94685935aa/\nConfirm the address and hours on t
+ he original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/18090e94685935aa/
 END:VEVENT
 END:VCALENDAR

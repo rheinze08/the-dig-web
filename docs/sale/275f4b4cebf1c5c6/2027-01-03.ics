@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:275f4b4cebf1c5c6-2027-01-03@rheinze08.github.io
-DTSTAMP:20270101T114202Z
+DTSTAMP:20270102T114139Z
 DTSTART:20270103T160000Z
 DTEND:20270103T220000Z
 SUMMARY:Retro Media & Vintage Home Nashville Estate Sale
@@ -13,10 +13,10 @@ LOCATION:604 Steele Ct\, Nashville\, TN 37214
 DESCRIPTION:Reel-to-reel tape decks sit near a filing cabinet\, a chest of
   drawers and a wingback chair.\nHours: 10 AM – 4 PM (Sunday\, January 3
  \, local to Nashville).\nRun by New Life Estate Sales.\nOriginal listing 
- (EstateSales.net): https://www.estatesales.net/TN/Nashville/37214/5200932
- \nSale page on The Dig: https://rheinze08.github.io/the-dig-web/sale/275f
- 4b4cebf1c5c6/\nConfirm the address and hours on the original listing befo
- re you travel.
+ (EstateSales.org): https://estatesales.org/estate-sales/tn/nashville/3721
+ 4/vintage-mens-style-electronics-nashville-2479642\nSale page on The Dig:
+  https://rheinze08.github.io/the-dig-web/sale/275f4b4cebf1c5c6/\nConfirm 
+ the address and hours on the original listing before you travel.
 URL:https://rheinze08.github.io/the-dig-web/sale/275f4b4cebf1c5c6/
 END:VEVENT
 END:VCALENDAR

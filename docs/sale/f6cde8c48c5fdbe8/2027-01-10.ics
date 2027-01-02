@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f6cde8c48c5fdbe8-2027-01-10@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270110T170000Z
+DTEND:20270111T000000Z
+SUMMARY:4 days! New Inventory! Big Sales! Slippery Slope Emporium
+LOCATION:Phoenix\, AZ 85021 (Address releases Wednesday 9:00 AM)
+DESCRIPTION:Jewelry\, art and christmas decor.\nHours: 10 AM – 5 PM (Sun
+ day\, January 10\, local to Phoenix).\nRun by A-lot Sales And Auctions.\n
+ Original listing (EstateSales.net): https://www.estatesales.net/AZ/Phoeni
+ x/85021/5203056\nSale page on The Dig: https://rheinze08.github.io/the-di
+ g-web/sale/f6cde8c48c5fdbe8/\nConfirm the address and hours on the origin
+ al listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/f6cde8c48c5fdbe8/
+END:VEVENT
+END:VCALENDAR

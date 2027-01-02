@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ff2699b33916fa0-2027-01-07@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270107T160000Z
+DTEND:20270107T210000Z
+SUMMARY:Sweetness in Dripping Springs! Appointments Only
+LOCATION:Dripping Springs\, Dripping Springs\, TX 78620
+DESCRIPTION:Furniture\, kitchen\, art\, electronics and china.\nHours: 10 
+ AM – 3 PM (Thursday\, January 7\, local to Austin).\nRun by Golden Soul
+  Estate Sales.\nOriginal listing (EstateSales.org): https://estatesales.o
+ rg/estate-sales/tx/dripping-springs/78620/sweetness-in-dripping-springs-a
+ ppointments-2479891\nSale page on The Dig: https://rheinze08.github.io/th
+ e-dig-web/sale/7ff2699b33916fa0/\nConfirm the address and hours on the or
+ iginal listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/7ff2699b33916fa0/
+END:VEVENT
+END:VCALENDAR

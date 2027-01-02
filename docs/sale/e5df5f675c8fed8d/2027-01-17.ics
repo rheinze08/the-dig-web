@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5df5f675c8fed8d-2027-01-17@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART:20270117T150000Z
+DTEND:20270117T200000Z
+SUMMARY:MUSICMAN HOME
+LOCATION:Phoenix\, AZ 85032 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, vinyl & records\, collectibles and vehicle
+ s.\nHours: 8 AM – 1 PM (Sunday\, January 17\, local to Phoenix).\nRun b
+ y Imperial Estate Sales LLC.\nOriginal listing (EstateSales.net): https:/
+ /www.estatesales.net/AZ/Phoenix/85032/5190336\nSale page on The Dig: http
+ s://rheinze08.github.io/the-dig-web/sale/e5df5f675c8fed8d/\nConfirm the a
+ ddress and hours on the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/e5df5f675c8fed8d/
+END:VEVENT
+END:VCALENDAR

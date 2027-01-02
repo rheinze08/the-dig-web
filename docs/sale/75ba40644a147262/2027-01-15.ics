@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Dig//Estate sale calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:75ba40644a147262-2027-01-15@rheinze08.github.io
+DTSTAMP:20270102T114139Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:South Austin Estate Sale | Original Art\, Vintage Fishing\, Antiqu
+ e Tools & Vintage Jewelry
+LOCATION:Austin\, TX 78739 (Address releases Thursday 9:00 AM)
+DESCRIPTION:Tools\, furniture\, jewelry\, collectibles and books.\nHours: 
+ Opens 10 AM (Friday\, January 15\, local to Austin).\nRun by Armstrong Es
+ tate Sales.\nOriginal listing (EstateSales.net): https://www.estatesales.
+ net/TX/Austin/78739/5202168\nSale page on The Dig: https://rheinze08.gith
+ ub.io/the-dig-web/sale/75ba40644a147262/\nConfirm the address and hours o
+ n the original listing before you travel.
+URL:https://rheinze08.github.io/the-dig-web/sale/75ba40644a147262/
+END:VEVENT
+END:VCALENDAR
